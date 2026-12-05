@@ -1,8 +1,8 @@
 # Lada Racing Club и GAZ Racing — архив сборок 2005–2009
 
-![Красная «Лада» на Фрунзенской набережной в ранней сборке Lada Racing Club](media/images/lrc1-frunzenskaya-embankment.jpg)
-
-*Фрунзенская набережная в дорелизной сборке Lada Racing Club, 2005 год.*
+| Lada Racing Club (2005) · Фрунзенская набережная | GAZ Racing (2009) · Москва |
+| --- | --- |
+| ![Красная «Лада» на Фрунзенской набережной в ранней сборке Lada Racing Club](media/images/lrc1-frunzenskaya-embankment.jpg) | ![Чёрный Grom на московской улице в демо GAZ Racing](media/images/gaz-racing-moscow.jpg) |
 
 ## Первые сборки Lada Racing Club
 
