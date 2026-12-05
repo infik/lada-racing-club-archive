@@ -1,0 +1,13 @@
+<Race Name="RaceMGU" Physics="/loc/MGU/MGU.pscene.xml" Scene="/loc/MGU/MGU.scene.xml" Activated="1">
+	<SubRace Type="Freeride" Path="">
+		<Player Name="Player" UseSteeringHelper="1" Control="Freeride" Type="User" Car="/cars/Grom.car.xml" Lane="0" StartPos="0.0" FinishPos="1.0">		
+		</Player>
+		<PlayerStart Pos="2225.00, 197.00, 4070.00" Rot="-3.09, -1.13, 3.1"/>
+	</SubRace>
+	<HUD>
+		<Tachometer Path="interface.swf"/>
+		<FalseStart Path="falsestart.swf"/>
+	</HUD>
+	<Splash Path="splash.swf"/>
+
+</Race>

@@ -1,0 +1,3 @@
+<Material shader="character.fx">
+    <Map name="DiffuseMap" file="jeans.dds" />
+</Material>

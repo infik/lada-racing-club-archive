@@ -1,0 +1,15 @@
+<Types>
+	<Type TypeName="Brick" Class="PhysEntity" UpdateStep="100"  Enabled="1">
+		<Controller Type="PhysObj" SkinWidth="0.001" Mass="1.5">
+			<Geometry Type="Box" GroupID="Dynamic" MaskID="DynamicMask" Material="Brick" SizeX="0.16" SizeZ="0.3" SizeY="0.11"/>
+		</Controller>
+
+		<Mesh G="resources/Items/Brick/body.g">
+			<Settech obj="Sphere01" tech="model" shadow="1"/>  	
+		</Mesh>
+	</Type>
+
+	<Type TypeName="BrickWall" Class="PhysWall" Element="Brick" Width="4" Height="4">
+		<Controller Type="Null"/>
+	</Type>
+</Types>

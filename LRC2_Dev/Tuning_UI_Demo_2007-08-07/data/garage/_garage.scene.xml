@@ -1,0 +1,1449 @@
+<AnimatedObject Name="garr" AnimSystem="/garage/anim/controller.xml" LinkAllChildsToBones="1" DefaultAnim='blow'>
+    <Childs>
+<Node Name="Scene Root" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="0">
+    <Childs>
+        <Node Name="dvig" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="21.2736, 284.126, -1210" Activated="1">
+            <Childs>
+                <Node Name="Shatun(2)03" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-35.9959, -31.8834, 2.59985" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shatun(2)03.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(2)03.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(2)03.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shatun(2)04" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-44.9768, -28.1003, -4.03271" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shatun(2)04.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(2)04.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(2)04.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shkiv_1" X_Axis="1, 0, 1.74846e-007" Y_Axis="1.36735e-007, -0.623237, -0.782033" Z_Axis="1.0897e-007, 0.782033, -0.623237" Position="-55.7212, 3.87701, 6.14722" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shkiv_1.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shkiv_1.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shkiv_1.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shkiv_2" X_Axis="1, 0, 1.74846e-007" Y_Axis="-9.19831e-008, 0.850434, 0.526082" Z_Axis="-1.48695e-007, -0.526082, 0.850434" Position="-55.7212, 3.66583, -9.34302" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shkiv_2.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shkiv_2.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shkiv_2.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shatun(2)" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-18.7676, -28.0145, -3.99072" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shatun(2).mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(2).mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(2).mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shatun(2)02" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-27.4091, -31.8703, 2.4917" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shatun(2)02.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(2)02.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(2)02.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object02" X_Axis="1, 0, 0" Y_Axis="0, -0.863304, -0.504683" Z_Axis="0, 0.504683, -0.863304" Position="-50.7354, -14.868, 6.97046" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object02.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Mahovik" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-10.6589, -28.0815, -1.23828" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Mahovik.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Mahovik.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Mahovik.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="GearBox_Val2" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="25.0645, -28.0732, -1.27686" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/GearBox_Val2.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Val2.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Val2.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Sceplenie_Disk" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-9.56449, -28.0327, -1.16699" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Sceplenie_Disk.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Sceplenie_Disk.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Sceplenie_Disk.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Kolenval" X_Axis="1, 0, -1.74846e-007" Y_Axis="0, 1, 0" Z_Axis="1.74846e-007, 0, 1" Position="-33.5794, -28.1949, -1.1521" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Kolenval.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shatun(1)03" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-35.9959, -22.7386, 0.245117" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shatun(1)03.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1)03.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1)03.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1)03.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shatun(1)04" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-44.9588, -22.9842, -2.66382" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shatun(1)04.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1)04.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1)04.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1)04.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Raspredval01" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-36.1812, 3.68488, -9.36133" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Raspredval01.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shatun(1)" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-18.7676, -22.842, -2.82739" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shatun(1).mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1).mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1).mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1).mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shatun(1)02" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-27.4091, -23.1234, 0.418213" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shatun(1)02.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1)02.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1)02.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shatun(1)02.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object04" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-50.7354, -14.868, 6.97046" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object04.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Object04.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Sceplenie_Korzina" X_Axis="1, -8.74228e-008, -8.74228e-008" Y_Axis="8.74228e-008, 1, -8.74228e-008" Z_Axis="8.74228e-008, 8.74228e-008, 1" Position="-7.99944, -27.9826, -1.21362" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Sceplenie_Korzina.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Sceplenie_Korzina.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Palec06" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-38.8232, -15.9293, -1.42236" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Palec06.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec06.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec06.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec06.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Palec04" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-47.5658, -16.1467, -1.20386" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Palec04.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec04.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec04.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec04.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Palec01" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-21.5949, -15.9664, -1.45898" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Palec01.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec01.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec01.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec01.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Palec05" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-30.2364, -16.3528, -1.3999" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Palec05.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec05.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec05.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Palec05.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Drossel" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-24.4297, 13.7365, 18.6792" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Drossel.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Drossel.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Drossel.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Filter_Oil" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-46.2687, -23.1089, 8.11548" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Filter_Oil.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Filter_Oil.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Filter_Oil.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Generator" X_Axis="1, -1.50996e-007, -8.74228e-008" Y_Axis="1.50996e-007, 1, -8.74228e-008" Z_Axis="8.74228e-008, 8.74228e-008, 1" Position="-49.821, -29.301, -16.8792" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Generator.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Generator.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Generator.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Generator.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Intake_Collector" X_Axis="1, -1.50996e-007, 8.74228e-008" Y_Axis="1.50996e-007, 1, -8.74228e-008" Z_Axis="-8.74228e-008, 8.74228e-008, 1" Position="-31.7804, -5.60016, -9.96021" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Intake_Collector.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Intake_Collector.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Kreplenie_Generatora" X_Axis="1, -1.50996e-007, -8.74228e-008" Y_Axis="1.50996e-007, 1, 8.74228e-008" Z_Axis="8.74228e-008, -8.74228e-008, 1" Position="-48.6556, -31.8821, -10.844" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Kreplenie_Generatora.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Kreplenie_Generatora_Up" X_Axis="1, 0, 0" Y_Axis="0, 1, -1.74846e-007" Z_Axis="0, 1.74846e-007, 1" Position="-50.0062, -11.6467, -18.1174" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Kreplenie_Generatora_Up.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Kreplenie_Generatora_Up.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Kronstien_Opori" X_Axis="1, -8.74228e-008, 8.74228e-008" Y_Axis="8.74228e-008, 1, 8.74228e-008" Z_Axis="-8.74228e-008, -8.74228e-008, 1" Position="-42.1011, -12.7327, -10.4106" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Kronstien_Opori.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Kronstien_Opori.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Kronstien_Opori.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Maslyniy_Nasos" X_Axis="1, 0, 0" Y_Axis="0, 1, -1.74846e-007" Z_Axis="0, 1.74846e-007, 1" Position="-51.4559, -28.409, -0.262695" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Maslyniy_Nasos.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Maslyniy_Nasos.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Maslyniy_Nasos.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Maslyniy_Nasos.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Patrubok_Radiatora1" X_Axis="1, 0, 0" Y_Axis="0, 1, -1.74846e-007" Z_Axis="0, 1.74846e-007, 1" Position="9.1432, -28.9817, -25.9548" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Patrubok_Radiatora1.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Patrubok_Radiatora1.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Patrubok_Radiatora2" X_Axis="1, 0, 0" Y_Axis="0, 1, 1.74846e-007" Z_Axis="0, -1.74846e-007, 1" Position="-3.74312, -4.42853, -12.3767" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Patrubok_Radiatora2.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Patrubok_Radiatora2.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Popmpa" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-50.7354, -14.868, 6.97046" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Popmpa.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Popmpa.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Popmpa.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_ProbkaMasla2" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-39.7229, -45.0345, 5.81128" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_ProbkaMasla2.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_ProbkaMasla2.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_ProbkaMasla2.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Golovka_Bloka" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-31.2021, -8.03516, -1.46021" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Golovka_Bloka.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Golovka_Bloka.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Golovka_Bloka.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Golovka_Bloka.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Golovka_Bloka.mesh" SubmeshID="4" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Golovka_Bloka.mesh" SubmeshID="5" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Golovka_Bloka.mesh" SubmeshID="6" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Remen_Generatora" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-58.5449, -20.8326, -18.5769" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Remen_Generatora.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Remen_Grm" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-54.1221, -7.98785, -0.55957" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Remen_Grm.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Shestrnya" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-52.8396, -28.0607, -1.2522" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Shestrnya.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Shestrnya.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Shestrnya.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Starter" X_Axis="1, -8.74228e-008, 2.38498e-008" Y_Axis="8.74228e-008, 1, -8.74228e-008" Z_Axis="-2.38498e-008, 8.74228e-008, 1" Position="-4.81667, -21.2205, -11.2488" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Starter.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Starter.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Starter.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Svecha" X_Axis="1, 0, 0" Y_Axis="0, 1, -1.74846e-007" Z_Axis="0, 1.74846e-007, 1" Position="-44.7458, -4.22552, -1.44556" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Svecha.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Svecha.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Svecha.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Termostat" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-9.73715, -4.76886, 0.680176" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Termostat.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Termostat.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Termostat.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_ToplivnayaReyka" X_Axis="1, -1.50996e-007, 8.74228e-008" Y_Axis="1.50996e-007, 1, -8.74228e-008" Z_Axis="-8.74228e-008, 8.74228e-008, 1" Position="-21.9818, 0.523865, -12.1145" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_ToplivnayaReyka.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_ToplivnayaReyka.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_ToplivnayaReyka.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Truba_Pompi" X_Axis="1, 0, 0" Y_Axis="0, 1, 1.74846e-007" Z_Axis="0, -1.74846e-007, 1" Position="-23.9293, -15.5936, 6.15625" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Truba_Pompi.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Truba_Pompi.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Truba_Pompi.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Vent" X_Axis="1, 6.27833e-007, -2.38498e-008" Y_Axis="-6.27833e-007, 1, -8.74228e-008" Z_Axis="2.38497e-008, 8.74228e-008, 1" Position="-14.3095, -19.7269, -16.1152" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Vent.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vent.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vent.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Vents Place" X_Axis="1, -8.74228e-008, 8.74228e-008" Y_Axis="8.74228e-008, 1, -8.74228e-008" Z_Axis="-8.74228e-008, 8.74228e-008, 1" Position="-14.2625, -19.8554, -25.2495" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Vents Place.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vents Place.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vents Place.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vents Place.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vents Place.mesh" SubmeshID="4" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vents Place.mesh" SubmeshID="5" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vents Place.mesh" SubmeshID="6" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Vozduhovod" X_Axis="1, 0, -1.74846e-007" Y_Axis="0, 1, 0" Z_Axis="1.74846e-007, 0, 1" Position="-10.1672, 13.7527, 19.5361" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Vozduhovod.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vozduhovod.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vozduhovod.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vozduhovod.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Vozdushniy_Filtr" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="2.95806, 8.06689, -4.91064" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Vozdushniy_Filtr.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vozdushniy_Filtr.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vozdushniy_Filtr.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Vozdushniy_Filtr.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Forsunka06" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-44.6572, -2.38507, -9.25562" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Forsunka06.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Forsunka06.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="GearBox_Differ" X_Axis="1, 0, 0" Y_Axis="0, 1, -4.76837e-007" Z_Axis="0, 4.76837e-007, 1" Position="-0.241413, -35.9816, 13.5728" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/GearBox_Differ.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Differ.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Differ.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="GearBox_Val1" X_Axis="1, 0, 0" Y_Axis="0, 1, 4.76837e-007" Z_Axis="0, -4.76837e-007, 1" Position="-1.79822, -31.9196, 4.90698" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/GearBox_Val1.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Val1.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Val1.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Injector" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-15.2034, 8.37274, 5.97217" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Injector.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Injector.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Krishka_Golovki_Bloka" X_Axis="1, 0, 0" Y_Axis="0, 1, -1.74846e-007" Z_Axis="0, 1.74846e-007, 1" Position="-32.4795, 3.7276, -1.21289" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Krishka_Golovki_Bloka.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Golovki_Bloka.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Golovki_Bloka.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Golovki_Bloka.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Golovki_Bloka.mesh" SubmeshID="4" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Golovki_Bloka.mesh" SubmeshID="5" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Krishka_Krishki_Golovki" X_Axis="1, 0, 0" Y_Axis="0, 1, 1.74846e-007" Z_Axis="0, -1.74846e-007, 1" Position="-32.4795, -3.00195, -1.08032" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Krishka_Krishki_Golovki.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Krishki_Golovki.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Krishki_Golovki.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Krishki_Golovki.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Krishki_Golovki.mesh" SubmeshID="4" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Krishki_Golovki.mesh" SubmeshID="5" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Krishki_Golovki.mesh" SubmeshID="6" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Krishka_Krishki_Golovki.mesh" SubmeshID="7" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object08" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-36.1812, 3.86743, -1.2085" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object08.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="GearBox_Part1" X_Axis="1, -1.50996e-007, -8.74228e-008" Y_Axis="1.50996e-007, 1, -8.74228e-008" Z_Axis="8.74228e-008, 8.74228e-008, 1" Position="2.79357, -33.9448, 7.89087" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/GearBox_Part1.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Part1.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Part1.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Part1.mesh" SubmeshID="3" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Part1.mesh" SubmeshID="4" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object03" X_Axis="1, 0, 0" Y_Axis="0, 0.566406, -0.824126" Z_Axis="0, 0.824126, 0.566406" Position="-57.2167, -20.7725, -18.5488" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object03.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Porshen01" X_Axis="1, 0, -1.74846e-007" Y_Axis="0, 1, 0" Z_Axis="1.74846e-007, 0, 1" Position="-18.7676, -10.525, -1.45703" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Porshen01.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Porshen01.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Porshen01.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Porshen04" X_Axis="1, 0, -1.74846e-007" Y_Axis="0, 1, 0" Z_Axis="1.74846e-007, 0, 1" Position="-44.7384, -10.4818, -1.02783" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Porshen04.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Porshen04.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Porshen04.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Porshen05" X_Axis="1, 0, -1.74846e-007" Y_Axis="0, 1, 0" Z_Axis="1.74846e-007, 0, 1" Position="-27.4091, -14.2773, -1.45728" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Porshen05.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Porshen05.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Porshen05.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Porshen06" X_Axis="1, 0, -1.74846e-007" Y_Axis="0, 1, 0" Z_Axis="1.74846e-007, 0, 1" Position="-35.9959, -14.1578, -1.45728" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Porshen06.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Porshen06.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Porshen06.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Provoda" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-19.5601, 14.4529, 6.69214" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Provoda.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Provoda.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Provoda.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Block" X_Axis="1, 0, 0" Y_Axis="0, 1, -1.74846e-007" Z_Axis="0, 1.74846e-007, 1" Position="-31.1474, -5.98401, -1.48828" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Block.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Block.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Block.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Block.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Block.mesh" SubmeshID="4" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Rolik_natajitel_1" X_Axis="1, 0, 0" Y_Axis="0, -1, -5.6426e-007" Z_Axis="0, 5.6426e-007, -1" Position="-54.2505, -7.12891, 4.07935" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Rolik_natajitel_1.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Rolik_natajitel_1.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Rolik_natajitel_2" X_Axis="1, 5.35656e-006, 0" Y_Axis="-5.35656e-006, 1, 0" Z_Axis="0, 0, 1" Position="-54.2322, -7.22076, -5.90942" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Rolik_natajitel_2.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Rolik_natajitel_2.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Rolik_natajitel_2.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="GearBox_Part2" X_Axis="1, -1.50996e-007, -8.74228e-008" Y_Axis="1.50996e-007, 1, 8.74228e-008" Z_Axis="8.74228e-008, -8.74228e-008, 1" Position="35.5266, -28.5931, 1.28101" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/GearBox_Part2.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Part2.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Part2.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Poddon_Kartera" X_Axis="1, 0, -1.74846e-007" Y_Axis="0, 1, 0" Z_Axis="1.74846e-007, 0, 1" Position="-33.3827, -34.1936, -0.825684" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Poddon_Kartera.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Poddon_Kartera.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Poddon_Kartera.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="GearBox_Part3" X_Axis="1, -1.50996e-007, -8.74228e-008" Y_Axis="1.50996e-007, 1, 8.74228e-008" Z_Axis="8.74228e-008, -8.74228e-008, 1" Position="19.9743, -30.2536, 1.45386" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/GearBox_Part3.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_Part3.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Vipusknoy_Collector" X_Axis="1, -8.74228e-008, -8.74228e-008" Y_Axis="8.74228e-008, 1, 8.74228e-008" Z_Axis="8.74228e-008, -8.74228e-008, 1" Position="-31.8637, -5.66577, 7.60278" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Vipusknoy_Collector.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object01" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.46177, -2.4566, -27.2136" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object01.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Radiator" X_Axis="1, 1.74846e-007, 0" Y_Axis="-1.74846e-007, 1, 0" Z_Axis="0, 0, 1" Position="-22.0933, -19.3087, -25.4973" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Radiator.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Radiator.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Radiator.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shest_respredvala" X_Axis="1, 0, 0" Y_Axis="0, 1, -4.76837e-007" Z_Axis="0, 4.76837e-007, 1" Position="-56.2655, -28.0397, -1.2395" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shest_respredvala.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shest_respredvala.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Shest_respredvala.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object05" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-33.3827, -34.1936, -0.825928" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object05.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Object05.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Object05.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Object05.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Object05.mesh" SubmeshID="4" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Object05.mesh" SubmeshID="5" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Object05.mesh" SubmeshID="6" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object06" X_Axis="1, 0, 0" Y_Axis="0, 0.573577, 0.819152" Z_Axis="0, -0.819152, 0.573577" Position="-46.1037, 45.3411, 3.53003" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object06.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Object06.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Object06.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object09" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-46.1037, 36.0292, -16.9685" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object09.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Object09.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Object09.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="MX_Pivot" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-22.0933, -43.4095, -20.3401" Activated="1" />
+            </Childs>
+        </Node>
+    </Childs>
+</Node>
+    </Childs>
+</AnimatedObject>

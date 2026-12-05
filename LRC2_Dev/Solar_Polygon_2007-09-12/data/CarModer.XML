@@ -1,0 +1,14 @@
+<FreerideCar Name="CarModer" ControlType="User" Position="6529, 133, 8644" X_Axis="0.0, 0.0, -1.0" Z_Axis="1.0, 0.0, 0.0" Y_Axis="0.0, 1.0, 0.0">
+<!--FreerideCar Name="CarModer" ControlType="User" Position="0, 0, 0" X_Axis="0.0, 0.0, -1.0" Z_Axis="1.0, 0.0, 0.0" Y_Axis="0.0, 1.0, 0.0"-->
+  <Config File="cars/test.carx.xml"/>
+  <Scene File ="cars/Lada2110/car.xml"/>
+  <!-- -->
+  <StateGroup Name="Front">
+    <State Name="White"/>
+    <State Name="Black"/>
+  </StateGroup>
+  <StateGroup Name="Rear">
+    <State Name="White"/>
+    <State Name="Black"/>
+  </StateGroup>
+</FreerideCar>

@@ -1,0 +1,6 @@
+<Types>
+  <Type TypeName="Game" Intro="Resources\Video\Intro.wmv" />
+  <Type TypeName="WaveCollision" Class="PhysObject" Mass="1.0" UpdateStep="10000" MaxSpeed="1000" MaxForce="1000" Enable="0">
+    <Geometry Type="Box" GroupID="Static" Kinematic="1" Size="6.0 50.0 6.0" />
+  </Type>
+</Types>

@@ -1,0 +1,124 @@
+<Node Name="Scene Root" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="0">
+    <Childs>
+        <Node Name="Tree_Doubleside" X_Axis="0.676627, 0, 0" Y_Axis="0, 0, 0.676627" Z_Axis="0, 0.676627, 0" Position="52.5753, 0.181057, 126.296" Activated="1">
+            <SceneObjects>
+                <Surface Geometry="geometry/Tree_Doubleside.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="alpha" />
+            </SceneObjects>
+        </Node>
+        <Node Name="Tree_vertex_FORLIGHTER" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-19.4747, 0.675826, -20.7433" Activated="1">
+            <SceneObjects>
+                <Surface Geometry="geometry/Tree_vertex_FORLIGHTER.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vertex" />
+            </SceneObjects>
+        </Node>
+        <Node Name="Plosh" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="130.254, 20.1093, 59.1711" Activated="1">
+            <Childs>
+                <Node Name="_DOUBLESIDE" X_Axis="1, 0, 0" Y_Axis="0, 1.74846e-007, 1" Z_Axis="0, 1, -1.74846e-007" Position="11.0777, -13.7054, -0.700451" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_DOUBLESIDE.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="double_1" />
+                        <Surface Geometry="geometry/_DOUBLESIDE.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="double_4" />
+                        <Surface Geometry="geometry/_DOUBLESIDE.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="double_3" />
+                        <Surface Geometry="geometry/_DOUBLESIDE.mesh" SubmeshID="3" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="double_2" />
+                        <Surface Geometry="geometry/_DOUBLESIDE.mesh" SubmeshID="4" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="double_0" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_HOUSES1" X_Axis="1, 0, 1.74846e-007" Y_Axis="-1.74846e-007, 0, 1" Z_Axis="0, 1, 0" Position="3.05176e-005, 0.749466, -0.0123215" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_HOUSES1.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses1_4" />
+                        <Surface Geometry="geometry/_HOUSES1.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses1_7" />
+                        <Surface Geometry="geometry/_HOUSES1.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses1_18" />
+                        <Surface Geometry="geometry/_HOUSES1.mesh" SubmeshID="3" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses1_8" />
+                        <Surface Geometry="geometry/_HOUSES1.mesh" SubmeshID="4" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses1_1" />
+                        <Surface Geometry="geometry/_HOUSES1.mesh" SubmeshID="5" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses1_13" />
+                        <Surface Geometry="geometry/_HOUSES1.mesh" SubmeshID="6" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses1_10" />
+                        <Surface Geometry="geometry/_HOUSES1.mesh" SubmeshID="7" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses1_0" />
+                        <Surface Geometry="geometry/_HOUSES1.mesh" SubmeshID="8" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses1_12" />
+                        <Surface Geometry="geometry/_HOUSES1.mesh" SubmeshID="9" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses1_19" />
+                        <Surface Geometry="geometry/_HOUSES1.mesh" SubmeshID="10" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses1_6" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_HOUSES2" X_Axis="1, 0, 1.74846e-007" Y_Axis="-1.74846e-007, 0, 1" Z_Axis="0, 1, 0" Position="3.05176e-005, 0.749466, -0.0123215" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_3" />
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_2" />
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_16" />
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="3" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_1" />
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="4" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_13" />
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="5" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_14" />
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="6" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_5" />
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="7" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_15" />
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="8" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_20" />
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="9" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_17" />
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="10" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_11" />
+                        <Surface Geometry="geometry/_HOUSES2.mesh" SubmeshID="11" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="houses2_9" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_ROAD_road_0" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_ROAD_road_0.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="road_0" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_ROAD_road_1" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_ROAD_road_1.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="road_1" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_ROAD_road_2" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_ROAD_road_2.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="road_2" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_ROAD_road_3" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_ROAD_road_3.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="road_3" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_ROAD_road_4" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_ROAD_road_4.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="road_4" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_ROAD_road_5" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_ROAD_road_5.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="road_5" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_ROAD_road_6" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_ROAD_road_6.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="road_6" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_ROAD_road_7" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_ROAD_road_7.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="road_7" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_VERTEX" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="5.45428, -0.901937, -19.1606" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__10" />
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__5" />
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__11" />
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="3" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__2" />
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="4" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__9" />
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="5" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__8" />
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="6" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__7" />
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="7" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__4" />
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="8" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__1" />
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="9" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__6" />
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="10" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__3" />
+                        <Surface Geometry="geometry/_VERTEX.mesh" SubmeshID="11" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="vtx__0" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="_ZABOR" X_Axis="1, 0, 1.74846e-007" Y_Axis="-1.74846e-007, 0, 1" Z_Axis="0, 1, 0" Position="8.35037, -13.9881, 4.75742" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/_ZABOR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="zabor_5" />
+                        <Surface Geometry="geometry/_ZABOR.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="zabor_1" />
+                        <Surface Geometry="geometry/_ZABOR.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="zabor_4" />
+                        <Surface Geometry="geometry/_ZABOR.mesh" SubmeshID="3" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="zabor_2" />
+                        <Surface Geometry="geometry/_ZABOR.mesh" SubmeshID="4" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="zabor_3" />
+                        <Surface Geometry="geometry/_ZABOR.mesh" SubmeshID="5" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" Material="zabor_0" />
+                    </SceneObjects>
+                </Node>
+            </Childs>
+        </Node>
+    </Childs>
+</Node>

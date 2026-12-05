@@ -1,0 +1,1 @@
+Blend factor is (Ad, Ad, Ad, Ad). 

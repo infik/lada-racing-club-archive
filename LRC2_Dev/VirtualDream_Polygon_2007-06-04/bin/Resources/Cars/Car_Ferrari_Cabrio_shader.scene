@@ -1,0 +1,173 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 90000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 3.624746,1.592444,6.073163,1.168046,-0.888891,-0.656996,1.168046,-0.888891,-0.656996,3.624746,1.592444,6.073163,-3.475000,0.350000,0.000000,7.582047;
+}
+
+group "Scene Root" 
+{
+	uid 200 26079844
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -0.100000,-0.100000,-0.100000,0.100000,0.100000,0.100000
+	dwflags 1
+	plvl 512
+	child group "Car" 
+{
+	uid 215 26727604
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -2.063517,-1.523257,-1.802153,7.492439,1.108109,1.800766
+	dwflags 0
+	plvl 500
+	attr "name" "Car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "375303344"
+	attr "dwParent" "74259664"
+	attr "group" "1"
+	child gobj "Front_Light_Conus" 
+{
+	uid 204 92595740
+	dwflags 5185
+	tech "Q_Car_Light_ABlend"
+	mesh_lods 1
+	"resources\cars\car_ferrari_cabrio.g" 0 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light" 
+{
+	uid 205 92643316
+	dwflags 5185
+	tech "Q_noLM"
+	mesh_lods 1
+	"resources\cars\car_ferrari_cabrio.g" 1 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Windows" 
+{
+	uid 206 26607844
+	dwflags 5185
+	tech "Q_Car_Windows_ABlend"
+	mesh_lods 1
+	"resources\cars\car_ferrari_cabrio.g" 2 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RR" 
+{
+	uid 207 26610236
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_ferrari_cabrio.g" 3 0.000000
+	coords -1.016500,0.000018,-0.730782,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RL" 
+{
+	uid 208 91969564
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_ferrari_cabrio.g" 4 0.000000
+	coords -1.016500,0.000018,0.730782,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FR" 
+{
+	uid 209 91971956
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_ferrari_cabrio.g" 5 0.000000
+	coords 1.060702,0.000018,-0.730782,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FL" 
+{
+	uid 210 26757060
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_ferrari_cabrio.g" 6 0.000000
+	coords 1.060702,0.000018,0.730782,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Stoplight_1" 
+{
+	uid 211 26759452
+	dwflags 5185
+	tech "Q_noLM"
+	mesh_lods 1
+	"resources\cars\car_ferrari_cabrio.g" 7 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Stoplight_0" 
+{
+	uid 212 26657916
+	dwflags 5185
+	tech "Q_noLM"
+	mesh_lods 1
+	"resources\cars\car_ferrari_cabrio.g" 8 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Shadow_Caster" 
+{
+	uid 213 26660308
+	dwflags 1053760
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_ferrari_cabrio.g" 9 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Car" 
+{
+	uid 214 26662700
+	dwflags 5697
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_ferrari_cabrio.g" 10 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "pointlight3"
+	xshader_attr "technique" "techDefault"
+}
+
+}
+
+}
+

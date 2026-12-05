@@ -1,0 +1,77 @@
+<MaterialLibrary>
+	<Material Name='Houses:LightMap/DriftLines:LOD1:LM1:Road_Mrks_2' Extends="Default" realExtends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/drift_test/Road_Mrks_2.dds'/>
+			<!--
+			<Texture Name='LightMapRGB' Value='/loc/lighting/DriftLines_LOD1_LM1_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/DriftLines_LOD1_LM1_L16.dds'/>
+			-->
+		</Parameters>
+		<LightParams>
+			<Texture Name='BaseTexture' Value='/loc/textures/drift_test/Road_Mrks_2.dds'/>
+			<String Name='LightmapName' Value='DriftLines_LOD1_LM1'/>
+			<Int Name='LightmapWidth' Value='1024'/>
+			<Int Name='LightmapHeight' Value='1024'/>
+		</LightParams>
+	</Material>
+	<Material Name='Houses:LightMap/DriftLines:LOD1:LM1:Road_Asphalt' Extends="Default" realExtends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/drift_test/Road_Asphalt.dds'/>
+			<!--
+			<Texture Name='LightMapRGB' Value='/loc/lighting/DriftLines_LOD1_LM1_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/DriftLines_LOD1_LM1_L16.dds'/>
+			-->
+		</Parameters>
+		<LightParams>
+			<Texture Name='BaseTexture' Value='/loc/textures/Road_Asphalt_LOD1.dds'/>
+			<String Name='LightmapName' Value='DriftLines_LOD1_LM1'/>
+			<Int Name='LightmapWidth' Value='1024'/>
+			<Int Name='LightmapHeight' Value='1024'/>
+		</LightParams>
+	</Material>
+	<Material Name='Houses:LightMap/DriftLines:LOD1:LM1:Wall' Extends="Default" realExtends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Wall_LOD1.dds'/>
+			<!--
+			<Texture Name='LightMapRGB' Value='/loc/lighting/DriftLines_LOD1_LM1_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/DriftLines_LOD1_LM1_L16.dds'/>
+			-->
+		</Parameters>
+		<LightParams>
+			<Texture Name='BaseTexture' Value='/loc/textures/Wall_LOD1.dds'/>
+			<String Name='LightmapName' Value='DriftLines_LOD1_LM1'/>
+			<Int Name='LightmapWidth' Value='1024'/>
+			<Int Name='LightmapHeight' Value='1024'/>
+		</LightParams>
+	</Material>
+	<Material Name='Houses:LightMap/DriftLines:LOD1:LM1:Road_GRzebra' Extends="Default" realExtends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/drift_test/Road_GRzebra.dds'/>
+			<!--
+			<Texture Name='LightMapRGB' Value='/loc/lighting/DriftLines_LOD1_LM1_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/DriftLines_LOD1_LM1_L16.dds'/>
+			-->
+		</Parameters>
+		<LightParams>
+			<Texture Name='BaseTexture' Value='/loc/textures/drift_test/Road_GRzebra.dds'/>
+			<String Name='LightmapName' Value='DriftLines_LOD1_LM1'/>
+			<Int Name='LightmapWidth' Value='1024'/>
+			<Int Name='LightmapHeight' Value='1024'/>
+		</LightParams>
+	</Material>
+	<Material Name='Houses:LightMap/DriftLines:LOD1:LM1:Road_Hatchedlines' Extends="Default" realExtends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/drift_test/Road_Hatchedlines.dds'/>
+			<!--
+			<Texture Name='LightMapRGB' Value='/loc/lighting/DriftLines_LOD1_LM1_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/DriftLines_LOD1_LM1_L16.dds'/>
+			-->
+		</Parameters>
+		<LightParams>
+			<Texture Name='BaseTexture' Value='/loc/textures/drift_test/Road_Hatchedlines.dds'/>
+			<String Name='LightmapName' Value='DriftLines_LOD1_LM1'/>
+			<Int Name='LightmapWidth' Value='1024'/>
+			<Int Name='LightmapHeight' Value='1024'/>
+		</LightParams>
+	</Material>
+</MaterialLibrary>

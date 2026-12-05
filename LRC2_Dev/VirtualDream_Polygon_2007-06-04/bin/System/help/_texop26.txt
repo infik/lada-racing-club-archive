@@ -1,0 +1,1 @@
+Linearly interpolates between the second and third source arguments by a proportion specified in the first source argument. S = (Arg1)*Arg2 + (1-Arg1)*Arg3

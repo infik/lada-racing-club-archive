@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BaseCar MaxSteerAngle="0.785398" Name="Grom" Activated="0" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0">
+  <Config File="/cars/Grom/Grom.drift2.carx.xml" />
+  <Scene File="/cars/Grom/grom.scene.xml" />
+  <WheelSkidParticles />
+  <Design File="/cars/Grom/grom.design.xml" />
+  <Driver File="/characters/GromDriver/object.xml" />
+  <Childs>
+    <Node Name="EngineSound">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/engine" Event="Car_1" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound0">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound1">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound2">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound3">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+  </Childs>
+</BaseCar>

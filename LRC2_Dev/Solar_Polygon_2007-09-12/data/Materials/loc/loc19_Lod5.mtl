@@ -1,0 +1,23 @@
+<MaterialLibrary>
+	<Material Name='Houses:LightMap/Loc19:LOD5:LM0:Ostojenka_53k2' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_53k2_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD5:LM0:Ostojenka_53' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_53_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD5:LM0:MetroParkKulturyRadialnaya' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/MetroParkKulturyRadialnaya_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

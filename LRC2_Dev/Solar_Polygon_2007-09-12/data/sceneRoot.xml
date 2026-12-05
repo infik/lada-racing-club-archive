@@ -1,0 +1,6 @@
+<Node Name="Root" Activated="1">
+  <Childs>
+    <Node ref="cutScene1.xml"/>
+    <Node ref="CarModer.xml"/>
+  </Childs>
+</Node>

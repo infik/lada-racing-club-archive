@@ -1,0 +1,21 @@
+<Types>
+  <Type TypeName="Camera" Name="Camera" Class="Spectator" FSMFactory="SpectatorFactory" PosLag="0.0" TargetLag="0.0">
+    <States DefaultState="NormalMode">
+      <State id="FreeModeX" />
+      <State id="WatchModeX" />
+      <State id="FixMode1" />
+      <State id="FixMode2" />
+      <State id="FixMode3" />
+      <State id="FreeMode" PosLag="0.1" TargetLag="0.1" TargetHeight="1" CameraHeight="1" MinDistance="4.5" MaxDistance="5" />
+      <State id="TravelMode" />
+      <State id="NormalMode" TargetHeight="1.8" CameraHeight="0.4" AngleLag="0.1" Distance="2.5" FollowBack="1" PosLag="0.1" TargetLag="0.1" />
+      <State id="BattleMode" TargetHeight="1.8" CameraHeight="0.8" CameraGroupHeightCoef="0.5" AngleLag="0.1" Distance="2" FollowBack="1" PosLag="0.1" TargetLag="0.1" MinGroupDistance="4.0" MaxGroupDistance="6.0" GroupDistanceScale="2" GroupDeviationWeight="0.7" GroupRadius="3" />
+      <State id="FixedTargetMode" TargetHeight="1.0" CameraHeight="0.7" AngleLag="0.1" PosLag="0.0" TargetLag="0.0" Distance="4" />
+      <State id="FixedSourceMode" TargetHeight="1.0" CameraHeight="0.7" AngleLag="0.1" PosLag="0.5" TargetLag="0.5" Distance="4" />
+      <State id="ZoomMode" StartPos="0.000000 6.600000 -551.000000" FinishPos="0.000000 1.800000 -4.500000" TargetPos="0.000000 1.200000 0.000000" Speed="400" />
+      <State id="CutsceneMode" />
+      <State id="ClipMode" />
+      <State id="ModelMode" Radius="4.0"/>
+    </States>
+  </Type>
+</Types>

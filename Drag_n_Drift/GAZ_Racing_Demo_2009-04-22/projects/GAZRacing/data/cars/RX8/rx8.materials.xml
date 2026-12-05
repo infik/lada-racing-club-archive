@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MaterialLibrary>
+  <Material Name="RX8:body" Extends="Car:Simple">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/cars/RX8/textures/main.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="RX8:paint" Extends="Car:Varnish">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/cars/RX8/textures/main.dds" />
+      <Texture Name="BumpNoiseMap" Value="/cars/RX8/textures/bumpnoise512.dds" />
+      <Float3 Name="diff1Color" Value="0.16, 0.19, 0.25" />
+      <Float3 Name="diff2Color" Value="0.09, 0.13, 0.18" />
+    </Parameters>
+  </Material>
+  <Material Name="RX8:metal" Extends="Car:Chrome">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/cars/RX8/textures/main.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="RX8:glass" Extends="Car:Glass">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/cars/RX8/textures/main_alpha.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="RX8:Tyre" Extends="Car:Tyre">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/cars/RX8/textures/tyre.dds" />
+      <Texture Name="NormalMap" Value="/cars/RX8/textures/wheel_bump.dds" />
+    </Parameters>
+  </Material>
+</MaterialLibrary>

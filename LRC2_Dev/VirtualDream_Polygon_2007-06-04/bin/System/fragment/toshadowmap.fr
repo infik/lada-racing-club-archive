@@ -1,0 +1,7 @@
+numfragment 2;
+id 1000;
+coord 97, 15;
+push;
+id 1008;
+coord 97, 208;
+push;

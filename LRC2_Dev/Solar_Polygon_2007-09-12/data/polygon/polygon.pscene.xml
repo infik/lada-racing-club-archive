@@ -1,0 +1,69 @@
+<Settings Gravity="-9.81">
+   <Groups Default="Static">
+      <Group name="Player"/>
+      <Group name="Static"/>
+      <Group name="Dynamic"/>
+      <Group name="Trigger"/>
+      <Group name="Enemy"/>
+      <Group name="EnemyTrigger"/>
+   </Groups>
+   <Exclusions>
+      <Exclusion Group1="Player" Group2="Dynamic"/>
+      <Exclusion Group1="Enemy" Group2="Dynamic"/>
+   </Exclusions>
+   <Materials Default="Default">
+<!--
+      <Material Name="Ground" DynamicFriction="20.5" StaticFriction="30.5" Restitution="0.5">
+          <CX Type="Earth" FrictionMultiplier="1.0" WheelRollFriction="0.04" BumpMin="-0.05" BumpMax="0.05" BumpScale="5.0"/>
+      </Material>
+-->
+      <Material Name="Ground" DynamicFriction="20.5" StaticFriction="30.5" Restitution="0.5">
+          <CX Type="Asphalt" FrictionMultiplier="1.0" WheelRollFriction="0.01"/>
+      </Material>
+
+      <Material Name="Default" DynamicFriction="0.5" StaticFriction="0.5" Restitution="0.5"/>
+      <Material Name="Brick" DynamicFriction="0.5" StaticFriction="0.5" Restitution="0"/>
+      <Material Name="Spring" DynamicFriction="0.5" StaticFriction="0.5" Restitution="0"/>
+   </Materials>
+   <Objects>
+      <Static Name="Ground" Group="Static" Transform="1 0 0 0 1 0 0 0 1 0 0 0" >
+         <Geometry>
+            <!--Plane Level="0" Normal="0 1 0" Material="Ground"/-->
+            <TriMesh Geometry="geometry/collision.mesh" SubmeshID="0" Cookie="geometry/collision.pmesh" Material="Ground"/>
+         </Geometry>
+      </Static>
+      <!--Dynamic Name="dyno1" MassTransform="1 0 0 0 1 0 0 0 1 0 0 0" transform="1 0 0 0 1 0 0 0 1 0 15 15" Group="Dynamic">
+         <Geometry>
+            <Sphere radius="2" transform="1 0 0 0 1 0 0 0 1 1 0 0"/>
+            <Box transform="1 0 0 0 1 0 0 0 1 0 0 0" size="4 1 4"/>
+            <Capsule transform="1 0 0 0 1 0 0 0 1 0 0 0" radius="1" height="5"/>
+         </Geometry>
+      </Dynamic>
+      <Dynamic Name="dyno2" Group="Dynamic" MassTransform="1 0 0 0 1 0 0 0 1 0 0 0" transform="1 0 0 0 1 0 0 0 1 0 10 15">
+         <Geometry>
+            <Sphere radius="2" transform="1 0 0 0 1 0 0 0 1 1 0 0" Material="Spring"/>
+            <Capsule transform="1 0 0 0 1 0 0 0 1 0.5 0 0.5" radius="1" height="5" Material="Spring"/>
+         </Geometry>
+      </Dynamic>
+      <Trigger Name="tri1">
+         <Geometry>
+            <Sphere radius="2" transform="1 0 0 0 1 0 0 0 1 1 0 15"/>
+            <Capsule transform="1 0 0 0 1 0 0 0 1 0.5 0 20.5" radius="1" height="5"/>
+         </Geometry>
+      </Trigger>
+      <Character Name="char1" Group="Player" transform="1 0 0 0 1 0 0 0 1 30 0 25.2">
+         <Geometry>
+            <Capsule transform="1 0 0 0 1 0 0 0 1 0.5 0 0.5" radius="1" height="5" Material="Spring"/>
+         </Geometry>
+         <States Default="0">
+            <State Id="blabla" Group="Player" Colliisons="0" Dynamics="0"/>
+            <State Id="1" Mask="Dead"/>
+         </States>
+      </Character>
+      <Character Name="char2" Group="Enemy" transform="1 0 0 0 1 0 0 0 1 0 0 25">
+         <Geometry>
+            <Capsule transform="1 0 0 0 1 0 0 0 1 0.5 0 0.5" radius="1.3" height="6" Material="Spring"/>
+         </Geometry>
+      </Character-->
+   </Objects>
+</Settings>

@@ -1,0 +1,168 @@
+<Storage default_blend="0.3">
+	<Animations>
+		<Idle>
+			<Link to="Run" blend_factor="0.1"/>
+		</Idle>
+		<Walk>
+			<Event name="StepLeft" time="0.5"/>
+			<Event name="StepRight" time="1.1"/>
+		</Walk>
+		<Run>
+			<Event name="StepLeft" time="0.13"/>
+			<Event name="StepRight" time="0.5"/>
+			<Link to="Idle" blend_factor="0.15"/>
+			<Link to="Jump" blend_factor="0.8"/>
+		</Run>
+		<IdleJump looped="false">
+			<Link to="Idle" blend_factor="0.1"/>
+		</IdleJump>
+		<RunJump>
+			<Link to="Run" blend_factor="0.1"/>
+			<Link to="KickJumpRun" blend_factor="0.1"/>
+		</RunJump>
+		<WalkJump looped="false"/>
+		<KickJump looped="false">
+			<Event name="Hit" time="0.43"/>
+		</KickJump>
+		<KickJumpRun looped="false">
+			<Event name="Hit" time="0.33"/>
+			<Event name="Hit" time="0.11"/>
+			<Link  to="Run" blend_factor="0.1"/>
+			<Link  to="Walk" blend_factor="0.1"/>
+		</KickJumpRun>
+		<KickLowDouble repeatable="true">
+			<Event name="Hit" time="0.46"/>
+			<Event name="Hit" time="0.8"/>
+		</KickLowDouble>
+		<PunchLeftHigh looped="false" repeatable="false">
+			<Event name="PunchLeftHigh" time="0.0"/>
+			<Event name="Hit" time="0.43"/>
+			<Event name="Step" time="0.5"/>
+		</PunchLeftHigh>
+		<PunchRightHigh looped="false" repeatable="false">
+			<Event name="PunchRightHigh" time="0.0"/>
+			<Event name="Hit" time="0.36"/>
+			<Event name="Step" time="0.5"/>
+		</PunchRightHigh>
+		<PunchRightLow looped="false">
+			<Event name="PunchRightLow" time="0.0"/>
+			<Event name="Hit" time="0.33"/>
+			<Event name="Step" time="0.5"/>
+		</PunchRightLow>
+		<PunchLeftLow looped="false" repeatable="false">
+			<Event name="PunchLeftLow" time="0.0"/>
+			<Event name="Hit" time="0.4"/>
+			<Event name="Step" time="0.5"/>
+		</PunchLeftLow>
+		<PunchJump looped="false">
+			<Event name="PunchJump" time="0.0"/>
+			<Event name="Hit" time="0.66"/>
+		</PunchJump>
+		<UpperCoat looped="false">
+			<Event name="Hit" time="0.4"/>
+		</UpperCoat>
+		<ZidaneHit looped="false">
+			<Event name="Hit" time="0.36"/>
+			<Event name="Step" time="0.5"/>
+		</ZidaneHit>
+		<HitedForward looped="false" repeatable="true">
+			<Event name="Hited" time="0.0"/>
+			<Event name="Pain" time="0.1"/>
+		</HitedForward>
+		<Die looped="false">
+			<Event name="DeathScream" time="0.1"/>
+		</Die>
+		<StepForwardHand>
+			<Event name="Step" time="0.43"/>
+		</StepForwardHand>
+		<StepBackwardHand>
+			<Event name="Step" time="0.43"/>					
+		</StepBackwardHand>
+		<PunchBack looped="false" repeatable="true">
+			<Event name="PunchBack" time="0.0"/>
+			<Event name="Hit" time="0.33"/>
+		</PunchBack>
+		<PunchRotate looped="false">
+			<Event name="PunchRotate" time="0.0"/>
+			<Event name="Hit" time="0.5"/>
+			<Event name="Hit" time="0.26"/>
+		</PunchRotate>
+
+		<ThrowSmallGanster looped="false"/>
+		<ThrowBigGanster looped="false"/>
+		<ThrowMent looped="false"/>
+		<ThrowSpartakFan looped="false">
+			<Link to="IdleHand" blend_factor="0.1"/>
+		</ThrowSpartakFan>
+		<IdleHand>
+			<Link to="ThrowSpartakFan" blend_factor="0.1"/>
+		</IdleHand>		
+		<IdleJumpHand looped="false">
+			<Link to="IdleHand" blend_factor="0.1"/>
+		</IdleJumpHand>
+		<WalkJumpHand looped="false"/>
+		<WalkBackJump looped="false"/>
+		<WalkForwardClub/>
+
+		<PickupBarrel looped="false"/>
+
+
+		<DriveIdle/>
+		<DriveLeft looped="false"/>
+		<DriveRight looped="false"/>
+		<DriveDie looped="false"/>
+		<DriveChangeGear looped="false"/>
+
+		<!-- Bat Animations -->
+		<HitedClub looped="false" repeatable="true">
+			<Event name="Hited" time="0.0"/>
+			<Event name="Pain" time="0.1"/>
+		</HitedClub>
+
+		<IdleClub/>		
+		<PickupClub looped="false">
+			<Event name="Pickup" time = "1.03"/>
+		</PickupClub>
+
+		<ClubThrow looped="false">			
+			<Event name="Throw" time = "0.73"/>
+		</ClubThrow>
+
+		<ClubHitRight looped="false">
+			<Event name="Hit" time="0.76"/>
+		</ClubHitRight>
+
+
+		<!-- AK Animations -->
+		<IdleAK/>
+		<WalkForwardAK/>
+		<RunForwardAK/>
+		<ShootAK1 looped="false">
+			<Event name="Fire" time="0.3"/>
+		</ShootAK1>
+		<ShootAK3 looped="false">
+			<Event name="Fire" time="0.26"/>
+			<Event name="Fire" time="0.46"/>
+			<Event name="Fire" time="0.7"/>
+		</ShootAK3>
+
+		<HitedAK looped="false" repeatable="true">
+			<Event name="Hited" time="0.0"/>
+			<Event name="Pain" time="0.1"/>
+		</HitedAK>
+
+		<PickupAK looped="false">
+			<Event name="Pickup" time = "1.2"/>
+		</PickupAK>
+
+
+	</Animations>
+	<Aliases>
+		<Recover>
+			<Animation name="IdleHand"/>
+		</Recover>
+		<WalkBack>
+			<Animation name="StepBackwardHand"/>
+		</WalkBack>
+	</Aliases>
+</Storage>

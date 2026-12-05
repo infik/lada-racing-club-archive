@@ -1,0 +1,134 @@
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Level Walkmap Tool";
+	font	"default";
+	pos 	100,100,308,230;
+	closeicon;
+	caption;
+	border;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"text";
+	title	"none";
+	pos 	2,2,302,20;
+	id	RID_WT_FILENAME;
+	border;
+}
+
+window {class "text"; title "Net Step"; offsetbysize 0,1; offset 0,2; winsize 160,20;}
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; offset 4,0;
+	winsize 80,20;
+	id	RID_WT_NETSTEP_EDIT;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"XSize Limit";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 160,20;
+	id	RID_WT_XSIZE;
+}
+
+window
+{
+	class	"edit";
+	title	"200";
+	offsetbysize 1,0; offset 4,0;
+	winsize 80,20;
+	id	RID_WT_XSIZE_EDIT;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"YSize Limit";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 160,20;
+	id	RID_WT_YSIZE;
+}
+
+window
+{
+	class	"edit";
+	title	"200";
+	offsetbysize 1,0; offset 4,0;
+	winsize 80,20;
+	id	RID_WT_YSIZE_EDIT;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Test Block Height";
+	offsetbysize 0,1; offset 0,2; xpos 2;
+	winsize 160,20;
+	id	RID_WT_BLOCKHEIGHT;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; offset 4,0;
+	winsize 80,20;
+	id	RID_WT_BLOCKHEIGHT_EDIT;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Render";
+	offsetbysize 0,1; offset 0,2; xpos 2;
+	winsize 140,20;
+	id	RID_WT_RENDER;
+}
+
+window
+{
+	class	"button";
+	title	"Build";
+	offsetbysize 0,1;
+	offset 0,4;
+	xpos 2;
+	winsize 301,20;
+	id	RID_WT_BUILD;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Save";
+	offsetbysize 0,1;
+	offset 0,2;
+	id	RID_WT_SAVE;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Load";
+	offsetbysize 0,1;
+	offset 0,2;
+	id	RID_WT_LOAD;
+	border;
+}

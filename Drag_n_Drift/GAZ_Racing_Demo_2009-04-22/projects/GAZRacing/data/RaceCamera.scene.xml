@@ -1,0 +1,3 @@
+<RaceCamera Name="RaceCam">
+	<InsideCam InsidePoint="-0.4, 0.4, 0.1" XRotLimit="2.5" YRotLimit="0.4"/>
+</RaceCamera>

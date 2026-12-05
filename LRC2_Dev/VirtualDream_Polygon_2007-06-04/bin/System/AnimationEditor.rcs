@@ -1,0 +1,113 @@
+// VD Window Resource Script
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Animation Editor";
+	pos 	0,0,338,550;
+	closeicon;
+	caption;
+	border;
+	center;
+	makewindow;
+	menu "File"
+	{
+		mitem "New",RID_AE_NEW;
+		mitem "Open",RID_AE_OPEN;
+		mitem "Close",RID_AE_CLOSE;
+		mitem_separator;
+		mitem "Save",RID_AE_SAVE;
+		mitem "Save As",RID_AE_SAVE_AS;
+		mitem_separator;
+		mitem "Exit",RID_AE_EXIT;
+	}
+	menu "Edit"
+	{
+		mitem "New State",RID_AE_NEWSTATE;
+		mitem "Load Bones froma *.a file",RID_AE_LOAD_BONES_FROM_AFILE;
+	}
+}
+
+
+// Childs
+
+window { class "text"; title "Bones"; pos 2,0,50,26;}
+window { class "text"; title "0"; offset 50,0;id RID_AE_BONES_NUM;}
+window
+{
+	class	"list";
+	title	"list";
+	pos 	2,20,330,200;
+	id		RID_AE_BONES_LIST;
+	border;
+	invborder;
+}
+
+window { class "text"; title "States" pos 2,244,50,26;}
+window
+{
+	class	"list";
+	title	"list";
+	pos 	2,244,330,200;
+	id		RID_AE_STATES_LIST;
+	border;
+	invborder;
+}
+
+window
+{
+	class	"button";
+	title 	" Rename ";
+	offsetbysize 0,1;
+	offset 0,2;
+	winsize 81,26;
+	id		RID_AE_STATE_RENAME;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	" Add ";
+	offsetbysize 1,0;
+	offset 2,0;
+	id		RID_AE_STATE_ADD;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	" Del ";
+	offsetbysize 1,0;
+	offset 2,0;
+	id		RID_AE_STATE_DEL;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	" Edit ";
+	offsetbysize 1,0;
+	offset 2,0;
+	id		RID_AE_STATE_EDIT;
+	border;
+}
+
+window
+{
+	class	"edit";
+	title 	"";
+	offsetbysize 0,1;
+	offset 0,2;
+	xpos 2;
+	winsize 330,28;
+	id		RID_AE_STATE_NAME_EDIT;
+	border;
+}
+
+
+

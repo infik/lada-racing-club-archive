@@ -1,0 +1,217 @@
+<Node Name="Scene Root" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+    <Childs>
+        <Node Name="Car" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+            <Childs>
+                <Node Name="Chrome" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Chrome.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Metal" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Dno" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Dno.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Simple" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Light_Front" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Light_Front.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Lights" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Light_Front_Fog" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Light_Front_Fog.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Lights" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Light_Left" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Light_Left.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Lights" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Light_Rear" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Light_Rear.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Lights" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Light_Right" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Light_Right.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Lights" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Light_Stop" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Light_Stop.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Lights" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Metal" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Metal.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Metal" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Mirror" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Mirror.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Mirror" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Plastic" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Plastic.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Simple" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Salon" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Salon.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Salon" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.759318, -0.455852, 1.57615" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Simple" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.759, -0.456, 1.577" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Simple" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.759, -0.456, -1.307" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Simple" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.759, -0.456, -1.307" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Simple" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Wheel_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.759096, -0.456285, 1.57657" Activated="1">
+                    <Childs>
+                        <Node Name="Bolti_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.41859e-005, 5.96046e-008, 2.38419e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Bolti_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:BrakeDisk" />
+                                <Surface Geometry="geometry/Bolti_FL.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:WheelBolt" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Rim_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.41859e-005, 5.96046e-008, 2.38419e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Rim" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 5.96046e-008, 0" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Tyre" />
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.759042, -0.456285, 1.57657" Activated="1">
+                    <Childs>
+                        <Node Name="Bolti_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 1.74846e-007" Z_Axis="0, -1.74846e-007, 1" Position="1.40667e-005, 5.96046e-008, 7.15256e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Bolti_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:BrakeDisk" />
+                                <Surface Geometry="geometry/Bolti_FR.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:WheelBolt" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Rim_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 1.74846e-007" Z_Axis="0, -1.74846e-007, 1" Position="1.40667e-005, 5.96046e-008, 7.15256e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Rim" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 1.74846e-007" Z_Axis="0, -1.74846e-007, 1" Position="1.19209e-007, 5.96046e-008, 2.38419e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Tyre" />
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.759096, -0.456286, -1.30717" Activated="1">
+                    <Childs>
+                        <Node Name="Bolti_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.41859e-005, -5.96046e-008, 4.76837e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Bolti_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:BrakeDisk" />
+                                <Surface Geometry="geometry/Bolti_RL.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:WheelBolt" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Rim_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.41859e-005, -5.96046e-008, 4.76837e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Rim" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.19209e-007, -5.96046e-008, 0" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Tyre" />
+                            </SceneObjects>
+                        </Node>
+						<Node Name="LeftBurnout" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+							<Childs>
+								<Node ref="/BasicBurnoutParticleL.xml"/>
+							</Childs>
+						</Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.759043, -0.456286, -1.30717" Activated="1">
+                    <Childs>
+                        <Node Name="Bolti_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 1.74846e-007" Z_Axis="0, -1.74846e-007, 1" Position="1.40667e-005, 5.96046e-008, 4.76837e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Bolti_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:BrakeDisk" />
+                                <Surface Geometry="geometry/Bolti_RR.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:WheelBolt" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Rim_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 1.74846e-007" Z_Axis="0, -1.74846e-007, 1" Position="1.40667e-005, 5.96046e-008, 4.76837e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Rim" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 1.74846e-007" Z_Axis="0, -1.74846e-007, 1" Position="0, 5.96046e-008, 2.38419e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Tyre" />
+                            </SceneObjects>
+                        </Node>
+						<Node Name="RightBurnout" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+							<Childs>
+								<Node ref="/BasicBurnoutParticleR.xml"/>
+							</Childs>
+						</Node>
+                    </Childs>
+                </Node>
+                <Node Name="Windows" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Windows.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Windows" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body" X_Axis="1, 0, 1.74846e-007" Y_Axis="0, 1, 0" Z_Axis="-1.74846e-007, 0, 1" Position="9.68575e-008, 0.0696604, -0.0288057" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Grom:Varnish" />
+                    </SceneObjects>
+                </Node>
+				<Node Name="WheelSkidParticles" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+					<Childs>
+						<Node Name="Wheel0Smoke" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.759042, -0.456285, 1.57657" Activated="1">		
+							<Childs>
+								<Node ref="/BasicSkidParticle.xml"/>
+							</Childs>
+						</Node>
+						<Node Name="Wheel1Smoke" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.759096, -0.456285, 1.57657" Activated="1">
+							<Childs>
+								<Node ref="/BasicSkidParticle.xml"/>
+							</Childs>
+						</Node>
+						<Node Name="Wheel2Smoke" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.759043, -0.456286, -1.30717" Activated="1">
+							<Childs>
+								<Node ref="/BasicSkidParticle.xml"/>
+							</Childs>
+						</Node>
+						<Node Name="Wheel3Smoke" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.759096, -0.456286, -1.30717" Activated="1">
+							<Childs>
+								<Node ref="/BasicSkidParticle.xml"/>
+							</Childs>
+						</Node>
+						<!--Node Name="Lurnout" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.759096, -0.456286, -1.30717" Activated="1">
+							<Childs>
+								<Node ref="/emptyScene.xml"/>
+							</Childs>
+						</Node-->
+					</Childs>
+				</Node>
+            </Childs>
+        </Node>
+	</Childs>
+</Node>

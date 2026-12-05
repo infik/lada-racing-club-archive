@@ -1,0 +1,223 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 90000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera -5.463164,3.323328,2.594477,1.077731,1.103637,1.811065,1.077731,1.103637,1.811065,-5.463164,3.323328,2.594477,0.325000,1.690000,0.000000,6.951552;
+}
+
+group "Scene Root" 
+{
+	uid 49 25080760
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -2.415923,-0.326676,-0.946478,2.415923,1.238208,0.946440
+	dwflags 1
+	plvl 512
+	lodgroup 1
+	child group "Car" 
+{
+	uid 50 25435136
+	coords 0.000000,0.455766,-0.000019,0.000000,0.000000,0.000000
+	obbdata -2.415923,-0.782442,-0.946459,2.415923,0.782442,0.946459
+	dwflags 0
+	plvl 500
+	attr "name" "Car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "353330656"
+	attr "dwParent" "53901280"
+	attr "group" "1"
+	child gobj "Car" 
+{
+	uid 51 25441976
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_volga.g" 0 0.000000
+	coords 0.000000,-0.456289,-0.000001,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "backlight_0" 
+{
+	uid 71 80455000
+	dwflags 1073747521
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_volga.g" 1 0.000000
+	coords 0.000000,-0.456289,-0.000001,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 1024
+	attr "fx_LightAmbient" "flt4 (0.30, 0.30, 0.30, 1.00)"
+	attr "fx_Script" "flt1 (0.80)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Front_Light" 
+{
+	uid 72 80457464
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_volga.g" 2 0.000000
+	coords 0.000000,-0.456289,-0.000001,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_reflectivity" "flt1 (0.90)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Stoplight_0" 
+{
+	uid 73 80349880
+	dwflags 1073747009
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_volga.g" 3 0.000000
+	coords 0.000000,-0.456289,-0.000001,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 1024
+	attr "fx_LightAmbient" "flt4 (0.30, 0.30, 0.30, 1.00)"
+	attr "fx_Script" "flt1 (0.80)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_FL" 
+{
+	uid 74 80352344
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_volga.g" 4 0.000000
+	coords 0.000000,-0.456289,-0.000001,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_LightAmbient" "flt4 (0.30, 0.30, 0.30, 1.00)"
+	attr "fx_Script" "flt1 (0.80)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_FR" 
+{
+	uid 75 80355280
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_volga.g" 5 0.000000
+	coords 0.000000,-0.456289,-0.000001,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_LightAmbient" "flt4 (0.30, 0.30, 0.30, 1.00)"
+	attr "fx_Script" "flt1 (0.80)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_RL" 
+{
+	uid 76 80358032
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_volga.g" 6 0.000000
+	coords 0.000000,-0.456289,-0.000001,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_LightAmbient" "flt4 (0.30, 0.30, 0.30, 1.00)"
+	attr "fx_Script" "flt1 (0.80)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_RR" 
+{
+	uid 77 80360496
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_volga.g" 7 0.000000
+	coords 0.000000,-0.456289,-0.000001,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_LightAmbient" "flt4 (0.30, 0.30, 0.30, 1.00)"
+	attr "fx_Script" "flt1 (0.80)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Windows" 
+{
+	uid 78 80363216
+	dwflags 1073747009
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_volga.g" 8 0.000000
+	coords 0.000000,-0.456289,-0.000001,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 1024
+	attr "fx_LightAmbient" "flt4 (0.30, 0.30, 0.30, 1.00)"
+	attr "fx_Script" "flt1 (0.80)"
+	attr "fx_glossiness" "flt1 (0.95)"
+	attr "fx_opacity" "flt1 (0.75)"
+	attr "fx_reflectivity" "flt1 (0.25)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap_alpha"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+}
+
+}
+

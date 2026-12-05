@@ -1,0 +1,362 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MaterialLibrary>
+  <Material Name="LRC2Polygon:double_1" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom02_alpha.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:double_4" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom08_alpha.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:double_3" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom05_alfa.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:double_2" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom04_alpha.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:double_0" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Estakada_Alpha.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses1_4" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom08.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses1_7" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom10.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses1_18" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom04.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses1_8" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom2.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses1_1" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Metall_Gate.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses1_13" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/RakushkaGafr_3.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses1_10" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/RakushkaGafr_1.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses1_0" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Estakada.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses1_12" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/RakushkaGafr_2.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses1_19" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom09.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses1_6" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom10_alpha.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_3" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom07.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_2" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom05.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_16" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom01.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_1" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Metall_Gate.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_13" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/RakushkaGafr_3.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_14" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Tualet_Blue.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_5" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom1.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_15" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Zabor_Beton.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_20" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom02.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_17" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom03.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_11" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom3.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:houses2_9" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom3_alpha.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Houses2_ldr.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Houses2_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:road_6" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Road_Mrks2.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Road.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Road_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:road_5" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Road_Asphalt_Tile.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Road.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Road_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:road_3" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Ploshadka_Wall2.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Road.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Road_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:road_4" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/PolosatiyBeton.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Road.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Road_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:road_0" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Grass_tile.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Road.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Road_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:road_2" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Ploshadka_Budka1.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Road.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Road_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:road_1" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/LeghachiyPolicay.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Road.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Road_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:road_7" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Road_Mrks_1.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Road.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Road_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__10" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom04.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__5" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom02.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__11" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom07.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__2" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom09.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__9" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom03.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__8" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom02.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__7" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom01.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__4" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom09.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__1" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Object_Stolb.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__6" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Reklama_Big.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__3" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/dom2.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vtx__0" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Estakada_Alpha.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:zabor_5" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Zabor_Beton.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Zabor.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Zabor_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:zabor_1" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Metall_Gate.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Zabor.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Zabor_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:zabor_4" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/ShumopodavitelnayaStena.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Zabor.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Zabor_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:zabor_2" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Ploshadka_Wall2.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Zabor.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Zabor_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:zabor_3" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/PolosatiyBeton.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Zabor.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Zabor_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:zabor_0" Extends="Houses:LightMap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Grass_tile.dds" />
+      <Texture Name="LightMapRGB" Value="/loc/LRC2Polygon/textures/LM_Zabor.dds" />
+      <Texture Name="LightMapL16" Value="/loc/LRC2Polygon/textures/LM_Zabor_l16.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:zaglushka" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Road_Asphalt_Tile.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:vertex" Extends="Houses:DoubleSided">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Tree_All_Barks.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Polygon:alpha" Extends="Houses:DoubleSidedMask">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Polygon/textures/Tree_All_Leaves.dds" />
+    </Parameters>
+  </Material>
+</MaterialLibrary>

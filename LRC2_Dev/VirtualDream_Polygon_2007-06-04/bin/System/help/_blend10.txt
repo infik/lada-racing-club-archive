@@ -1,0 +1,1 @@
+Blend factor is (1 - Rd, 1 - Gd, 1 - Bd, 1 - Ad). 

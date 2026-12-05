@@ -1,0 +1,82 @@
+<Stat>
+	<StatGroup Name="mip0">
+		<DataBlocks Tag="TMIP">
+			<DataBlock Params="827611204, 1024, 1024, 4" Size="524288" Count="2"/>
+			<DataBlock Params="827611204, 2048, 1024, 4" Size="1048576" Count="1"/>
+			<DataBlock Params="827611204, 2048, 2048, 4" Size="2097152" Count="2"/>
+			<DataBlock Params="894720068, 1024, 512, 4" Size="524288" Count="2"/>
+		</DataBlocks>
+	</StatGroup>
+	<StatGroup Name="mip1">
+		<DataBlocks Tag="TMIP">
+			<DataBlock Params="827611204, 512, 512, 3" Size="131072" Count="2"/>
+			<DataBlock Params="827611204, 1024, 512, 3" Size="262144" Count="1"/>
+			<DataBlock Params="827611204, 1024, 1024, 3" Size="524288" Count="2"/>
+			<DataBlock Params="894720068, 512, 256, 3" Size="131072" Count="2"/>
+		</DataBlocks>
+	</StatGroup>
+	<StatGroup Name="mip2">
+		<DataBlocks Tag="TMIP">
+			<DataBlock Params="827611204, 256, 256, 2" Size="32768" Count="2"/>
+			<DataBlock Params="827611204, 512, 256, 2" Size="65536" Count="1"/>
+			<DataBlock Params="827611204, 512, 512, 2" Size="131072" Count="2"/>
+			<DataBlock Params="894720068, 256, 128, 2" Size="32768" Count="2"/>
+		</DataBlocks>
+	</StatGroup>
+	<StatGroup Name="mip3">
+		<DataBlocks Tag="TMIP">
+			<DataBlock Params="827611204, 128, 128, 1" Size="8192" Count="2"/>
+			<DataBlock Params="827611204, 256, 128, 1" Size="16384" Count="1"/>
+			<DataBlock Params="827611204, 256, 256, 1" Size="32768" Count="2"/>
+			<DataBlock Params="894720068, 128, 64, 1" Size="8192" Count="2"/>
+		</DataBlocks>
+	</StatGroup>
+	<StatGroup Name="lod0">
+		<DataBlocks Tag="IB  ">
+			<DataBlock Params="2, 524288, 0, 0" Size="524288" Count="4"/>
+		</DataBlocks>
+		<DataBlocks Tag="VB  ">
+			<DataBlock Params="0, 2097152, 0, 0" Size="2097152" Count="1"/>
+		</DataBlocks>
+		<DataBlocks Tag="TMIP">
+			<DataBlock Params="21, 1024, 1024, 1" Size="4194304" Count="2"/>
+			<DataBlock Params="81, 1024, 1024, 1" Size="2097152" Count="2"/>
+		</DataBlocks>
+	</StatGroup>
+	<StatGroup Name="lod1">
+		<DataBlocks Tag="IB  ">
+			<DataBlock Params="2, 262144, 0, 0" Size="262144" Count="4"/>
+		</DataBlocks>
+		<DataBlocks Tag="VB  ">
+			<DataBlock Params="0, 2097152, 0, 0" Size="2097152" Count="1"/>
+		</DataBlocks>
+		<DataBlocks Tag="TMIP">
+			<DataBlock Params="21, 512, 512, 1" Size="1048576" Count="2"/>
+			<DataBlock Params="81, 512, 512, 1" Size="524288" Count="2"/>
+		</DataBlocks>
+	</StatGroup>
+	<StatGroup Name="lod2">
+		<DataBlocks Tag="IB  ">
+			<DataBlock Params="2, 262144, 0, 0" Size="262144" Count="4"/>
+		</DataBlocks>
+		<DataBlocks Tag="VB  ">
+			<DataBlock Params="0, 1048576, 0, 0" Size="1048576" Count="1"/>
+		</DataBlocks>
+		<DataBlocks Tag="TMIP">
+			<DataBlock Params="21, 256, 256, 1" Size="262144" Count="2"/>
+			<DataBlock Params="81, 256, 256, 1" Size="131072" Count="2"/>
+		</DataBlocks>
+	</StatGroup>
+	<StatGroup Name="lod3">
+		<DataBlocks Tag="IB  ">
+			<DataBlock Params="2, 65536, 0, 0" Size="65536" Count="4"/>
+		</DataBlocks>
+		<DataBlocks Tag="VB  ">
+			<DataBlock Params="0, 524288, 0, 0" Size="524288" Count="1"/>
+		</DataBlocks>
+		<DataBlocks Tag="TMIP">
+			<DataBlock Params="21, 128, 128, 1" Size="65536" Count="2"/>
+			<DataBlock Params="81, 128, 128, 1" Size="32768" Count="2"/>
+		</DataBlocks>
+	</StatGroup>
+</Stat>

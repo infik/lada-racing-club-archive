@@ -1,0 +1,1 @@
+Linearly blend this texture stage, using the interpolated alpha from each vertex. S = Arg1*(Alpha)+Arg2*(1-Alpha)

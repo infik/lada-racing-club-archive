@@ -1,0 +1,42 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 60000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 0.000000,16.829418,-10.806046,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,-1.000000,0.000000,0.000000,0.000000,1.000000;
+}
+
+group "Scene Root" 
+{
+	uid 36 25803868
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -0.100000,-0.100000,-0.100000,0.100000,0.100000,0.100000
+	dwflags 1
+	plvl 512
+	lodgroup 1
+	child gobj "Dynamic_Box_2" 
+{
+	uid 39 47675012
+	dwflags 5697
+	tech "model"
+	mesh_lods 1
+	"resources\dynamicobjects\dynamic_box_2.g" 0 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "ambientlight"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+}
+

@@ -1,0 +1,190 @@
+// VD Window Resource Script
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Animation Track Viewer";
+	pos 	0,0,800,110;
+	closeicon;
+	caption;
+	border;
+	center;
+	makewindow;
+	menu "File"
+	{
+		//mitem "New",RID_AE_NEW;
+		mitem "Load animation track file",RID_ATV_CHANGE_FILE;
+		mitem "Load mesh",RID_ATV_SETMESH;
+		//mitem "Close",RID_AE_CLOSE;
+		//mitem_separator;
+		//mitem "Save",RID_AE_SAVE;
+		//mitem "Save As",RID_AE_SAVE_AS;
+		mitem_separator;
+		mitem "Exit",RID_AE_EXIT;
+	}
+	menu "Rigid"
+	{
+		mitem "Load Rigid Body file",RID_AE_NEWSTATE;
+		mitem "Save as ...",RID_AE_LOAD_BONES_FROM_AFILE;
+		mitem "Save",RID_AE_NEWSTATE;
+		mitem_separator;
+		mitem "Show Rigid Body",RID_AE_NEWSTATE;
+
+	}
+}
+
+// Childs
+window { class "slider"; pos 2,0,792,20; border; invborder; id RID_ATV_FRAME_SLIDER;}
+
+//window { class "text"; title "Bones"; pos 2,2,50,20;}
+//window { class "text"; title "0"; offset 50,0;id RID_AE_BONES_NUM;}
+
+/*window
+{
+	class	"button";
+	title 	"Change File";
+	offsetbysize 0,1;
+	offset 0,2;
+	winsize 120,20;
+	id		RID_ATV_CHANGE_FILE;
+	border;
+}*/
+
+window { class "text"; title "Frame"; pos 4,22,1,1; winsize 50,20;}
+
+window
+{
+	class	"edit";
+	title 	"0";
+	offsetbysize 1,0;
+	offset 2,0;
+	//winsize 330,22;
+	id		RID_ATV_EDIT_FRAME;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	"Play";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 60,20;
+	id		RID_ATV_PLAY;
+	border;
+	flip;
+}
+
+window
+{
+	class	"button";
+	title 	"Hide Mesh";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 90,20;
+	id		RID_ATV_HIDEMESH;
+	border;
+	flip;
+}
+
+window
+{
+	class	"button";
+	title 	"W";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 28,20;
+	id		RID_ATV_WIREFRAMEMESH;
+	border;
+	flip;
+}
+
+
+/*
+window
+{
+	class	"button";
+	title 	"*.g";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 295,20;
+	id		RID_ATV_SETMESH;
+	border;
+	
+}*/
+
+window { class "text"; title "Range"; offsetbysize 1,0; offset 2,0; winsize 50,20;}
+
+window
+{
+	class	"edit";
+	title 	"0";
+	offsetbysize 1,0;
+	offset 2,0;
+	//winsize 330,22;
+	id		RID_ATV_EDIT_FRAME_START;
+	border;
+}
+
+window
+{
+	class	"edit";
+	title 	"0";
+	offsetbysize 1,0;
+	offset 2,0;
+	//winsize 330,22;
+	id		RID_ATV_EDIT_FRAME_END;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	"U";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 28,20;
+	id		RID_ATV_PLAYRANGE;
+	flip;
+	border;
+}
+
+window { class "text"; title "Fps"; offsetbysize 1,0; offset 10,0; winsize 30,20;}
+
+window
+{
+	class	"edit";
+	title 	"15";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 50,20;
+	id		RID_ATV_FPS;
+	border;
+}
+
+
+//window { class "text"; title "Current State: "; offsetbysize 1,0; offset 10,0; winsize 80,20;}
+
+window
+{
+	class	"button";
+	title 	"Copy Data";
+	offsetbysize 1,0;
+	offset 10,0;
+	winsize 100,20;
+	id		RID_ATV_COPYDATA_TO_CURRENTSTATE;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	"Get Data";
+	offsetbysize 1,0;
+	offset 2,0;
+	//winsize 200,20;
+	id		RID_ATV_GETDATA_TO_CURRENTSTATE;
+	border;
+}

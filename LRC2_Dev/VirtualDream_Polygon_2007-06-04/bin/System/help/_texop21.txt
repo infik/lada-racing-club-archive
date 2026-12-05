@@ -1,0 +1,1 @@
+Similar to D3DTOP_MODULATECOLOR_ADDALPHA, but use the inverse of the color of the first argument. This operation is supported only for color operations (D3DTSS_COLOROP). S = (1-Arg1rgb)*Arg2rgb + Arg1a

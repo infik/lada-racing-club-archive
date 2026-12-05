@@ -1,0 +1,50 @@
+<MaterialLibrary>
+   <Material Name="Car:Simple" Effect="/shaders/diffuse.fx">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:BodyPaint" Effect="/shaders/metal_flake.fxo">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+         <Texture Name="EnvMapRGB" Value="/textures/envmap_rgb.dds"/>
+         <Texture Name="EnvMapL16" Value="/textures/envmap_l16.dds"/>
+         <Texture Name="BumpNoiseMap" Value="/textures/bumpnoise512.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:Chrome" Effect="/shaders/metal.fx">
+      <Parameters>
+         <Texture Name="EnvMap" Value="/textures/sky.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:Tyre" Effect="/shaders/normal.fx">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:Glass" Effect="/shaders/diffuse.fx">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="textures/checker_high.dds"/>
+         <Texture Name="EnvMap" Value="/textures/sky.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:SalonVelvet" Effect="/shaders/velvet.fx">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:SalonLeather" Effect="/shaders/normal.fx">
+   </Material>
+   <Material Name="Car:SalonPanel" Effect="/shaders/diffuse.fx">
+   </Material>
+   <Material Name="Car:SalonPlastic" Effect="/shaders/normal.fx">
+   </Material>
+   <Material Name="Car:SalonFabric" Effect="/shaders/normal.fx">
+   </Material>
+   <Material Name="Car:Lights" Effect="/shaders/diffuse.fx">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+         <Texture Name="EnvMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+</MaterialLibrary>

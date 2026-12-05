@@ -1,0 +1,361 @@
+<MaterialLibrary>
+    <Material Name='double_1' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom02_alpha.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='double_4' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom08_alpha.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='double_3' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom05_alfa.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='double_2' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom04_alpha.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='double_0' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Estakada_Alpha.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='houses1_4' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom08.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='houses1_7' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom10.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='houses1_18' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom04.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='houses1_8' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom2.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses_l16.dds'/>          
+        </Parameters>
+    </Material>
+    <Material Name='houses1_1' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Metall_Gate.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses_l16.dds'/>          
+        </Parameters>
+    </Material>
+    <Material Name='houses1_13' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/RakushkaGafr_3.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses_l16.dds'/>          
+        </Parameters>
+    </Material>
+    <Material Name='houses1_10' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/RakushkaGafr_1.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses_l16.dds'/>          
+        </Parameters>
+    </Material>
+    <Material Name='houses1_0' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Estakada.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses_l16.dds'/>          
+        </Parameters>
+    </Material>
+    <Material Name='houses1_12' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/RakushkaGafr_2.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses_l16.dds'/>          
+        </Parameters>
+    </Material>
+    <Material Name='houses1_19' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom09.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses_l16.dds'/>          
+        </Parameters>
+    </Material>
+    <Material Name='houses1_6' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom10_alpha.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses_l16.dds'/>          
+        </Parameters>
+    </Material>
+    <Material Name='houses2_3' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom07.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='houses2_2' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom05.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='houses2_16' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom01.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='houses2_1' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Metall_Gate.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='houses2_13' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/RakushkaGafr_3.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='houses2_14' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Tualet_Blue.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='houses2_5' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom1.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='houses2_15' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Zabor_Beton.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='houses2_20' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom02.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='houses2_17' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom03.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='houses2_11' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom3.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='houses2_9' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom3_alpha.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Houses2_ldr.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Houses2_l16.dds'/>         
+        </Parameters>
+    </Material>
+    <Material Name='road_6' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Road_Mrks2.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Road.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Road_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='road_5' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Road_Asphalt_Tile.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Road.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Road_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='road_3' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Ploshadka_Wall2.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Road.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Road_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='road_4' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/PolosatiyBeton.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Road.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Road_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='road_0' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Grass_tile.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Road.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Road_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='road_2' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Ploshadka_Budka1.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Road.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Road_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='road_1' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/LeghachiyPolicay.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Road.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Road_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='road_7' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Road_Mrks_1.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Road.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Road_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__10' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom04.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__5' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom02.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__11' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom07.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__2' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom09.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__9' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom03.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__8' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom02.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__7' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom01.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__4' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom09.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__1' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Object_Stolb.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__6' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Reklama_Big.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__3' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/dom2.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vtx__0' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Estakada_Alpha.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='zabor_5' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Zabor_Beton.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Zabor.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Zabor_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='zabor_1' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Metall_Gate.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Zabor.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Zabor_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='zabor_4' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/ShumopodavitelnayaStena.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Zabor.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Zabor_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='zabor_2' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Ploshadka_Wall2.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Zabor.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Zabor_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='zabor_3' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/PolosatiyBeton.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Zabor.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Zabor_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='zabor_0' Effect='/shaders/lightmapHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Grass_tile.dds'/>
+            <Texture Name='LightMapRGB' Value='/textures/plochadka/LM_Zabor.dds'/>
+            <Texture Name='LightMapL16' Value='/textures/plochadka/LM_Zabor_l16.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='zaglushka' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Road_Asphalt_Tile.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='vertex' Effect='/shaders/vtxlightHDR.fx'>
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Tree_All_Barks.dds'/>
+        </Parameters>
+    </Material>
+    <Material Name='alpha' Effect='/shaders/vtxlightHDR.fx' Technique="alpha_test">
+        <Parameters>
+            <Texture Name='DiffuseMap' Value='/textures/plochadka/Tree_All_Leaves.dds'/>
+        </Parameters>
+    </Material>
+</MaterialLibrary>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<ObjectCluster Name='Grom'>
+	<VehicleCarX Name="Car" Mass="1200" MassTransform="1 0 0 0 1 0 0 0 1 0 -0.25 0.3" MassSpaceInertia="1750 1750 420" transform="1 0 0 0 1 0 0 0 1 40 4 0" Group="Dynamic">
+	   <Geometry>
+	      <Box transform="1 0 0 0 1 0 0 0 1 0 -0.1 0" size="1.9 0.7 4.4"/>
+	   </Geometry>
+		<Triggers>
+			<Trigger Name="NearTrigger" AxisAngle="0 0 1 0" Position="0 0 0" Events="Enter Leave">
+				<Geometry>
+					<Box Name="Box1MeterGeom" Size="3.5 0.1 7.0" AxisAngle="0.0 1.0 0.0 0.0" Position="0.0 0.1 0.0"/>
+				</Geometry>
+			</Trigger>
+		</Triggers>
+	   <Transmission GearType="RWD" GearAuto="1" DiffBlockCoef="30.000"/>
+	   <Engine MaxTorque="180.000" MaxTorqueRPM="5000.000"/>
+	   <Brakes MaxTorque="3000.000" FrontBalance="0.67" Abs="1" TC="0"/>
+	   <Wheels>
+	      <Front TyreType="Sport" Radius="0.37" Width="260" Profile="30"/>
+	      <Rear TyreType="Sport" Radius="0.37" Width="260" Profile="30"/>
+	   </Wheels>
+	   <Suspension Ackerman="0.000">
+	      <Front SpringLen="0.16" SpringCoef="50000.000" Stabilizer="30000.000" AbsorbCoef="3500.000" BaseWidth="1.4" BaseY="-0.30" BaseZ="1.540" ToeIn="0.000" ToeOut="-1.000" Caster="4.000"/>
+	      <Rear SpringLen="0.16" SpringCoef="30000.000" Stabilizer="13000.000" AbsorbCoef="2000.000" BaseWidth="1.4" BaseY="-0.30" BaseZ="-1.360" ToeIn="0.000" ToeOut="1.000" Caster="0.000"/>
+	   </Suspension>
+	   <Aero CX="0.350" SX="2.200" FrontDownForce="20.000" RearDownForce="50.000"/>
+	</VehicleCarX>
+</ObjectCluster>

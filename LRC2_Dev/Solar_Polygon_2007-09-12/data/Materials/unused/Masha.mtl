@@ -1,0 +1,17 @@
+<MaterialLibrary>
+<!--  <Material Name="Masha:Body" Effect="shaders/diffuse.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/characters/Masha/textures/body_df1.dds"/>
+    </Parameters>
+  </Material>
+  <Material Name="Masha:Eyelashes" Effect="shaders/diffuse.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/characters/Masha/textures/body_df1.dds"/>
+    </Parameters>
+  </Material>
+  <Material Name="Masha:Eyelid" Effect="shaders/diffuse.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/characters/Masha/textures/body_df1.dds"/>
+    </Parameters>
+  </Material>-->
+</MaterialLibrary>

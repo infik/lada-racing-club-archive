@@ -1,0 +1,7 @@
+#ifndef _LIGHTMAP_FLAGS_H_
+#define _LIGHTMAP_FLAGS_H_
+
+#define VDLIGHTMAP_FLAG_SHOW		1
+#define VDLIGHTMAP_FLAG_NORMALS_ONLY	2
+
+#endif

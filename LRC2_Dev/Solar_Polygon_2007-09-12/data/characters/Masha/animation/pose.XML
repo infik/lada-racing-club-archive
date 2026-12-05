@@ -1,0 +1,242 @@
+<Joint Name="MX_Pivot" Position="0, 0, 0" X_Axis="1, 0, 0" Z_Axis="0, 0, 1" Y_Axis="0, 1, 0">
+    <Childs>
+        <Joint Name="Bip_Masha01" Position="119.426, 0.87103, 19.6828" X_Axis="-0.974034, -0.157558, 0.162585" Z_Axis="-0.168712, 0.0262324, -0.985316" Y_Axis="-0.15098, 0.987161, 0.0521332">
+            <Childs>
+                <Joint Name="Bip_Masha Footsteps01" Position="0.126461, -0.792325, -0.0210552" X_Axis="-0.974034, -0.15098, -0.168712" Z_Axis="0.162585, 0.0521332, -0.985316" Y_Axis="-0.157558, 0.987161, 0.0262324" />
+                <Joint Name="Bip_Masha Pelvis01" Position="0.0264046, -1.23236e-007, -7.52103e-007" X_Axis="-0.264058, 0.963584, 0.0421935" Z_Axis="0.920108, 0.238541, 0.310644" Y_Axis="-0.289267, -0.12085, 0.949589">
+                    <Childs>
+                        <Joint Name="Bip_Masha Spine04" Position="0.0840912, -0.00932124, 0.0170886" X_Axis="0.999506, 0.0286804, 0.0128318" Z_Axis="-0.00279528, -0.325605, 0.945502" Y_Axis="-0.0312955, 0.945071, 0.325364">
+                            <Childs>
+                                <Joint Name="Bip_Masha Spine05" Position="0.0984463, -7.43938e-007, -7.93769e-005" X_Axis="1, -9.2171e-009, 9.87351e-009" Z_Axis="1.34235e-008, -6.88903e-009, 1" Y_Axis="-9.19809e-009, 1, -4.2165e-009">
+                                    <Childs>
+                                        <Joint Name="Bip_Masha Spine06" Position="0.0984484, 6.66773e-007, -7.55508e-005" X_Axis="0.999233, -0.0367597, 0.0134663" Z_Axis="-0.0138733, -0.0108407, 0.999845" Y_Axis="0.036608, 0.999265, 0.0113423">
+                                            <Childs>
+                                                <Joint Name="Bip_Masha Spine07" Position="0.0984473, -4.56786e-007, -7.59146e-005" X_Axis="0.999233, -0.0367597, 0.0134663" Z_Axis="-0.0138733, -0.0108407, 0.999845" Y_Axis="0.036608, 0.999265, 0.0113423">
+                                                    <Childs>
+                                                        <Joint Name="Bip_Masha Neck01" Position="0.122736, -5.43515e-007, -8.31209e-005" X_Axis="0.975011, -0.0218368, 0.221081" Z_Axis="-0.221432, -0.0151745, 0.975058" Y_Axis="0.0179374, 0.999646, 0.0196307">
+                                                            <Childs>
+                                                                <Joint Name="Bip_Masha Head01" Position="0.0802211, -2.22277e-006, -8.85883e-007" X_Axis="0.997509, -0.0483819, -0.0513386" Z_Axis="0.060854, 0.222045, 0.973136" Y_Axis="0.0356827, 0.973836, -0.224436">
+                                                                    <Childs>
+                                                                        <Joint Name="Bip_Masha HeadNub01" Position="0.179971, -6.97882e-007, 1.93638e-006" X_Axis="1, 6.36618e-009, 6.77127e-009" Z_Axis="5.25846e-009, 2.61346e-008, 1" Y_Axis="6.36618e-009, 1, 2.63294e-008" />
+                                                                    </Childs>
+                                                                </Joint>
+                                                                <Joint Name="Bip_Masha L Clavicle01" Position="-0.0298456, 0.014343, 0.00157356" X_Axis="-0.135905, 0.990285, -0.029415" Z_Axis="-0.220819, -0.0592218, -0.973515" Y_Axis="0.9658, 0.125811, -0.226722">
+                                                                    <Childs>
+                                                                        <Joint Name="Bip_Masha L UpperArm01" Position="0.115117, 6.91617e-008, -1.44508e-006" X_Axis="0.382775, -0.92353, -0.024012" Z_Axis="0.271488, 0.0876033, 0.958447" Y_Axis="0.883051, 0.373388, -0.284259">
+                                                                            <Childs>
+                                                                                <Joint Name="Bip_Masha L ForeArm01" Position="0.252082, 2.80056e-006, -1.8988e-006" X_Axis="0.892371, -1.24223e-007, -0.451302" Z_Axis="0.451302, 3.19588e-008, 0.892371" Y_Axis="1.04214e-008, 1, -1.69136e-009">
+                                                                                    <Childs>
+                                                                                        <Joint Name="Bip_Masha L Hand01" Position="0.226978, 3.4125e-006, -4.89984e-006" X_Axis="0.988413, 0.0243768, -0.149819" Z_Axis="0.1216, -0.717913, 0.68543" Y_Axis="0.0908482, 0.695706, 0.712559">
+                                                                                            <Childs>
+                                                                                                <Joint Name="Bip_Masha L Finger05" Position="0.014852, -0.032211, 0.00859907" X_Axis="0.872026, -0.162303, 0.461767" Z_Axis="-0.0349697, 0.920351, 0.389527" Y_Axis="0.488209, 0.355825, -0.796894">
+                                                                                                    <Childs>
+                                                                                                        <Joint Name="Bip_Masha L Finger06" Position="0.0324047, 7.31374e-006, -1.54675e-006" X_Axis="0.990493, -6.47291e-008, 0.137565" Z_Axis="-0.137565, -1.58117e-010, 0.990493" Y_Axis="-7.78989e-008, 1, 1.54113e-008">
+                                                                                                            <Childs>
+                                                                                                                <Joint Name="Bip_Masha L Finger07" Position="0.0267773, -2.95367e-006, 1.02279e-006" X_Axis="0.951248, -5.60054e-008, -0.308427" Z_Axis="0.308427, 3.1821e-009, 0.951248" Y_Axis="-7.71502e-008, 1, 1.95361e-008">
+                                                                                                                    <Childs>
+                                                                                                                        <Joint Name="Bip_Masha L Finger0Nub01" Position="0.0254116, 4.49973e-006, 4.15948e-007" X_Axis="1, -5.60054e-008, 1.12428e-007" Z_Axis="1.02956e-007, 3.1821e-009, 1" Y_Axis="-5.86415e-008, 1, 2.65069e-008" />
+                                                                                                                    </Childs>
+                                                                                                                </Joint>
+                                                                                                            </Childs>
+                                                                                                        </Joint>
+                                                                                                    </Childs>
+                                                                                                </Joint>
+                                                                                                <Joint Name="Bip_Masha L Finger08" Position="0.0779305, -0.023207, -0.00121774" X_Axis="0.917117, 0.364484, 0.161395" Z_Axis="-0.0842629, -0.218469, 0.972199" Y_Axis="-0.389611, 0.905219, 0.169649">
+                                                                                                    <Childs>
+                                                                                                        <Joint Name="Bip_Masha L Finger09" Position="0.0259598, -1.04595e-006, -6.08575e-007" X_Axis="0.96291, 1.58885e-009, 0.269824" Z_Axis="-0.269824, -1.05362e-007, 0.96291" Y_Axis="3.5659e-008, 1, -1.01112e-007">
+                                                                                                            <Childs>
+                                                                                                                <Joint Name="Bip_Masha L Finger10" Position="0.0259616, 6.86076e-006, -6.47309e-008" X_Axis="0.994618, -2.56375e-008, 0.10361" Z_Axis="-0.103609, -1.17348e-007, 0.994618" Y_Axis="1.21711e-009, 1, -1.09926e-007">
+                                                                                                                    <Childs>
+                                                                                                                        <Joint Name="Bip_Masha L Finger1Nub01" Position="0.0259595, -7.98582e-007, 4.39003e-007" X_Axis="1, -2.56375e-008, 8.48597e-008" Z_Axis="7.64841e-008, -1.17348e-007, 1" Y_Axis="-2.61343e-008, 1, -1.21303e-007" />
+                                                                                                                    </Childs>
+                                                                                                                </Joint>
+                                                                                                            </Childs>
+                                                                                                        </Joint>
+                                                                                                    </Childs>
+                                                                                                </Joint>
+                                                                                                <Joint Name="Bip_Masha L Finger13" Position="0.0763918, -0.00247338, -0.00320692" X_Axis="0.822939, 0.118819, 0.555567" Z_Axis="-0.515141, -0.25633, 0.817878" Y_Axis="-0.239588, 0.959259, 0.149735">
+                                                                                                    <Childs>
+                                                                                                        <Joint Name="Bip_Masha L Finger14" Position="0.0286089, 2.84213e-007, 1.11392e-005" X_Axis="0.88308, -6.59189e-008, 0.469223" Z_Axis="-0.469223, -4.90629e-008, 0.88308" Y_Axis="-9.74635e-009, 1, -1.16498e-007">
+                                                                                                            <Childs>
+                                                                                                                <Joint Name="Bip_Masha L Finger15" Position="0.0286045, -6.43498e-007, -1.73016e-006" X_Axis="0.970694, -8.34369e-008, 0.240317" Z_Axis="-0.240318, -6.71903e-008, 0.970694" Y_Axis="-6.59189e-008, 1, -5.51693e-008">
+                                                                                                                    <Childs>
+                                                                                                                        <Joint Name="Bip_Masha L Finger2Nub01" Position="0.0286081, -1.3243e-006, 3.85796e-006" X_Axis="1, -8.34369e-008, -1.98055e-007" Z_Axis="-2.22877e-007, -6.71903e-008, 1" Y_Axis="-8.34369e-008, 1, -7.54358e-008" />
+                                                                                                                    </Childs>
+                                                                                                                </Joint>
+                                                                                                            </Childs>
+                                                                                                        </Joint>
+                                                                                                    </Childs>
+                                                                                                </Joint>
+                                                                                                <Joint Name="Bip_Masha L Finger16" Position="0.0732139, 0.0157434, 0.000367075" X_Axis="0.198776, -0.219922, 0.955051" Z_Axis="-0.978162, 0.015867, 0.207239" Y_Axis="0.0607304, 0.975388, 0.211965">
+                                                                                                    <Childs>
+                                                                                                        <Joint Name="Bip_Masha L Finger17" Position="0.0259393, -1.41573e-006, -5.36363e-007" X_Axis="0.898598, -6.32602e-008, 0.438773" Z_Axis="-0.438773, -2.44377e-008, 0.898598" Y_Axis="1.19445e-008, 1, -5.04172e-008">
+                                                                                                            <Childs>
+                                                                                                                <Joint Name="Bip_Masha L Finger18" Position="0.0259444, -3.96355e-007, -2.2877e-006" X_Axis="0.939693, -6.19237e-008, 0.34202" Z_Axis="-0.34202, -2.10562e-008, 0.939693" Y_Axis="-4.57594e-008, 1, -1.60596e-008">
+                                                                                                                    <Childs>
+                                                                                                                        <Joint Name="Bip_Masha L Finger3Nub01" Position="0.0259425, 2.14026e-006, 1.12355e-006" X_Axis="1, -6.19237e-008, -1.77735e-007" Z_Axis="-1.7095e-007, -2.10562e-008, 1" Y_Axis="-4.58617e-008, 1, -4.41741e-009" />
+                                                                                                                    </Childs>
+                                                                                                                </Joint>
+                                                                                                            </Childs>
+                                                                                                        </Joint>
+                                                                                                    </Childs>
+                                                                                                </Joint>
+                                                                                                <Joint Name="Bip_Masha L Finger19" Position="0.0605389, 0.0297905, 0.00715943" X_Axis="0.182978, -0.209569, 0.960521" Z_Axis="-0.979055, 0.0498812, 0.197391" Y_Axis="0.0892791, 0.976521, 0.196052">
+                                                                                                    <Childs>
+                                                                                                        <Joint Name="Bip_Masha L Finger20" Position="0.0200047, 8.715e-007, 2.58269e-006" X_Axis="0.600919, -6.61225e-008, 0.79931" Z_Axis="-0.79931, -1.8871e-008, 0.600919" Y_Axis="2.46953e-009, 1, -4.77803e-008">
+                                                                                                            <Childs>
+                                                                                                                <Joint Name="Bip_Masha L Finger23" Position="0.019993, 1.23624e-006, 9.93094e-008" X_Axis="0.757053, -5.35732e-008, 0.653354" Z_Axis="-0.653354, 4.43996e-008, 0.757053" Y_Axis="-6.61225e-008, 1, -1.79799e-008">
+                                                                                                                    <Childs>
+                                                                                                                        <Joint Name="Bip_Masha L Finger4Nub01" Position="0.0199957, -1.29107e-006, 1.30352e-006" X_Axis="1, -5.35732e-008, 1.04138e-007" Z_Axis="1.34189e-007, 4.43996e-008, 1" Y_Axis="-5.35732e-008, 1, 3.26646e-008" />
+                                                                                                                    </Childs>
+                                                                                                                </Joint>
+                                                                                                            </Childs>
+                                                                                                        </Joint>
+                                                                                                    </Childs>
+                                                                                                </Joint>
+                                                                                            </Childs>
+                                                                                        </Joint>
+                                                                                    </Childs>
+                                                                                </Joint>
+                                                                            </Childs>
+                                                                        </Joint>
+                                                                    </Childs>
+                                                                </Joint>
+                                                                <Joint Name="Bip_Masha R Clavicle01" Position="-0.0291923, -0.0155826, 0.00202481" X_Axis="-0.320225, -0.905798, -0.277463" Z_Axis="-0.214002, 0.354481, -0.910245" Y_Axis="-0.922854, 0.232106, 0.307357">
+                                                                    <Childs>
+                                                                        <Joint Name="Bip_Masha R UpperArm01" Position="0.115117, 1.12425e-006, 3.53582e-007" X_Axis="0.661196, 0.711238, 0.238665" Z_Axis="0.588883, -0.689143, 0.422255" Y_Axis="-0.464798, 0.138648, 0.874494">
+                                                                            <Childs>
+                                                                                <Joint Name="Bip_Masha R ForeArm01" Position="0.252083, -9.9235e-007, -3.56553e-006" X_Axis="0.973093, -4.54716e-009, -0.230413" Z_Axis="0.230413, -9.34046e-008, 0.973093" Y_Axis="-2.94977e-008, 1, -9.48749e-008">
+                                                                                    <Childs>
+                                                                                        <Joint Name="Bip_Masha R Hand01" Position="0.226974, -2.902e-006, -8.46638e-006" X_Axis="0.995727, 0.0271379, 0.0882669" Z_Axis="0.0719261, 0.37155, -0.925623" Y_Axis="0.0579151, -0.928016, -0.36801">
+                                                                                            <Childs>
+                                                                                                <Joint Name="Bip_Masha R Finger05" Position="0.0148447, 0.0322129, 0.00860113" X_Axis="0.956878, 0.136061, 0.256655" Z_Axis="0.0841626, -0.975482, 0.203352" Y_Axis="-0.27803, 0.172982, 0.944869">
+                                                                                                    <Childs>
+                                                                                                        <Joint Name="Bip_Masha R Finger06" Position="0.0324036, -5.2844e-006, -2.20875e-006" X_Axis="0.96238, -2.75395e-008, 0.271707" Z_Axis="-0.271707, 1.54654e-007, 0.96238" Y_Axis="-5.35682e-008, 1, 1.32545e-007">
+                                                                                                            <Childs>
+                                                                                                                <Joint Name="Bip_Masha R Finger07" Position="0.0267779, 3.88938e-006, -2.19511e-006" X_Axis="0.998272, -8.13533e-009, 0.0587665" Z_Axis="-0.0587665, 1.38907e-007, 0.998272" Y_Axis="-3.15221e-008, 1, 1.36369e-007">
+                                                                                                                    <Childs>
+                                                                                                                        <Joint Name="Bip_Masha R Finger0Nub01" Position="0.0254131, 3.96726e-006, 1.00641e-006" X_Axis="1, -8.13533e-009, 4.37999e-008" Z_Axis="2.92351e-008, 1.38907e-007, 1" Y_Axis="1.64491e-008, -1, -1.33927e-007" />
+                                                                                                                    </Childs>
+                                                                                                                </Joint>
+                                                                                                            </Childs>
+                                                                                                        </Joint>
+                                                                                                    </Childs>
+                                                                                                </Joint>
+                                                                                                <Joint Name="Bip_Masha R Finger08" Position="0.077927, 0.0232078, -0.00122133" X_Axis="0.907122, -0.415522, -0.0668721" Z_Axis="0.0391465, -0.0748995, 0.996422" Y_Axis="0.419044, 0.906494, 0.0516765">
+                                                                                                    <Childs>
+                                                                                                        <Joint Name="Bip_Masha R Finger09" Position="0.0259624, -6.03007e-006, -4.84535e-006" X_Axis="0.964952, 3.60654e-008, 0.262425" Z_Axis="-0.262425, -1.26943e-007, 0.964952" Y_Axis="5.96367e-008, 1, -8.35649e-008">
+                                                                                                            <Childs>
+                                                                                                                <Joint Name="Bip_Masha R Finger10" Position="0.0259619, 4.11616e-006, -2.81036e-006" X_Axis="0.945574, 2.43406e-008, 0.325408" Z_Axis="-0.325408, -1.00806e-007, 0.945574" Y_Axis="3.60654e-008, 1, -1.21575e-007">
+                                                                                                                    <Childs>
+                                                                                                                        <Joint Name="Bip_Masha R Finger1Nub01" Position="0.025961, 1.34136e-007, 3.47087e-006" X_Axis="1, 2.43406e-008, -1.17892e-007" Z_Axis="-1.35153e-007, -1.00806e-007, 1" Y_Axis="-2.43406e-008, -1, 1.25616e-007" />
+                                                                                                                    </Childs>
+                                                                                                                </Joint>
+                                                                                                            </Childs>
+                                                                                                        </Joint>
+                                                                                                    </Childs>
+                                                                                                </Joint>
+                                                                                                <Joint Name="Bip_Masha R Finger13" Position="0.0763858, 0.00247866, -0.0032056" X_Axis="0.944677, -0.244312, 0.218854" Z_Axis="-0.229566, -0.0158997, 0.973163" Y_Axis="0.234276, 0.969566, 0.0711056">
+                                                                                                    <Childs>
+                                                                                                        <Joint Name="Bip_Masha R Finger14" Position="0.028606, -4.6738e-006, 8.60507e-006" X_Axis="0.937256, -1.75292e-008, 0.348641" Z_Axis="-0.348641, -1.20033e-007, 0.937256" Y_Axis="1.2915e-008, 1, -9.86864e-008">
+                                                                                                            <Childs>
+                                                                                                                <Joint Name="Bip_Masha R Finger15" Position="0.0286074, 2.41733e-006, -4.1097e-006" X_Axis="0.939693, -4.85452e-008, 0.34202" Z_Axis="-0.34202, -9.8306e-008, 0.939693" Y_Axis="-1.75292e-008, 1, -1.30193e-007">
+                                                                                                                    <Childs>
+                                                                                                                        <Joint Name="Bip_Masha R Finger2Nub01" Position="0.0286105, 3.92268e-006, 3.0482e-006" X_Axis="1, -4.85452e-008, -1.23633e-007" Z_Axis="-1.13455e-007, -9.8306e-008, 1" Y_Axis="6.99538e-008, -1, 9.8306e-008" />
+                                                                                                                    </Childs>
+                                                                                                                </Joint>
+                                                                                                            </Childs>
+                                                                                                        </Joint>
+                                                                                                    </Childs>
+                                                                                                </Joint>
+                                                                                                <Joint Name="Bip_Masha R Finger16" Position="0.0732081, -0.015739, 0.000368854" X_Axis="0.814995, -0.000261256, 0.579469" Z_Axis="-0.578263, -0.0648591, 0.813269" Y_Axis="-0.0373713, 0.997895, 0.0530107">
+                                                                                                    <Childs>
+                                                                                                        <Joint Name="Bip_Masha R Finger17" Position="0.0259455, -3.21419e-006, 4.81042e-006" X_Axis="0.866025, -1.63492e-007, 0.5" Z_Axis="-0.5, -1.08078e-007, 0.866026" Y_Axis="-6.5681e-008, 1, -1.5721e-007">
+                                                                                                            <Childs>
+                                                                                                                <Joint Name="Bip_Masha R Finger18" Position="0.0259436, -3.77615e-006, -2.12328e-006" X_Axis="0.996195, -1.52858e-007, 0.0871556" Z_Axis="-0.0871558, -6.88931e-008, 0.996195" Y_Axis="-1.36173e-007, 1, -9.24255e-008">
+                                                                                                                    <Childs>
+                                                                                                                        <Joint Name="Bip_Masha R Finger3Nub01" Position="0.0259432, -2.19753e-006, 2.83221e-006" X_Axis="1, -1.52858e-007, -1.03262e-008" Z_Axis="1.42903e-008, -6.88931e-008, 1" Y_Axis="1.43208e-007, -1, 5.05855e-008" />
+                                                                                                                    </Childs>
+                                                                                                                </Joint>
+                                                                                                            </Childs>
+                                                                                                        </Joint>
+                                                                                                    </Childs>
+                                                                                                </Joint>
+                                                                                                <Joint Name="Bip_Masha R Finger19" Position="0.0605358, -0.0297896, 0.00715567" X_Axis="0.554852, 0.239112, 0.796847" Z_Axis="-0.52521, -0.642143, 0.558398" Y_Axis="-0.645209, 0.72834, 0.23071">
+                                                                                                    <Childs>
+                                                                                                        <Joint Name="Bip_Masha R Finger20" Position="0.0199983, 2.42933e-007, 1.18262e-007" X_Axis="0.992558, -8.55469e-008, 0.121772" Z_Axis="-0.121772, -1.10571e-008, 0.992558" Y_Axis="-1.16289e-007, 1, -2.54333e-008">
+                                                                                                            <Childs>
+                                                                                                                <Joint Name="Bip_Masha R Finger23" Position="0.0199993, -5.22533e-006, 2.89303e-007" X_Axis="0.95213, -1.47779e-007, 0.305694" Z_Axis="-0.305694, -2.10495e-008, 0.95213" Y_Axis="-7.43029e-008, 1, -1.707e-008">
+                                                                                                                    <Childs>
+                                                                                                                        <Joint Name="Bip_Masha R Finger4Nub01" Position="0.0200009, 4.66432e-006, -3.48259e-007" X_Axis="1, -1.47779e-007, -8.75572e-009" Z_Axis="-1.89828e-008, -2.10495e-008, 1" Y_Axis="1.51148e-007, -1, 2.69325e-008" />
+                                                                                                                    </Childs>
+                                                                                                                </Joint>
+                                                                                                            </Childs>
+                                                                                                        </Joint>
+                                                                                                    </Childs>
+                                                                                                </Joint>
+                                                                                            </Childs>
+                                                                                        </Joint>
+                                                                                    </Childs>
+                                                                                </Joint>
+                                                                            </Childs>
+                                                                        </Joint>
+                                                                    </Childs>
+                                                                </Joint>
+                                                            </Childs>
+                                                        </Joint>
+                                                    </Childs>
+                                                </Joint>
+                                            </Childs>
+                                        </Joint>
+                                    </Childs>
+                                </Joint>
+                                <Joint Name="Bip_Masha L Thigh01" Position="-0.0818052, 0.0782604, -0.0438889" X_Axis="-0.879726, -0.00972182, -0.475381" Z_Axis="-0.475475, 0.022507, 0.879441" Y_Axis="-0.00214964, -0.9997, 0.0244225">
+                                    <Childs>
+                                        <Joint Name="Bip_Masha L Calf01" Position="0.38292, -1.26342e-007, -3.80019e-007" X_Axis="0.999921, 6.54676e-009, -0.0125488" Z_Axis="0.0125489, -5.81445e-009, 0.999921" Y_Axis="4.23475e-009, 1, 5.67037e-009">
+                                            <Childs>
+                                                <Joint Name="Bip_Masha L Foot01" Position="0.382915, 5.70525e-007, 4.63421e-006" X_Axis="0.993537, 0.0917459, -0.0668328" Z_Axis="0.0846406, -0.20651, 0.974777" Y_Axis="-0.0756301, 0.974134, 0.21294">
+                                                    <Childs>
+                                                        <Joint Name="Bip_Masha L Toe02" Position="0.0880708, -1.27311e-006, 0.11334" X_Axis="-0.146204, 0.0230745, 0.988985" Z_Axis="-0.979235, 0.138548, -0.147995" Y_Axis="0.140437, 0.990087, -0.00233921">
+                                                            <Childs>
+                                                                <Joint Name="Bip_Masha L Toe03" Position="0.0325189, 1.69808e-006, -1.67188e-006" X_Axis="1, -5.27991e-009, -5.43456e-008" Z_Axis="-5.90127e-008, -2.61791e-008, 1" Y_Axis="-5.03561e-009, 1, -2.61068e-008">
+                                                                    <Childs>
+                                                                        <Joint Name="Bip_Masha L Toe0Nub01" Position="0.0235934, -6.20275e-007, -2.69767e-006" X_Axis="1, -5.27991e-009, -5.43456e-008" Z_Axis="-5.90127e-008, -2.61791e-008, 1" Y_Axis="5.03561e-009, -1, 2.61068e-008" />
+                                                                    </Childs>
+                                                                </Joint>
+                                                            </Childs>
+                                                        </Joint>
+                                                    </Childs>
+                                                </Joint>
+                                            </Childs>
+                                        </Joint>
+                                    </Childs>
+                                </Joint>
+                                <Joint Name="Bip_Masha R Thigh01" Position="-0.0861975, -0.0664932, 0.00597923" X_Axis="-0.904822, 0.194145, 0.378952" Z_Axis="0.407349, 0.135615, 0.903147" Y_Axis="-0.12395, -0.971554, 0.201793">
+                                    <Childs>
+                                        <Joint Name="Bip_Masha R Calf01" Position="0.382914, 5.70072e-007, -6.10957e-006" X_Axis="0.884524, -1.38382e-008, -0.466495" Z_Axis="0.466495, -2.89827e-008, 0.884524" Y_Axis="-2.12955e-008, 1, -1.98507e-008">
+                                            <Childs>
+                                                <Joint Name="Bip_Masha R Foot01" Position="0.382917, 1.76233e-007, 1.5609e-006" X_Axis="0.879208, 0.0386833, -0.474865" Z_Axis="0.472807, 0.0519804, 0.879632" Y_Axis="-0.0587108, 0.997899, -0.0274119">
+                                                    <Childs>
+                                                        <Joint Name="Bip_Masha R Toe02" Position="0.0880719, -5.54802e-007, 0.113336" X_Axis="-0.178156, -0.125758, 0.975933" Z_Axis="-0.983743, -8.96696e-008, -0.179582" Y_Axis="-0.022584, 0.992061, 0.123713">
+                                                            <Childs>
+                                                                <Joint Name="Bip_Masha R Toe03" Position="0.0325193, -1.65348e-006, -2.16674e-006" X_Axis="1, -4.40823e-008, 2.44378e-008" Z_Axis="3.3358e-008, 5.42083e-010, 1" Y_Axis="-4.42938e-008, 1, 5.42083e-010">
+                                                                    <Childs>
+                                                                        <Joint Name="Bip_Masha R Toe0Nub01" Position="0.0235994, 4.49231e-007, 2.51929e-006" X_Axis="1, -4.40823e-008, 2.44378e-008" Z_Axis="3.3358e-008, 5.42083e-010, 1" Y_Axis="-4.42938e-008, 1, 5.42083e-010" />
+                                                                    </Childs>
+                                                                </Joint>
+                                                            </Childs>
+                                                        </Joint>
+                                                    </Childs>
+                                                </Joint>
+                                            </Childs>
+                                        </Joint>
+                                    </Childs>
+                                </Joint>
+                            </Childs>
+                        </Joint>
+                    </Childs>
+                </Joint>
+            </Childs>
+        </Joint>
+    </Childs>
+</Joint>

@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Node Name="LRC2 Polygon" MaterialGroup="polygon.materials.xml" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+  <Childs>
+    <Node Name="Tree_Doubleside" X_Axis="0.676627, 0, 0" Y_Axis="0, 0, 0.676627" Z_Axis="0, 0.676627, 0" Position="52.5753, 0.181057, 126.296" Activated="1">
+      <SceneObjects>
+        <Surface Geometry="geometry/Tree_Doubleside.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" VertexData="lighting/polygon.scene$Scene Root$Tree_Doubleside@geometry!Tree_Doubleside.vtxd">
+          <Submesh SubmeshID="0" Material="LRC2Polygon:alpha" />
+        </Surface>
+      </SceneObjects>
+    </Node>
+    <Node Name="Tree_vertex_FORLIGHTER" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-19.4747, 0.675826, -20.7433" Activated="1">
+      <SceneObjects>
+        <Surface Geometry="geometry/Tree_vertex_FORLIGHTER.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" VertexData="lighting/polygon.scene$Scene Root$Tree_vertex_FORLIGHTER@geometry!Tree_vertex_FORLIGHTER.vtxd">
+          <Submesh SubmeshID="0" Material="LRC2Polygon:vertex" />
+        </Surface>
+      </SceneObjects>
+    </Node>
+    <Node Name="Plosh" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="130.254, 20.1093, 59.1711" Activated="1">
+      <Childs>
+        <Node Name="_DOUBLESIDE" X_Axis="1, 0, 0" Y_Axis="0, 1.74846e-007, 1" Z_Axis="0, 1, -1.74846e-007" Position="11.0777, -13.7054, -0.700451" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_DOUBLESIDE.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" VertexData="lighting/polygon.scene$Scene Root$Plosh$_DOUBLESIDE@geometry!_DOUBLESIDE.vtxd">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:double_1" />
+              <Submesh SubmeshID="1" Material="LRC2Polygon:double_4" />
+              <Submesh SubmeshID="2" Material="LRC2Polygon:double_3" />
+              <Submesh SubmeshID="3" Material="LRC2Polygon:double_2" />
+              <Submesh SubmeshID="4" Material="LRC2Polygon:double_0" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_HOUSES1" X_Axis="1, 0, 1.74846e-007" Y_Axis="-1.74846e-007, 0, 1" Z_Axis="0, 1, 0" Position="3.05176e-005, 0.749466, -0.0123215" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_HOUSES1.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:houses1_4" />
+              <Submesh SubmeshID="1" Material="LRC2Polygon:houses1_7" />
+              <Submesh SubmeshID="2" Material="LRC2Polygon:houses1_18" />
+              <Submesh SubmeshID="3" Material="LRC2Polygon:houses1_8" />
+              <Submesh SubmeshID="4" Material="LRC2Polygon:houses1_1" />
+              <Submesh SubmeshID="5" Material="LRC2Polygon:houses1_13" />
+              <Submesh SubmeshID="6" Material="LRC2Polygon:houses1_10" />
+              <Submesh SubmeshID="7" Material="LRC2Polygon:houses1_0" />
+              <Submesh SubmeshID="8" Material="LRC2Polygon:houses1_12" />
+              <Submesh SubmeshID="9" Material="LRC2Polygon:houses1_19" />
+              <Submesh SubmeshID="10" Material="LRC2Polygon:houses1_6" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_HOUSES2" X_Axis="1, 0, 1.74846e-007" Y_Axis="-1.74846e-007, 0, 1" Z_Axis="0, 1, 0" Position="3.05176e-005, 0.749466, -0.0123215" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_HOUSES2.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:houses2_3" />
+              <Submesh SubmeshID="1" Material="LRC2Polygon:houses2_2" />
+              <Submesh SubmeshID="2" Material="LRC2Polygon:houses2_16" />
+              <Submesh SubmeshID="3" Material="LRC2Polygon:houses2_1" />
+              <Submesh SubmeshID="4" Material="LRC2Polygon:houses2_13" />
+              <Submesh SubmeshID="5" Material="LRC2Polygon:houses2_14" />
+              <Submesh SubmeshID="6" Material="LRC2Polygon:houses2_5" />
+              <Submesh SubmeshID="7" Material="LRC2Polygon:houses2_15" />
+              <Submesh SubmeshID="8" Material="LRC2Polygon:houses2_20" />
+              <Submesh SubmeshID="9" Material="LRC2Polygon:houses2_17" />
+              <Submesh SubmeshID="10" Material="LRC2Polygon:houses2_11" />
+              <Submesh SubmeshID="11" Material="LRC2Polygon:houses2_9" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_ROAD_road_0" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_ROAD_road_0.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:road_0" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_ROAD_road_1" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_ROAD_road_1.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:road_1" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_ROAD_road_2" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_ROAD_road_2.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:road_2" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_ROAD_road_3" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_ROAD_road_3.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:road_3" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_ROAD_road_4" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_ROAD_road_4.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:road_4" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_ROAD_road_5" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_ROAD_road_5.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:road_5" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_ROAD_road_6" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_ROAD_road_6.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:road_6" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_ROAD_road_7" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="4.08267, -17.3207, 0.381676" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_ROAD_road_7.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:road_7" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_VERTEX" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="5.45428, -0.901937, -19.1606" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_VERTEX.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0" VertexData="lighting/polygon.scene$Scene Root$Plosh$_VERTEX@geometry!_VERTEX.vtxd">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:vtx__10" />
+              <Submesh SubmeshID="1" Material="LRC2Polygon:vtx__5" />
+              <Submesh SubmeshID="2" Material="LRC2Polygon:vtx__11" />
+              <Submesh SubmeshID="3" Material="LRC2Polygon:vtx__2" />
+              <Submesh SubmeshID="4" Material="LRC2Polygon:vtx__9" />
+              <Submesh SubmeshID="5" Material="LRC2Polygon:vtx__8" />
+              <Submesh SubmeshID="6" Material="LRC2Polygon:vtx__7" />
+              <Submesh SubmeshID="7" Material="LRC2Polygon:vtx__4" />
+              <Submesh SubmeshID="8" Material="LRC2Polygon:vtx__1" />
+              <Submesh SubmeshID="9" Material="LRC2Polygon:vtx__6" />
+              <Submesh SubmeshID="10" Material="LRC2Polygon:vtx__3" />
+              <Submesh SubmeshID="11" Material="LRC2Polygon:vtx__0" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="_ZABOR" X_Axis="1, 0, 1.74846e-007" Y_Axis="-1.74846e-007, 0, 1" Z_Axis="0, 1, 0" Position="8.35037, -13.9881, 4.75742" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/_ZABOR.mesh" ShadowCaster="1" ShadowReciever="1" Static="1" Order="0">
+              <Submesh SubmeshID="0" Material="LRC2Polygon:zabor_5" />
+              <Submesh SubmeshID="1" Material="LRC2Polygon:zabor_1" />
+              <Submesh SubmeshID="2" Material="LRC2Polygon:zabor_4" />
+              <Submesh SubmeshID="3" Material="LRC2Polygon:zabor_2" />
+              <Submesh SubmeshID="4" Material="LRC2Polygon:zabor_3" />
+              <Submesh SubmeshID="5" Material="LRC2Polygon:zabor_0" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+      </Childs>
+    </Node>
+  </Childs>
+</Node>

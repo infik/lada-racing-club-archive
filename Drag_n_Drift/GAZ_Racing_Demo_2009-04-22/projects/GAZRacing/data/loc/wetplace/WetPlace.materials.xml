@@ -1,0 +1,15 @@
+<MaterialLibrary>
+	<Material Name='DiffuseFloor' Extends='Roads:Asphalt'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Asphalt.dds'/>
+			<Texture Name='NormalMap' Value='/loc/common/textures/Road_Asphalt_normal.dds'/>
+			<Texture Name='WetnessMap' Value='/loc/wetplace/WetPlace.tga'/>
+		</Parameters>
+		<LightParams>
+			<Texture Name='BaseTexture' Value='/loc/textures/WetPlace.tga'/>
+			<String Name='LightmapName' Value='wetplace_LOD1_LM1'/>
+			<Int Name='LightmapWidth' Value='1024'/>
+			<Int Name='LightmapHeight' Value='1024'/>
+		</LightParams>
+	</Material>
+</MaterialLibrary>

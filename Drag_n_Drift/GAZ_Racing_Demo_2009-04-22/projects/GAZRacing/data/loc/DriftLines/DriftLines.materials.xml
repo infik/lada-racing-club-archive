@@ -1,0 +1,7 @@
+<MaterialLibrary>
+	<Material Name='DriftLinesDefault' Extends='Default'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Road_Mrks_1_LOD1.dds'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

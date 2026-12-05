@@ -1,0 +1,170 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 90000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 6.619965,1.081647,3.736750,5.949842,0.805291,3.047864,1.721837,-0.938320,-1.298521,6.619965,1.081647,3.736750,0.280000,-2.370000,0.000000,7.309300;
+}
+
+group "Scene Root" 
+{
+	uid 69 49497412
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -1.882844,-1.523196,-2.512733,9.047085,1.358320,1.090186
+	dwflags 1
+	plvl 512
+	child group "Car" 
+{
+	uid 70 25410108
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -1.882844,-1.523196,-2.512733,9.047085,1.358320,1.090186
+	dwflags 0
+	plvl 500
+	attr "name" "Car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "340297520"
+	attr "dwParent" "74259664"
+	attr "group" "1"
+	child gobj "Car" 
+{
+	uid 71 49430556
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_cadillac.g" 0 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Shadow_Caster" 
+{
+	uid 75 25895644
+	dwflags 1053760
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_cadillac.g" 1 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Stoplight_0" 
+{
+	uid 76 49472100
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_cadillac.g" 2 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Stoplight_1" 
+{
+	uid 77 49474492
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_cadillac.g" 3 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FL" 
+{
+	uid 78 49476884
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_cadillac.g" 4 0.000000
+	coords 1.118018,0.000000,0.689625,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FR" 
+{
+	uid 79 26106404
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_cadillac.g" 5 0.000000
+	coords 1.118018,0.000000,-0.693211,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RL" 
+{
+	uid 80 26108796
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_cadillac.g" 6 0.000000
+	coords -0.986569,0.000000,0.700965,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RR" 
+{
+	uid 81 26111188
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_cadillac.g" 7 0.000000
+	coords -0.986569,0.000000,-0.704551,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Windows" 
+{
+	uid 82 26113580
+	dwflags 5185
+	tech "daoLayer"
+	mesh_lods 1
+	"resources\cars\car_cadillac.g" 8 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_light" 
+{
+	uid 83 26115972
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_cadillac.g" 9 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light_Conus" 
+{
+	uid 84 26118364
+	dwflags 7745
+	tech "Q_Light_ABlend"
+	mesh_lods 1
+	"resources\cars\car_cadillac.g" 10 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+}
+
+}
+

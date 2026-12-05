@@ -1,0 +1,30 @@
+<MaterialLibrary>
+	<Material Name='Houses:LightMap/Loc02:LOD5:LM0:Ostojenka_30' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_30_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc02_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc02_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc02:LOD5:LM0:Ostojenka_25C' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_25C_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc02_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc02_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc02:LOD5:LM0:Ostojenka_26' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_26_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc02_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc02_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc02:LOD5:LM0:Ostojenka_28' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_28_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc02_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc02_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

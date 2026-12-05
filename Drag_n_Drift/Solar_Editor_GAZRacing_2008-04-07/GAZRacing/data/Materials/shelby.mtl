@@ -1,0 +1,55 @@
+<MaterialLibrary>  
+   <Material Name="Shelby:Simple" Extends="Car:Simple">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Shelby/textures/main.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Shelby:Varnish" Extends="Car:Varnish">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Shelby/textures/main.dds"/>
+         <Float3 Name="diff1Color" Value="0.3, 0.4, 0.7"/>
+         <Float3 Name="diff2Color" Value="0.2, 0.2, 0.3"/>
+         <Float Name="reflectivity" Value="0.1"/>
+      </Parameters>
+   </Material>
+   <Material Name="Shelby:Rim" Extends="Car:Chrome">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Shelby/textures/main.dds"/>
+         <Float Name="reflectivity" Value="1.0"/>
+      </Parameters>
+   </Material>
+   <Material Name="Shelby:Metal" Extends="Car:Chrome">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Shelby/textures/main.dds"/>
+         <Float Name="reflectivity" Value="0.5"/>
+      </Parameters>
+   </Material>
+   <Material Name="Shelby:BrakeDisk" Extends="Car:BrakeDisk">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Shelby/textures/main.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Shelby:Lights" Extends="Car:Chrome">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Shelby/textures/main.dds"/>
+         <Float Name="reflectivity" Value="0.3"/>
+      </Parameters>
+   </Material>
+   <Material Name="Shelby:Interior" Extends="Car:Salon">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Shelby/textures/Interior.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Shelby:Windows" Extends="Car:Glass">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Shelby/textures/main.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Shelby:Mirror" Extends="Car:Chrome">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Shelby/textures/main.dds"/>
+         <Float Name="reflectivity" Value="0.3"/>
+      </Parameters>
+   </Material>
+
+</MaterialLibrary>

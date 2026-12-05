@@ -1,0 +1,167 @@
+<MaterialLibrary>
+    <Material Name="lm_13" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T256_down.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_14" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T15_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_15" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T16_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_16" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T25 .dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_17" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T256_up.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_18" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/Thoriz12.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_19" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T26 .dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_20" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T29 .dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_0" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/Arcs.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_7" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T02_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_8" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T10_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_9" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/Thoriz8.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_10" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T23 .dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_10" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T24 .dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_21" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T14_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_22" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T18_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_24" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/Thoriz10.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_4" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T04_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_5" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/Thoriz9.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_6" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/Thoriz7.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_12" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T09_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_23" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T30.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_26" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T03_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_27" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T28.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_28" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T06_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_29" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/Thoriz5.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_30" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T11_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_3" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/T13_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_25" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/Thoriz11.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_1" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/Grunt_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_31" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/Road_3.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="lm_2" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/Bordur_1.dds" />
+        </Parameters>
+    </Material>
+    <Material Name="vtx_0" Effect="shaders/lightmap.fx" Technique="std">
+        <Parameters>
+            <texture Name="DiffuseMap" Value="textures/bld01_alfa.dds" />
+        </Parameters>
+    </Material>
+</MaterialLibrary>

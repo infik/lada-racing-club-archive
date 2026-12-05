@@ -1,0 +1,32 @@
+<MaterialLibrary>
+  <Material Name="Houses:LightMap" DrawMaterial="Lightmap_Envmap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      <Texture Name="LocalReflectCubeMap" Value="/loc/envmap_day_rgb.dds"/>
+    </Parameters>
+	<LightParams>
+	  <Bool Name="BackSideCull" Value="True" />
+	</LightParams>
+  </Material>
+  <Material Name="Houses:VertexLight" DrawMaterial="VertexLight_AlphaTest">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+	<LightParams>
+	  <Bool Name="AlphaTest" Value="True" />
+	</LightParams>
+  </Material>
+  <Material Name="Houses:DoubleSided" DrawMaterial="VertexLight_DoubleSide">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+	<LightParams>
+	  <Bool Name="AlphaTest" Value="True" />
+	  <Bool Name="DoubleSide" Value="True" />
+	</LightParams>
+  </Material>
+  <Material Name="Houses:Glass" DrawMaterial="Glass">
+    <Parameters>
+    </Parameters>
+  </Material>
+</MaterialLibrary>

@@ -1,0 +1,9 @@
+<Geometry PrimitiveType="TRIANGLELIST">
+	<VertexBuffer Size="208000" Usage="Dynamic" Pool="Default">
+		<Declaration Type="float3" Usage="Position" />
+		<Declaration Type="float2" Usage="TexCoord" />
+		<Declaration Type="float4" Usage="TexCoord" />
+		<Declaration Type="float4" Usage="TexCoord" />
+	</VertexBuffer>
+	<IndexBuffer Size="24000" Usage="Dynamic" Format="INDEX32" Pool="Default" />
+</Geometry>

@@ -1,0 +1,1 @@
+Subtract the components of the second argument from those of the first argument. S = Arg1 - Arg2

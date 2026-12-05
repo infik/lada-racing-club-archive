@@ -1,0 +1,158 @@
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Particles Track Editor";
+	font	"default";
+	pos 	100,100,600,350;
+	color	120,120,120;
+	image	"DefaultBackground.t"
+	closeicon;
+	caption;
+	border;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"droplist";
+	title	"Alpha";
+	pos 	2,2,120,20;
+	id		RID_PTE_TRACK;
+	border;
+	makewindow;
+	item "Alpha";
+	item "Speed";
+	item "Size";
+	item "Spin";
+	item "Mass";
+}
+
+window
+{
+	class	"text";
+	title	"Graphic presets";
+	offsetbysize 1,0; offset 10,0;
+	winsize 80,20;
+}
+
+window
+{
+	class	"droplist";
+	title	"Const Value";
+	offsetbysize 1,0; offset 20,0;
+	id		RID_PTE_GRAPHPRESET;
+	border;
+	winsize 200,20;
+	makewindow;
+	item "Const Value";
+	item "Line Down";
+	item "Line Up";
+	item "Log(LifeTime - t)";
+}
+
+window
+{
+	class	"button";
+	title	"Apply";
+	offsetbysize 1,0;
+	offset 4,1;
+	winsize 70,20;
+	id		RID_PTE_GRAPHPRESET_APPLY;
+	border;
+}
+
+window
+{
+	class	"splineedit";
+	title	"";
+	offsetbysize 0,1; offset 0,4;
+	xpos 2;
+	winsize 590,270;
+	id		RID_PTE_GRAPH;
+	border;
+}
+
+
+window
+{
+	class	"text";
+	title	"Control Points";
+	offsetbysize 0,1; offset 0,4;
+	xpos 2;
+	winsize 90,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; offset 4,0;
+	winsize 80,20;
+	border;
+	id RID_PTE_CONTROLPOINTS;
+}
+
+
+window
+{
+	class	"text";
+	title	"Min Value";
+	offsetbysize 1,0; offset 20,0;
+	winsize 60,20;
+
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; offset 4,0;
+	winsize 80,20;
+	border;
+	id RID_PTE_MINVALUE;
+}
+
+window
+{
+	class	"text";
+	title	"Max Value";
+	offsetbysize 1,0; offset 10,0;
+	winsize 65,20;
+	
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; offset 4,0;
+	winsize 80,20;
+	border;
+	id RID_PTE_MAXVALUE;
+}
+
+window
+{
+	class	"button";
+	title	"Del";
+	offsetbysize 1,0; offset 4,0;
+	winsize 40,20;
+	border;
+	id RID_PTE_DEL;
+}
+
+
+window
+{
+	class	"button";
+	title	"Add";
+	offsetbysize 1,0; offset 4,0;
+	winsize 40,20;
+	border;
+	id RID_PTE_ADD;
+}

@@ -1,0 +1,44 @@
+<MaterialLibrary>
+	<Material Name='Roads:LightMap/Loc_08:LOD4:LM0:Road_Asphalt' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Asphalt.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD4_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD4_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_08:LOD4:LM0:Road_Mrks_2' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Mrks_2.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD4_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD4_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_08:LOD4:LM0:Road_Mrks_1' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Mrks_1.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD4_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD4_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_08:LOD4:LM0:Road_GRzebra' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_GRzebra.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD4_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD4_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_08:LOD4:LM0:Road_Hatchedlines' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Hatchedlines.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD4_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD4_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_08:LOD4:LM0:Grass_tile' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Grass_tile.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD4_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD4_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

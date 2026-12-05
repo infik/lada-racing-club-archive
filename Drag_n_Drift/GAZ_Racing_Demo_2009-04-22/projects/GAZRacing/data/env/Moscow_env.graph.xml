@@ -1,0 +1,28 @@
+<Node Name="Env" MaterialGroup="Moscow_env.materials.xml" Activated="1">
+  <Childs>
+    <Node Name="Sky" Activated="1" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0">
+      <SceneObjects>
+        <Sky Geometry="/geometry/SkyCube.mesh" Material="SkyCube/Moscow_env" SunDirection="0.005812299, -0.863372, -0.5045346" SunColor="6.005566, 4.874017, 3.212212" EnvColor="1.827017, 1.94249, 2.455697">
+          <SHCoeffs>
+            <SHCoeff Index="0" Value="2.416091, 2.547156, 3.128033" />
+            <SHCoeff Index="1" Value="-1.884074, -2.01363, -2.643823" />
+            <SHCoeff Index="2" Value="0.7044473, 0.7569439, 0.9732545" />
+            <SHCoeff Index="3" Value="-0.05405159, -0.04732486, -0.04394112" />
+            <SHCoeff Index="4" Value="0.07647696, 0.06464633, 0.05329454" />
+            <SHCoeff Index="5" Value="-1.08863, -1.157932, -1.474338" />
+            <SHCoeff Index="6" Value="-0.1701714, -0.1608064, -0.1984861" />
+            <SHCoeff Index="7" Value="-0.06811485, -0.05765737, -0.04533474" />
+            <SHCoeff Index="8" Value="-0.8458553, -0.8896567, -1.165666" />
+            <SHCoeff Index="9" Value="0.2993202, 0.3138911, 0.4105704" />
+            <SHCoeff Index="10" Value="0.09877109, 0.08365411, 0.06793641" />
+            <SHCoeff Index="11" Value="-0.3053633, -0.3559271, -0.4969866" />
+            <SHCoeff Index="12" Value="-0.5330319, -0.5502185, -0.6825302" />
+            <SHCoeff Index="13" Value="0.0160154, 0.00770287, -0.007595108" />
+            <SHCoeff Index="14" Value="-0.85699, -0.9033063, -1.14789" />
+            <SHCoeff Index="15" Value="0.0727525, 0.06098492, 0.0452375" />
+          </SHCoeffs>
+        </Sky>
+      </SceneObjects>
+    </Node>
+  </Childs>
+</Node>

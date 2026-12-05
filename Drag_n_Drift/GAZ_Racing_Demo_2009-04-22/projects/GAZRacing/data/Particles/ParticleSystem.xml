@@ -1,0 +1,47 @@
+<Node Name="ParticleManager1" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+	<Childs>
+		<Node Name="RoadLeaves" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+			<Childs>
+				<Node ref="/Particles/RoadLeavesParticle.xml"/>
+				<Node ref="/Particles/RoadLeavesParticle.xml"/>
+				<Node ref="/Particles/RoadLeavesParticle.xml"/>
+			</Childs>
+		</Node>
+		<Node Name="Sparks" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+			<Childs>
+				<Node ref="/Particles/BasicSparks.xml"/>
+				<Node ref="/Particles/BasicSparks.xml"/>
+				<Node ref="/Particles/BasicSparks.xml"/>
+			</Childs>
+		</Node>
+		<Node Name="SkidSmoke" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+			<Childs>
+				<Node ref="/Particles/BasicSkidParticle.xml"/>
+				<Node ref="/Particles/BasicSkidParticle.xml"/>
+				<Node ref="/Particles/BasicSkidParticle.xml"/>
+				<Node ref="/Particles/BasicSkidParticle.xml"/>
+				<Node ref="/Particles/BasicSkidParticle.xml"/>
+			</Childs>
+		</Node>
+		<Node Name="Burnout" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+			<Childs>
+				<Node ref="/Particles/BasicBurnoutParticle.xml"/>
+				<Node ref="/Particles/BasicBurnoutParticle.xml"/>
+				<Node ref="/Particles/BasicBurnoutParticle.xml"/>
+				<Node ref="/Particles/BasicBurnoutParticle.xml"/>
+			</Childs>
+		</Node>
+		<Node Name="PuddleSplashes" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+			<Childs>
+				<Node ref="/Particles/PuddleWater.xml"/>
+				<Node ref="/Particles/PuddleWater.xml"/>
+				<Node ref="/Particles/PuddleWater.xml"/>
+				<Node ref="/Particles/PuddleWater.xml"/>
+				<Node ref="/Particles/PuddleWater.xml"/>
+				<Node ref="/Particles/PuddleWater.xml"/>
+				<Node ref="/Particles/PuddleWater.xml"/>
+				<Node ref="/Particles/PuddleWater.xml"/>
+			</Childs>
+		</Node>
+	</Childs>
+</Node>

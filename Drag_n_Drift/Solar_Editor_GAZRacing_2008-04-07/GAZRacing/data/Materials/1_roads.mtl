@@ -1,0 +1,22 @@
+<MaterialLibrary>
+  <Material Name="Roads:Asphalt" DrawMaterial="Asphalt">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/road_asphalt.dds"/>
+      <Texture Name="NormalMap" Value="/textures/road_asphalt_normal.dds"/>
+      <Texture Name="WetnessMap" Value="/loc/Loc07_WetPlace.tga"/>
+      <Texture Name="DirtMap" Value="/textures/Road_Dirt.tga"/>
+    </Parameters>
+  </Material>
+  <Material Name="Roads:LightMap" DrawMaterial="Lightmap">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+  <Material Name="Roads:Grass" DrawMaterial="Asphalt">
+    <Parameters>
+      <Texture Name="GrassbladesMap" Value="/textures/m_grassblades.tga"/>
+      <Texture Name="GroundMap" Value="/textures/m_grass_ground.tga"/>
+      <Texture Name="WindnoiseMap" Value="/textures/windnoise.tga"/>
+    </Parameters>
+  </Material>
+</MaterialLibrary>

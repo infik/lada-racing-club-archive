@@ -1,0 +1,80 @@
+<MaterialLibrary>
+   <Material Name="Car:Simple" Effect="/shaders/diffuse.fx" DrawMaterial="Diffuse">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:BrakeDisk" Effect="/shaders/diffuse.fx" Technique="alpha_test" DrawMaterial="Diffuse_AlphaTest">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:BodyPaint" Effect="/shaders/metal_flake.fx" DrawMaterial="Metal_Flake">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+         <Texture Name="BumpNoiseMap" Value="/textures/bumpnoise512.dds"/>
+         <Float3 Name="diff1Color" Value="0.5, 0.5, 0.5"/>
+         <Float3 Name="diff2Color" Value="0.2, 0.2, 0.2"/>
+         <Int Name="UseDynReflectCubeMap" Value="1"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:Varnish" Effect="/shaders/varnish.fx" DrawMaterial="Varnish">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+         <Texture Name="BumpNoiseMap" Value="/textures/bumpnoise512.dds"/>
+         <Int Name="UseDynReflectCubeMap" Value="1"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:Chrome" Effect="/shaders/metal.fx" DrawMaterial="Metal">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:Tyre" Effect="/shaders/normal.fx" DrawMaterial="Normal">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:Glass" Effect="/shaders/envmap_alpha.fx" DrawMaterial="Envmap_Blend">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+	 <Float Name="opacity" Value="0.0"/>
+         <Int Name="UseDynReflectCubeMap" Value="1"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:Salon" Effect="/shaders/diffuse.fx" DrawMaterial="Diffuse">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:SalonVelvet" Effect="/shaders/velvet.fx" DrawMaterial="Velvet">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:SalonLeather" Effect="/shaders/normal.fx" DrawMaterial="Normal">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:SalonPanel" Effect="/shaders/diffuse.fx" DrawMaterial="Diffuse">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:SalonPlastic" Effect="/shaders/normal.fx" DrawMaterial="Normal">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:SalonFabric" Effect="/shaders/normal.fx" DrawMaterial="Normal">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Car:Lights" Effect="/shaders/diffuse.fx" DrawMaterial="Diffuse">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      </Parameters>
+   </Material>
+</MaterialLibrary>

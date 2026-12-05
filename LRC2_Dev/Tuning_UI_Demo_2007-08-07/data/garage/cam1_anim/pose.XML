@@ -1,0 +1,5 @@
+<Joint Name="MX_Pivot" Position="0, 0, 0" X_Axis="1, 0, 0" Z_Axis="0, 0, 1" Y_Axis="0, 1, 0">
+    <Childs>
+        <Joint Name="Camera" Position="-19.5286, 340.94, -2998.39" X_Axis="0.999994, 1.09799e-007, -0.00360506" Z_Axis="0.00360309, 0.025988, 0.999656" Y_Axis="-9.35676e-005, 0.999663, -0.0259881" />
+    </Childs>
+</Joint>

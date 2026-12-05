@@ -1,0 +1,2 @@
+TRUE to enable alpha-blended transparency. The default value is FALSE. 
+The type of alpha blending is determined by the D3DRS_SRCBLEND and D3DRS_DESTBLEND render states.

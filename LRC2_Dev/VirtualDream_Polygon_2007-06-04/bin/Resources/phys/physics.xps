@@ -1,0 +1,59 @@
+<Settings Gravity="-9.81">
+   <CollisionGroups>
+      <Groups>
+         <Group name="Static"/>
+         <Group name="Dynamic"/>
+         <Group name="Player"/>
+         <Group name="Enemy"/>
+         <Group name="FlyEnemy"/>
+         <Group name="RatEnemy"/>
+         <Group name="Missile"/>
+         <Group name="Particle"/>
+         <Group name="Trigger"/>
+         <Group name="EnemyTrigger"/>
+         <Group name="Dead"/>
+         <Group name="Bullet"/>
+      </Groups>
+      <Masks>
+         <Mask Name="PlayerMask" Groups="Static Dynamic Enemy Missile Trigger"/>
+         <Mask Name="EnemyMask" Groups="Static Dynamic Enemy Player Missile Trigger"/>
+         <Mask Name="MissileMask" Groups="Static Player Enemy Trigger Dynamic"/>
+         <Mask Name="DynamicMask" Groups="Static Player Enemy Missile"/>
+         <Mask Name="DeadMask" Groups=""/>
+         <Mask Name="FlyEnemyMask" Groups="EnemyTrigger"/>
+         <Mask Name="RatEnemyMask" Groups="EnemyTrigger"/>       
+      </Masks>
+      <Exclusions>
+      	<Exclusion Group1="Dead" Group2="Player"/>
+         <Exclusion Group1="Static" Group2="Trigger"/>
+         <Exclusion Group1="Dynamic" Group2="Trigger"/>
+         <Exclusion Group1="Particle" Group2="Trigger"/>
+         <Exclusion Group1="Trigger" Group2="Trigger"/>
+         <Exclusion_ Group1="Enemy" Group2="Trigger"/>
+         <Exclusion_ Group1="FlyEnemy" Group2="Trigger"/>
+         <Exclusion_ Group1="RatEnemy" Group2="Trigger"/>
+         <Exclusion Group1="Static" Group2="EnemyTrigger"/>
+         <Exclusion Group1="Dynamic" Group2="EnemyTrigger"/>
+         <Exclusion Group1="Particle" Group2="EnemyTrigger"/>
+         <Exclusion Group1="Trigger" Group2="EnemyTrigger"/>
+         <Exclusion Group1="Bullet" Group2="EnemyTrigger"/>
+         <Exclusion Group1="Player" Group2="EnemyTrigger"/>
+         <Exclusion Group1="EnemyTrigger" Group2="EnemyTrigger"/>
+      </Exclusions>
+      <Collisions>
+      	<CollisionPair Group1="Missile" Group2="Player"/>
+  	<CollisionPair Group1="Missile" Group2="Enemy"/>
+  	<CollisionPair Group1="Missile" Group2="Dynamic"/>
+  	<CollisionPair Group1="Missile" Group2="Static"/>
+  	<CollisionPair Group1="Dynamic" Group2="Dynamic"/>
+  	<CollisionPair Group1="Dynamic" Group2="Player"/>
+  	<CollisionPair Group1="Particle" Group2="Static"/>
+      </Collisions>
+   </CollisionGroups>
+   <Ground Type="Mesh" GroupID="Static" Level="10" file="resources\phys\level.3ds"/>
+
+   <Materials Default="Default">
+   	<Material Name="Default" DynamicFriction="0.5" StaticFriction="0.5" Restitution="0.5"/>
+   	<Material Name="Brick" DynamicFriction="0.5" StaticFriction="0.5" Restitution="0"/>
+   </Materials>
+</Settings>

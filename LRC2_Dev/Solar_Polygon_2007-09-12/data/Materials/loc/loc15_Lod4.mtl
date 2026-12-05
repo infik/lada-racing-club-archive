@@ -1,0 +1,103 @@
+	<MaterialLibrary>
+		<Material Name='Houses:DoubleSided/Loc_15:LOD4:PrechistenskajaNaberejnaja_11_alpha' Extends='Houses:DoubleSided'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_11_alpha_LOD4.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:DoubleSided/Loc_15:LOD4:PrechistenskajaNaberejnaja_13s1_alpha' Extends='Houses:DoubleSided'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_13s1_alpha_LOD4.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:DoubleSided/Loc_15:LOD4:PrechistenskajaNaberejnaja_9_alpha' Extends='Houses:DoubleSided'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_9_alpha_LOD4.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:LightMap/Loc_15:LOD4:LM0:PrechistenskajaNaberejnaja_9' Extends='Houses:LightMap'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_9_LOD4.dds'/>
+				<Texture Name='LightMapRGB' Value='/loc/lighting/Loc15_LOD4_LM0_RGB.dds'/>
+				<Texture Name='LightMapL16' Value='/loc/lighting/Loc15_LOD4_LM0_L16.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:LightMap/Loc_15:LOD4:LM0:PrechistenskajaNaberejnaja_11' Extends='Houses:LightMap'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_11_LOD4.dds'/>
+				<Texture Name='LightMapRGB' Value='/loc/lighting/Loc15_LOD4_LM0_RGB.dds'/>
+				<Texture Name='LightMapL16' Value='/loc/lighting/Loc15_LOD4_LM0_L16.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:LightMap/Loc_15:LOD4:LM0:PrechistenskajaNaberejnaja_13s1' Extends='Houses:LightMap'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_13s1_LOD4.dds'/>
+				<Texture Name='LightMapRGB' Value='/loc/lighting/Loc15_LOD4_LM0_RGB.dds'/>
+				<Texture Name='LightMapL16' Value='/loc/lighting/Loc15_LOD4_LM0_L16.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:LightMap/Loc_15:LOD4:LM0:PrechistenskajaNaberejnaja_13s1_stonestairs' Extends='Houses:LightMap'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_13s1_stonestairs_LOD4.dds'/>
+				<Texture Name='LightMapRGB' Value='/loc/lighting/Loc15_LOD4_LM0_RGB.dds'/>
+				<Texture Name='LightMapL16' Value='/loc/lighting/Loc15_LOD4_LM0_L16.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Roads:LightMap/Loc_15:LOD4:LM0:Road_Mrks_2' Extends='Roads:LightMap'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Mrks_2.dds'/>
+				<Texture Name='LightMapRGB' Value='/loc/lighting/Loc15_LOD4_LM0_RGB.dds'/>
+				<Texture Name='LightMapL16' Value='/loc/lighting/Loc15_LOD4_LM0_L16.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Roads:LightMap/Loc_15:LOD4:LM0:Road_Asphalt' Extends='Roads:LightMap'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Asphalt.dds'/>
+				<Texture Name='LightMapRGB' Value='/loc/lighting/Loc15_LOD4_LM0_RGB.dds'/>
+				<Texture Name='LightMapL16' Value='/loc/lighting/Loc15_LOD4_LM0_L16.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Roads:LightMap/Loc_15:LOD4:LM0:Road_Mrks_1' Extends='Roads:LightMap'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Mrks_1.dds'/>
+				<Texture Name='LightMapRGB' Value='/loc/lighting/Loc15_LOD4_LM0_RGB.dds'/>
+				<Texture Name='LightMapL16' Value='/loc/lighting/Loc15_LOD4_LM0_L16.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Roads:LightMap/Loc_15:LOD4:LM0:Nabereghnaya_tile_1' Extends='Roads:LightMap'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/common/textures/Nabereghnaya_tile_1.dds'/>
+				<Texture Name='LightMapRGB' Value='/loc/lighting/Loc15_LOD4_LM0_RGB.dds'/>
+				<Texture Name='LightMapL16' Value='/loc/lighting/Loc15_LOD4_LM0_L16.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:VertexLight/Loc_15:LOD4:PrechistenskajaNaberejnaja_9' Extends='Houses:VertexLight'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_9_LOD4.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:VertexLight/Loc_15:LOD4:PrechistenskajaNaberejnaja_11' Extends='Houses:VertexLight'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_11_LOD4.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:VertexLight/Loc_15:LOD4:PrechistenskajaNaberejnaja_13s1' Extends='Houses:VertexLight'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_13s1_LOD4.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:VertexLight/Loc_15:LOD4:Object_Stolb' Extends='Houses:VertexLight'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/Object_Stolb_LOD4.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:VertexLight/Loc_15:LOD4:Reklama_SoStrelkoy_00' Extends='Houses:VertexLight'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/Reklama_SoStrelkoy_00_LOD4.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:VertexLight/Loc_15:LOD4:Sign_Info_StreetNamer' Extends='Houses:VertexLight'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/Sign_Info_StreetNamer_LOD4.dds'/>
+			</Parameters>
+		</Material>
+	</MaterialLibrary>

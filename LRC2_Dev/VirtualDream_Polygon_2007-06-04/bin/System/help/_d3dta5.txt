@@ -1,0 +1,1 @@
+The texture argument is the texture color for this texture stage. Permissions are read-only.

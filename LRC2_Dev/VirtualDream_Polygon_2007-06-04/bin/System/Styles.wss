@@ -1,0 +1,225 @@
+// Windows Styles Script
+window_style "CrystalDefault"
+{
+	//tex_background "resources\window_background_128x128.t";
+	tex_background "resources\interface_background.t"
+	tex_title "resources\window_title_128x16.t";
+	tex_corners "resources\window_corners_4x4.t";
+	tex_hborder "resources\window_borders_up_down_4x16.t";
+	tex_vborder "resources\window_borders_left_right_4x16.t";
+	tex_close "resources\window_close_16x16.t";
+	border_width 4;
+	background_tiling 1;
+	font "resources\fonts\arial_28_bold.fd";
+	font_color 4293717677;
+}	
+
+window_style "CrystalInventory"
+{
+	tex_background "resources\window_emptyslot_64x64.t";
+	tex_title "resources\window_title_128x16.t";
+	tex_corners "resources\window_corners_4x4.t";
+	tex_hborder "resources\window_borders_up_down_4x16.t";
+	tex_vborder "resources\window_borders_left_right_4x16.t";
+	tex_close "resources\window_close_16x16.t";
+	border_width 4;
+	background_tiling 1;
+	font "resources\fonts\arial_28_bold.fd";
+	font_color 4293717677;
+	//shadow -6,6,1610612736;
+}
+
+
+window_style "DCS Window"
+{
+	tex_background "resources\interface\styles\fill.t"
+	tex_title "resources\interface\styles\title.t";
+	tex_corners "resources\interface\styles\corners.t";
+	tex_hborder "resources\interface\styles\horizontal.t";
+	tex_vborder "resources\interface\styles\vertical.t";
+	tex_close "resources\interface\styles\button_cross.t";
+	border_width 32;
+	title_tile 1;
+	background_tiling 1;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+}	
+
+window_style "Dao"
+{
+	tex_background "resources\Dao\style_background.t"
+	tex_title "resources\Dao\style_title.t";
+	tex_corners "resources\Dao\style_corners.t";
+	tex_hborder "resources\Dao\style_up_down.t";
+	tex_vborder "resources\Dao\style_left_right.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 16;
+	title_tile 0;
+	background_tiling 0;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+}	
+
+window_style "Blue Button"
+{
+	tex_background "resources\Dao\style_blue_button_background.t"
+	tex_title "resources\Dao\style_title.t";
+	tex_corners "resources\Dao\style_blue_button_corners.t";
+	tex_hborder "resources\Dao\style_blue_button_up_down.t";
+	tex_vborder "resources\Dao\style_blue_button_left_right.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 16;
+	title_tile 0;
+	background_tiling 0;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+}	
+
+window_style "Red Button"
+{
+	tex_background "resources\Dao\style_red_button_background.t"
+	tex_title "resources\Dao\style_blue_title.t";
+	tex_corners "resources\Dao\style_red_button_corners.t";
+	tex_hborder "resources\Dao\style_red_button_up_down.t";
+	tex_vborder "resources\Dao\style_red_button_left_right.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 16;
+	title_tile 0;
+	background_tiling 0;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+}	
+
+window_style "White Button"
+{
+	tex_background "resources\Dao\style_red_button_background.t"
+	tex_title "resources\Dao\style_blue_title.t";
+	tex_corners "resources\Dao\style_red_button_corners.t";
+	tex_hborder "resources\Dao\style_red_button_up_down.t";
+	tex_vborder "resources\Dao\style_red_button_left_right.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 16;
+	title_tile 0;
+	background_tiling 0;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+}
+
+window_style "Dao Color Selector"
+{
+	tex_background "resources\Dao\style_red_button_background.t"
+	tex_title "resources\Dao\style_blue_title.t";
+	tex_corners "resources\Dao\style_red_button_corners.t";
+	tex_hborder "resources\Dao\style_red_button_up_down.t";
+	tex_vborder "resources\Dao\style_red_button_left_right.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 16;
+	title_tile 0;
+	background_tiling 0;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+}	
+	
+window_style "Dao Message Box"
+{
+	tex_background "resources\Dao\style_red_button_background.t"
+	tex_title "resources\Dao\style_blue_title.t";
+	tex_corners "resources\Dao\style_red_button_corners.t";
+	tex_hborder "resources\Dao\style_red_button_up_down.t";
+	tex_vborder "resources\Dao\style_red_button_left_right.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 16;
+	title_tile 0;
+	background_tiling 0;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+}	
+
+window_style "Dao File Browser"
+{
+	tex_background "resources\Dao\style_red_button_background.t"
+	tex_title "resources\Dao\style_blue_title.t";
+	tex_corners "resources\Dao\style_red_button_corners.t";
+	tex_hborder "resources\Dao\style_red_button_up_down.t";
+	tex_vborder "resources\Dao\style_red_button_left_right.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 16;
+	title_tile 0;
+	background_tiling 0;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+
+}
+
+window_style "DCS Menu Button"
+{
+	tex_background "resources\interface\main menu\main_menu_button_dark.t";
+	tex_background_mouseover "resources\interface\main menu\main_menu_animate_button.t"
+	tex_background_active "resources\interface\main menu\main_menu_button_light.t"
+	background_tiling 0;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+	calign;
+}
+
+
+window_style "DCS Tiny Window"
+{
+	tex_background "resources\Interface\Styles\tiny_window_background.t"
+	tex_corners "resources\Interface\Styles\tiny_window_corners.t";
+	tex_hborder "resources\Interface\Styles\tiny_window_hborder.t";
+	tex_vborder "resources\Interface\Styles\tiny_window_vborder.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 8;
+	title_tile 0;
+	background_tiling 1;
+	//font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+}
+
+
+window_style "DCS Light Button"
+{
+	tex_background "resources\Interface\Styles\light_button_background.t"
+	tex_background_active "resources\interface\Styles\light_button_active_background.t"
+	tex_corners "resources\Interface\Styles\light_button_corners.t";
+	tex_corners_active "resources\Interface\Styles\light_button_active_corners.t";
+	tex_hborder "resources\Interface\Styles\light_button_hborder.t";
+	tex_hborder_active "resources\Interface\Styles\light_button_active_hborder.t";
+	tex_vborder "resources\Interface\Styles\light_button_vborder.t";
+	tex_vborder_active "resources\Interface\Styles\light_button_active_vborder.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 8;
+	title_tile 0;
+	background_tiling 1;
+	//font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+}
+
+window_style "DCS Light Button 2"
+{
+	tex_background "resources\Interface\Styles\light_button_background.t"
+	tex_background_active "resources\interface\Styles\light_button_active_background.t"
+	tex_corners "resources\Interface\Styles\light_button_corners.t";
+	tex_corners_active "resources\Interface\Styles\light_button_active_corners.t";
+	tex_hborder "resources\Interface\Styles\light_button_hborder.t";
+	tex_hborder_active "resources\Interface\Styles\light_button_active_hborder.t";
+	tex_vborder "resources\Interface\Styles\light_button_vborder.t";
+	tex_vborder_active "resources\Interface\Styles\light_button_active_vborder.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 8;
+	title_tile 0;
+	background_tiling 0;
+	//font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+}

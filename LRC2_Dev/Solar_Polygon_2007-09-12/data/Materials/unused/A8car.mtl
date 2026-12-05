@@ -1,0 +1,8 @@
+<MaterialLibrary>
+  <Material Name="A8car" Transparent="0" Effect="shaders/default.fx">
+    <Parameters>
+      <Float3 Name="ObjColor" Value="1, 1, 1"/>
+      <Texture Name="DiffuseMap" Value="textures/audi_a8.tga"/>
+    </Parameters>
+  </Material>
+</MaterialLibrary>

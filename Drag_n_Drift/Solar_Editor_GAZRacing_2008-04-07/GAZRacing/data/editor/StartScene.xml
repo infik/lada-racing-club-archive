@@ -1,0 +1,6 @@
+<Node Name="Root" Activated="1">
+  <Childs>
+    <Node ref="/skyCube.xml"/>
+    <Node ref="/traces.scene.xml"/>
+  </Childs>
+</Node>

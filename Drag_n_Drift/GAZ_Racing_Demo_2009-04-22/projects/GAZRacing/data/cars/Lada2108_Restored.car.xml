@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BaseCar Name="Lada2108">
+  <Config File="/cars/VAZ2108/lada2108.carx.xml" />
+  <Scene File="/cars/VAZ2108/lada2108.restored.scene.xml" />
+  <Sounds File="" />
+  <StateGroup Name="Front">
+    <State Name="White" />
+    <State Name="Black" />
+  </StateGroup>
+  <StateGroup Name="Rear">
+    <State Name="White" />
+    <State Name="Black" />
+  </StateGroup>
+  <Childs>
+    <Node Name="EngineSound">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/engine" Event="Car_1" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound0">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound1">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound2">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound3">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+  </Childs>
+  <Design File="/cars/VAZ2108/lada2108.restored.design.xml" />
+</BaseCar>

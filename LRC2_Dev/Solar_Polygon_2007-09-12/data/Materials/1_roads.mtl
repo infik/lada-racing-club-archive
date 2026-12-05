@@ -1,0 +1,7 @@
+<MaterialLibrary>
+  <Material Name="Roads:Lightmap" Effect="/shaders/lightmapHDR.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+</MaterialLibrary>

@@ -1,0 +1,79 @@
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Object Render Control";
+	font	"default";
+	pos 	100,100,308,160;
+	color	120,120,120;
+	closeicon;
+	caption;
+	border;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"text"; title "Sector"; pos	4,2,120,20;
+}
+
+window
+{
+	class	"edit"; title ""; offsetbysize 1,0; offset 4,0; id RID_ORC_SECTOR; border; winsize 80,20; digital;
+}
+
+window
+{
+	class	"button"; title "Add Sector"; offsetbysize 0,1; offset 0,2; xpos 2; winsize 90,20; border; id RID_ORC_ADDSECTOR;
+}
+
+window
+{
+	class	"button"; title "Del"; offsetbysize 1,0; offset 1,0; winsize 33,20; border; id RID_ORC_DELSECTOR;
+}
+
+window
+{
+	class	"edit"; title ""; offsetbysize 1,0; offset 2,0; id RID_ORC_ADDSECTORVAL; border; winsize 80,20; digital;
+}
+
+window
+{
+	class	"droplist"; title ""; offsetbysize 1,0; offset 3,0; id RID_ORC_ADDSECTORLIST; border; winsize 90,20;
+}
+
+window
+{
+	class	"text"; title "Process Level"; offsetbysize 0,1; offset 0,2; xpos 4; winsize 120,20;
+}
+
+window
+{
+	class	"edit"; title ""; offsetbysize 1,0; offset 4,0; id RID_ORC_PROCESSLEVEL; border; winsize 80,20; digital;
+}
+
+
+
+window
+{
+	class	"text"; title "Render Chain"; offsetbysize 0,1; offset 0,2; xpos 4; winsize 120,20;
+}
+
+window
+{
+	class	"droplist"; title ""; offsetbysize 1,0; offset 4,0; id RID_ORC_RENDERCHAINLIST; border; winsize 173,20;
+}
+
+window
+{
+	class	"text"; title "Only objects with level 512 are sorted"; offsetbysize 0,1; offset 0,2; xpos 4; winsize 120,20;
+}
+
+window
+{
+	class	"checkbox"; title "Glow Post Process"; offsetbysize 0,1; offset 0,2; xpos 4; winsize 200,20; id RID_ORC_GLOW;
+}

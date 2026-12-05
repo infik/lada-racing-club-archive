@@ -1,0 +1,8 @@
+<MaterialLibrary>
+  <Material Name="BolYak31alpha" Transparent="0" Effect="shaders/default.fx">
+    <Parameters>
+      <Float3 Name="ObjColor" Value="1, 1, 1"/>
+      <Texture Name="DiffuseMap" Value="textures/BolshaiaYakimanka_31_alpha.tga"/>
+    </Parameters>
+  </Material>
+</MaterialLibrary>

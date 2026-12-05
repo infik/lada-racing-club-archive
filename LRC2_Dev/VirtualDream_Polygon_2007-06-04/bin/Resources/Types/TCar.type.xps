@@ -1,0 +1,10 @@
+<Types>
+   <Type TypeName="TCar" Class="TCar" Mass="1200.0" UpdateStep="0.5" MaxSpeed="15 15" MaxForce="10 10" WheelsBase="3.0" WheelsGauge="1.7" WheelsRadius="0.5" Speed="15.0">
+      <CarMesh G="resources\Cars\car_bmw.scene"/>
+      <Geometry Type="Box" GroupID="Dynamic" Kinematic="0" Size="3.44 1.88 1.8"/>
+   </Type>
+   <Type TypeName="TCar2" Class="TCar" Mass="1200.0" UpdateStep="0.5" MaxSpeed="10 10" MaxForce="10 10" WheelsBase="3.0" WheelsGauge="1.7" WheelsRadius="0.5" Speed="10.0">
+      <CarMesh G="resources\Cars\car_bmw.scene"/>
+      <Geometry Type="Box" GroupID="Dynamic" Kinematic="0" Size="3.44 1.88 1.8"/>
+   </Type>
+</Types>

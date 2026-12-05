@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<Settings Gravity="-9.810000">
+  <Groups Default="Static">
+    <Group name="Player"/>
+    <Group name="Static"/>
+    <Group name="Dynamic"/>
+    <Group name="Trigger"/>
+    <Group name="Enemy"/>
+    <Group name="EnemyTrigger"/>
+  </Groups>
+  <Exclusions>
+    <Exclusion Group1="Player" Group2="Dynamic"/>
+    <Exclusion Group1="Enemy" Group2="Dynamic"/>
+  </Exclusions>
+  <Materials Default="Default">
+    <Material Name="Ground" DynamicFriction="20.500000" StaticFriction="30.500000" Restitution="0.500000">
+      <CX BumpScale="30.000000" BumpMax="0.020000" BumpMin="-0.020000" Type="Asphalt" FrictionMultiplier="1.000000" WheelRollFriction="0.010000"/>
+    </Material>
+    <Material Name="Sand" DynamicFriction="30.000000" StaticFriction="30.000000" Restitution="1.000000">
+      <CX BumpScale="30.000000" BumpMax="0.020000" BumpMin="-0.020000" WheelRollFriction="0.010000" FrictionMultiplier="1.000000" Type="Sand"/>
+    </Material>
+    <Material Name="Wall" DynamicFriction="0.000000" StaticFriction="0.000000" Restitution="0.000000">
+      <CX BumpScale="30.000000" BumpMax="0.020000" BumpMin="-0.020000" WheelRollFriction="0.010000" FrictionMultiplier="1.000000" Type="Asphalt"/>
+    </Material>
+    <Material Name="Default" DynamicFriction="0.500000" StaticFriction="0.500000" Restitution="0.500000">
+      <CX BumpScale="30.000000" BumpMax="0.020000" BumpMin="-0.020000" WheelRollFriction="0.010000" FrictionMultiplier="1.000000" Type="Asphalt"/>
+    </Material>
+    <Material Name="Brick" DynamicFriction="0.500000" StaticFriction="0.500000" Restitution="0.000000">
+      <CX BumpScale="30.000000" BumpMax="0.020000" BumpMin="-0.020000" WheelRollFriction="0.010000" FrictionMultiplier="1.000000" Type="Asphalt"/>
+    </Material>
+    <Material Name="Spring" DynamicFriction="0.500000" StaticFriction="0.500000" Restitution="0.000000">
+      <CX BumpScale="30.000000" BumpMax="0.020000" BumpMin="-0.020000" WheelRollFriction="0.010000" FrictionMultiplier="1.000000" Type="Asphalt"/>
+    </Material>
+  </Materials>
+  <Objects>
+    <Static Name="Ground" Group="Static" Transform="1 0 0 0 1 0 0 0 1 0 0 0">
+      <Geometry>
+        <TriMesh Geometry="\loc\DriftLines\geometry\Collision_road.mesh" SubmeshID="0" Cookie="\loc\DriftLines\geometry\collision_road.pmesh" Material="Ground"/>
+        <TriMesh Geometry="\loc\DriftLines\geometry\Collision_border.mesh" SubmeshID="0" Cookie="\loc\DriftLines\geometry\collision_border.pmesh" Material="Sand"/>
+        <TriMesh Geometry="\loc\DriftLines\geometry\Collision_walls.mesh" SubmeshID="0" Cookie="\loc\DriftLines\geometry\collision_walls.pmesh" Material="Wall"/>
+      </Geometry>
+    </Static>
+  </Objects>
+</Settings>

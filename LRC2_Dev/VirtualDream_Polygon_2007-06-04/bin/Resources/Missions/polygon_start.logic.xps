@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<Logic>
+	<Ref TypeName='Cone1' Name='Cone0'>
+		<Transform Pos='92.419998 0.260000 101.500000' Ang='0.000000 0.000000 0.000000'/>
+	</Ref>
+	<Ref TypeName='Cone1' Name='Cone1'>
+		<Transform Pos='105.019997 0.260000 101.500000' Ang='0.000000 0.000000 0.000000'/>
+	</Ref>
+	<Ref TypeName='Cone1' Name='Cone2'>
+		<Transform Pos='117.620003 0.260000 101.500000' Ang='0.000000 0.000000 0.000000'/>
+	</Ref>
+	<Ref TypeName='Cone1' Name='Cone3'>
+		<Transform Pos='130.220001 0.260000 101.500000' Ang='0.000000 0.000000 0.000000'/>
+	</Ref>
+	<Ref TypeName='Cone1' Name='Cone4'>
+		<Transform Pos='142.820007 0.260000 101.500000' Ang='0.000000 0.000000 0.000000'/>
+	</Ref>
+	<Ref TypeName='Cone1' Name='Cone5'>
+		<Transform Pos='155.419998 0.260000 101.500000' Ang='0.000000 0.000000 0.000000'/>
+	</Ref>
+	<Ref TypeName='Cone1' Name='Cone6'>
+		<Transform Pos='168.020004 0.260000 101.500000' Ang='0.000000 0.000000 0.000000'/>
+	</Ref>
+	<Ref TypeName='Cone1' Name='Cone7'>
+		<Transform Pos='180.619995 0.260000 101.500000' Ang='0.000000 0.000000 0.000000'/>
+	</Ref>
+	<Ref TypeName='Cone1' Name='Cone8'>
+		<Transform Pos='193.220001 0.260000 101.500000' Ang='0.000000 0.000000 0.000000'/>
+	</Ref>
+	<Ref TypeName='Cone1' Name='Cone9'>
+		<Transform Pos='205.820007 0.260000 101.500000' Ang='0.000000 0.000000 0.000000'/>
+	</Ref>
+</Logic>

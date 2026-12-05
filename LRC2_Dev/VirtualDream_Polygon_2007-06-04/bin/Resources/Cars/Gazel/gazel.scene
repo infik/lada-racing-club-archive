@@ -1,0 +1,123 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 90000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 5.223046,1.351567,5.425594,4.604063,1.144665,4.667933,0.529868,-0.217181,-0.319058,5.223046,1.351567,5.425594,-3.350000,0.685000,0.000000,7.582078;
+}
+
+group "Scene Root" 
+{
+	uid 66 25875212
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -0.100000,-0.100000,-0.100000,0.100000,0.100000,0.100000
+	dwflags 1
+	plvl 512
+	child group "Car" 
+{
+	uid 79 48839332
+	coords 0.000000,0.779140,-0.000000,0.000000,0.000000,0.000000
+	obbdata -2.560052,-1.088930,-1.141420,2.560052,1.088930,1.141420
+	dwflags 0
+	plvl 500
+	attr "name" "Car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "420864960"
+	attr "dwParent" "74259664"
+	attr "group" "1"
+	child gobj "Car" 
+{
+	uid 74 47337476
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\gazel\car_gazel.g" 0 0.000000
+	coords 0.000000,-0.779140,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "pointlight3"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_FL" 
+{
+	uid 75 47339908
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\gazel\car_gazel.g" 1 0.000000
+	coords 0.000000,-0.779140,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "ambientlight"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_FR" 
+{
+	uid 76 49272436
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\gazel\car_gazel.g" 2 0.000000
+	coords 0.000000,-0.779140,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "ambientlight"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_RL" 
+{
+	uid 77 49274868
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\gazel\car_gazel.g" 3 0.000000
+	coords 0.000000,-0.779140,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "ambientlight"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_RR" 
+{
+	uid 78 48594892
+	dwflags 5697
+	tech "model"
+	mesh_lods 1
+	"resources\cars\gazel\car_gazel.g" 4 0.000000
+	coords 0.000000,-0.779140,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "ambientlight"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+}
+
+}
+

@@ -1,0 +1,38 @@
+<MaterialLibrary>
+	<Material Name='Houses:DoubleSided/loc_11:LOD5:PrechistenskajaNaberejnaja_29_alpha' Extends='Houses:DoubleSided'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_29_alpha_LOD5.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:DoubleSided/loc_11:LOD5:PrechistenskajaNaberejnaja_33_alpha' Extends='Houses:DoubleSided'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_33_alpha_LOD5.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:DoubleSided/loc_11:LOD5:PrechistenskajaNaberejnaja_27_alpha' Extends='Houses:DoubleSided'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_27_alpha_LOD5.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/loc_11:LOD5:LM0:PrechistenskajaNaberejnaja_27' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_27_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/loc11_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/loc11_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/loc_11:LOD5:LM0:PrechistenskajaNaberejnaja_29' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_29_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/loc11_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/loc11_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/loc_11:LOD5:LM0:PrechistenskajaNaberejnaja_33' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_33_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/loc11_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/loc11_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

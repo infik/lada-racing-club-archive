@@ -1,0 +1,7 @@
+<MaterialLibrary>
+  <Material Name="ShadowPlane"  Effect="/shaders/shadowPlane.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/car_shadow.tga"/>
+    </Parameters>
+  </Material>
+</MaterialLibrary>

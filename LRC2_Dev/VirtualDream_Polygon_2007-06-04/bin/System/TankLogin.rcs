@@ -1,0 +1,113 @@
+// Geometry Objects Group Properties Window Resource Script
+#include "VDGuiTankResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Neotank Connection";
+	font	"default";
+	pos 	100,100,308,168;
+	color	120,120,120;
+	image	"DefaultBackground.t"
+	closeicon;
+	caption;
+	border;
+	movelock;
+	center;
+	id 1;
+}
+
+// Childs
+
+window
+{
+	class	"vdwndstd";
+	pos 	205,12,64,64;
+	tex_background "resources\icon_connecting.t";
+	id	RID_TANKCONNECTION_PROGRESSIMAGE;
+}
+
+/*window
+{
+	class	"text";
+	title	" SELECT SERVER";
+	pos 	0,2,102,20;
+}
+
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 0,1; offset 0,2; winsize 302,20;
+	id	RID_TANKCONNECTION_SERVERNAME;
+	border;
+}*/
+
+
+
+window
+{
+	class	"text";
+	title	" Account ID and Password";
+	pos 	0,2,155,20;
+	//offsetbysize 0,1; offset 0,10;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 0,1; offset 0,2;
+	id 	RID_TANKCONNECTION_ACCOUNT;
+	border;
+}
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 0,1; offset 0,2;
+	id	RID_TANKCONNECTION_PASSWORD;
+	border;
+	secure;
+}
+
+
+window
+{
+	class	"checkbox";
+	title	"Remember";
+	offsetbysize 0,1; offset 0,2;
+	id	RID_TANKCONNECTION_REMEMBERPROFILE;
+}
+
+
+window
+{
+	class	"button";
+	title	"Login";
+	offsetbysize 0,1; offset 0,10;
+	winsize 150,20;
+	id	RID_TANKCONNECTION_LOGIN;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Exit to OS";
+	offsetbysize 1,0; offset 2,0;
+	id	RID_TANKCONNECTION_EXIT_TO_OS;
+	border;
+}
+
+window
+{
+	class	"edit";
+	title	"Not connected";
+	offsetbysize 0,1; offset 0,2; xpos 0;
+	winsize 302,20;
+	id	RID_TANKCONNECTION_STATUSBOX;
+	border;
+}

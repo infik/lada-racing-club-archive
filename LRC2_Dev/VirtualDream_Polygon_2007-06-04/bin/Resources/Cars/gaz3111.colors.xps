@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<Car>
+	<Settings>
+		<Colors>
+			<Body fxColors='0' fxGradientAngle='0.00' fx_diff1Color='flt3 (0.00, 0.00, 0.00)' fx_diff2Color='flt3 (0.00, 0.00, 0.00)' fx_diff3Color='flt3 (0.00, 0.03, 0.99)' fx_diff4Color='flt3 (1.00, 0.95, 0.04)' Paint='varnish'/>
+			<Windows fx_Opacity='flt1 (0.45)'/>
+			<Glass fx_Opacity='flt1 (0.46)'/>
+			<Chrome fx_Reflectivity='flt1 (0.81)'/>
+		</Colors>
+	</Settings>
+</Car>

@@ -1,0 +1,15 @@
+<Node Name="Root" Activated="1">
+  <Childs>
+    <!--Node ref="polygon/polygon.scene.xml"/-->
+    <!--Node ref="characters/serega/object.xml"/-->
+    <!--<Node ref="polygon/polygon.scene.lighted.xml"/>-->
+    <!--Node ref="test/test.scene.xml"/-->
+    <Node ref="garage/garage_anim.scene.xml"/>
+    <Node ref="garage/garage.scene.xml"/>
+    <!--Node ref="garage/garage_static.scene.xml"/-->
+    
+<!--    <Node ref="items/engine.xml"/>-->
+<!--    <Node ref="anim.xml"/>-->
+    <!--Node ref="sky.xml"/-->
+  </Childs>
+</Node>

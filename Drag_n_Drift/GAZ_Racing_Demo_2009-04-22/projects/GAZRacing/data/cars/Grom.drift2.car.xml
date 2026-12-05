@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BaseCar MaxSteerAngle="0.785398" Name="Grom" Activated="0" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0">
+  <Config File="\cars\Grom\Grom.drift2.carx.xml"/>
+  <Scene File="/cars/Grom/car.xml"/>
+  <WheelSkidParticles/>
+  <Design File="/cars/Grom/grom.design.xml"/>
+  <Driver File="/characters/GromDriver/object.xml"/>
+  <Childs>
+    <Node Name="EngineSound" Activated="0" X_Axis="-0.285953, 0.00038736, 0.958223" Y_Axis="-0.00401482, 0.999991, -0.00160241" Z_Axis="-0.958214, -0.0043054, -0.285949" Position="-64.4661, -1.51609, 94.9875"/>
+    <Node Name="SkidSound0" Activated="0" X_Axis="-0.285953, 0.00038736, 0.958223" Y_Axis="-0.00401482, 0.999991, -0.00160241" Z_Axis="-0.958214, -0.0043054, -0.285949" Position="-65.7361, -1.97173, 93.7947"/>
+    <Node Name="SkidSound1" Activated="0" X_Axis="-0.285953, 0.00038736, 0.958223" Y_Axis="-0.00401482, 0.999991, -0.00160241" Z_Axis="-0.958214, -0.0043054, -0.285949" Position="-66.1822, -1.97258, 95.2895"/>
+    <Node Name="SkidSound2" Activated="0" X_Axis="-0.285953, 0.00038736, 0.958223" Y_Axis="-0.00401482, 0.999991, -0.00160241" Z_Axis="-0.958214, -0.0043054, -0.285949" Position="-62.9763, -1.98315, 94.6183"/>
+    <Node Name="SkidSound3" Activated="0" X_Axis="-0.285953, 0.00038736, 0.958223" Y_Axis="-0.00401482, 0.999991, -0.00160241" Z_Axis="-0.958214, -0.0043054, -0.285949" Position="-63.4224, -1.97924, 96.1131"/>
+  </Childs>
+</BaseCar>

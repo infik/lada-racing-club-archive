@@ -1,0 +1,1 @@
+One member of the D3DBLEND enumerated type. The default value is D3DBLEND_ONE.

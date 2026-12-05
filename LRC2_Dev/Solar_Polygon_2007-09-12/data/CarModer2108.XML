@@ -1,0 +1,13 @@
+<FreerideCar Name="CarModer"  ControlType="AI" UseSteerHelper="0">
+	<Config File="cars/VAZ2108/lada2108.carx.xml"/>
+	<Scene File ="cars/VAZ2108/car.xml"/>
+	<!-- -->
+	<StateGroup Name="Front">
+		<State Name="White"/>
+		<State Name="Black"/>
+	</StateGroup>
+	<StateGroup Name="Rear">
+		<State Name="White"/>
+		<State Name="Black"/>
+	</StateGroup>
+</FreerideCar>

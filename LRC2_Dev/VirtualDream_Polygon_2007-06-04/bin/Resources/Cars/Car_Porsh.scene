@@ -1,0 +1,170 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 90000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 9.312354,1.099049,-4.894840,1.882139,-0.048057,-0.228223,1.882139,-0.048057,-0.228223,9.312354,1.099049,-4.894840,0.130000,-1.010000,0.000000,8.848800;
+}
+
+group "Scene Root" 
+{
+	uid 70 26073924
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -0.100000,-0.100000,-0.100000,0.100000,0.100000,0.100000
+	dwflags 1
+	plvl 512
+	child group "Car" 
+{
+	uid 87 26510692
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -2.022130,-1.923222,-1.802153,7.492439,0.753424,1.800766
+	dwflags 0
+	plvl 500
+	attr "name" "Car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "306267024"
+	attr "dwParent" "74259664"
+	attr "group" "1"
+	child gobj "Stoplight_1" 
+{
+	uid 76 87044124
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_porsh.g" 0 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Windows" 
+{
+	uid 77 26437852
+	dwflags 5185
+	tech "daoLayer"
+	mesh_lods 1
+	"resources\cars\car_porsh.g" 1 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RR" 
+{
+	uid 78 87285988
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_porsh.g" 2 0.000000
+	coords -1.056000,-0.430111,-0.707939,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Stoplight_0" 
+{
+	uid 79 87099644
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_porsh.g" 3 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FL" 
+{
+	uid 80 87102036
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_porsh.g" 4 0.000000
+	coords 1.019310,-0.430111,0.707939,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FR" 
+{
+	uid 81 87104428
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_porsh.g" 5 0.000000
+	coords 1.019310,-0.430111,-0.707939,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Shadow_Caster" 
+{
+	uid 82 87106820
+	dwflags 1054272
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_porsh.g" 6 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Car" 
+{
+	uid 83 87109212
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_porsh.g" 7 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RL" 
+{
+	uid 84 87111604
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_porsh.g" 8 0.000000
+	coords -1.056000,-0.430111,0.707939,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light" 
+{
+	uid 85 87113996
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_porsh.g" 9 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light_Conus" 
+{
+	uid 86 86937852
+	dwflags 5185
+	tech "Q_Light_ABlend"
+	mesh_lods 1
+	"resources\cars\car_porsh.g" 10 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+}
+
+}
+

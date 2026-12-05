@@ -1,0 +1,99 @@
+<MaterialLibrary>
+	<Material Name='Roads:LightMap/Loc_08:LOD2:LM0:Road_Asphalt' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Asphalt.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD2_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD2_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_08:LOD2:LM0:Road_Mrks_2' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Mrks_2.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD2_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD2_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_08:LOD2:LM0:Road_Mrks_1' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Mrks_1.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD2_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD2_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_08:LOD2:LM0:Road_GRzebra' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_GRzebra.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD2_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD2_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_08:LOD2:LM0:Road_Hatchedlines' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Hatchedlines.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD2_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD2_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_08:LOD2:LM0:Grass_tile' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Grass_tile.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc08_LOD2_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc08_LOD2_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_08:LOD2:Object_Stolb' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Object_Stolb_LOD2.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_08:LOD2:Reklama_NaTreugolnike_00' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Reklama_NaTreugolnike_00_LOD2.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_08:LOD2:Reklama_SoStrelkoy_00' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Reklama_SoStrelkoy_00_LOD2.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_08:LOD2:Sign_Info_StreetNamer' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Sign_Info_StreetNamer_LOD2.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_08:LOD2:Object_Svetofor' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Object_Svetofor_LOD2.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_08:LOD2:Object_Stolb' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Object_Stolb_LOD2.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_08:LOD2:Reklama_NaTreugolnike_00' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Reklama_NaTreugolnike_00_LOD2.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_08:LOD2:Reklama_SoStrelkoy_00' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Reklama_SoStrelkoy_00_LOD2.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_08:LOD2:Sign_Info_StreetNamer' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Sign_Info_StreetNamer_LOD2.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_08:LOD2:Object_Svetofor' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Object_Svetofor_LOD2.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_08:LOD2:Sign_All_alpha' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Sign_All_alpha_LOD2.dds'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

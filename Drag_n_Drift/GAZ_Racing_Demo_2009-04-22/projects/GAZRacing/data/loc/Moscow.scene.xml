@@ -1,0 +1,14 @@
+<Node Name="Moscow" Activated="1">
+  <Childs>
+    <!--Node ref="/env/Test_env.graph.xml"/-->
+
+    <Node ref="/Location/NaberejnayaAll_lod1.graph.bin"/>
+    <Node ref="/loc/water/water.scene.xml"/>
+    <Node ref="/loc/city.wires.xml"/>
+    <Node Name="Forest" X_Axis="1.0, 0, 0" Y_Axis="0, 1.0, 0" Z_Axis="0, 0, 1.0" Position="0, 0, 0" Activated="1">
+      <SceneObjects>
+        <Forest STF="/forest_drug/city_trees.stf" Wind="/forest_drug/SpeedWind.ini" />
+      </SceneObjects>
+    </Node>
+  </Childs>
+</Node>

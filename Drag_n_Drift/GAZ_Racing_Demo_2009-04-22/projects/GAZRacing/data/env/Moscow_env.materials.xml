@@ -1,0 +1,8 @@
+<MaterialLibrary>
+  <Material Name="SkyCube/Moscow_env" DrawMaterial="SkyCube">
+    <Parameters>
+      <Texture Name="SkyCubeMapL16" Value="Moscow_env_l16.dds" />
+      <Texture Name="SkyCubeMapRGB" Value="Moscow_env_rgb.dds" />
+    </Parameters>
+  </Material>
+</MaterialLibrary>

@@ -1,0 +1,38 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 90000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera -0.564743,2.979008,-5.086913,-0.426527,2.598820,-4.172390,0.001843,1.420517,0.861956,-0.564743,2.979008,-5.086913,0.390000,0.150000,0.000000,1.000000;
+}
+
+group "Scene Root" 
+{
+	uid 33 55754492
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -1.017139,-0.003032,-0.172755,1.016794,1.835529,0.258041
+	dwflags 1
+	plvl 512
+	lodgroup 1
+	child gobj "driver" 
+{
+	uid 34 77896028
+	dwflags 5697
+	tech "copyfz"
+	mesh_lods 1
+	"resources\characters\driver\body.g" 0 0.000000
+	coords 0.000,0.0,0.0,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+}
+
+}
+

@@ -1,0 +1,52 @@
+<?xml version="1.0" ?><MaterialLibrary>
+	<Material DrawMaterial="Particle_Blend" Name="Particle">
+		<Parameters>
+			<Texture Name="DiffuseMap" Value="/textures/basicskidparticle.dds"/>
+			<float2 Name="TexAnim_FrameSize" Value="1, 1"/>
+			<int Name="TexAnim_TotFrames" Value="1"/>
+			<int Name="TexAnim_RowFrames" Value="1"/>
+			<float Name="TexAnim_FPS" Value="25"/>
+			<float Name="DepthSoftBound" Value="2.0"/>
+		</Parameters>
+	</Material>
+	<Material DrawMaterial="Particle_Blend" Name="PuddleParticle">
+		<Parameters>
+			<Texture Name="DiffuseMap" Value="/textures/puddlebrizgi.dds"/>
+			<float2 Name="TexAnim_FrameSize" Value="1, 1"/>
+			<int Name="TexAnim_TotFrames" Value="1"/>
+			<int Name="TexAnim_RowFrames" Value="1"/>
+			<float Name="TexAnim_FPS" Value="25"/>
+			<float Name="DepthSoftBound" Value="2.0"/>
+		</Parameters>
+	</Material>
+	<Material DrawMaterial="Particle_Rot" Name="PChecker">
+		<Parameters>
+			<Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+			<float2 Name="TexAnim_FrameSize" Value="1, 1"/>
+			<int Name="TexAnim_TotFrames" Value="1"/>
+			<int Name="TexAnim_RowFrames" Value="1"/>
+			<float Name="TexAnim_FPS" Value="25"/>
+			<float Name="DepthSoftBound" Value="2.0"/>
+		</Parameters>
+	</Material>
+	<Material DrawMaterial="Particle_Blend" Name="BurnoutParticle">
+		<Parameters>
+			<Texture Name="DiffuseMap" Value="/textures/basicskidparticle.dds"/>
+			<float2 Name="TexAnim_FrameSize" Value="1, 1"/>
+			<int Name="TexAnim_TotFrames" Value="1"/>
+			<int Name="TexAnim_RowFrames" Value="1"/>
+			<float Name="TexAnim_FPS" Value="25"/>
+			<float Name="DepthSoftBound" Value="0.4"/>
+		</Parameters>
+	</Material>
+	<Material DrawMaterial="Particle_Rot" Name="LivsParticle">
+		<Parameters>
+			<Texture Name="DiffuseMap" Value="/textures/particle_leaves.dds"/>
+			<float2 Name="TexAnim_FrameSize" Value="0.125, 1"/>
+			<int Name="TexAnim_TotFrames" Value="8"/>
+			<int Name="TexAnim_RowFrames" Value="8"/>
+			<float Name="TexAnim_FPS" Value="0.001"/>
+			<float Name="DepthSoftBound" Value="2.0"/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

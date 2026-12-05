@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<Missions>
+  <Mission id="Race_Moscow" Title="Московские дороги" Type="CarMission" PlayerType="CarPlayerBmw" CameraMode="FreeModeX" Comments="level 5 description" Scene="resources\MosRoadTest\roads.scene" Physics="resources\phys\physics_drag.xps">
+    <Roads>
+    </Roads>
+    <Opponents>
+    </Opponents>
+  </Mission>
+</Missions>

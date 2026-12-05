@@ -1,0 +1,202 @@
+// VD Window Resource Script
+#include "VDGuiResource.h"
+#include "SceneDefines.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Level Globals";
+	pos 	0,0,370,305;
+	closeicon;
+	caption;
+	border;
+	center;
+	makewindow;
+}
+
+// Childs
+
+window { class "text"; title "FOV"; pos 4,2,30,22;}
+window
+{
+	class	"edit";
+	title 	"0";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 60,22;
+	id		RID_LG_FOV;
+	border;
+}
+
+window { class "text"; title "Tools Scale"; offsetbysize 1,0; offset 16,0;winsize 90,22;}
+window
+{
+	class	"edit";
+	title 	"0";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 90,22;
+	id		RID_LG_TOOLSSCALE;
+	border;
+}
+
+window { class "text"; title "Near Plane"; offsetbysize 0,1; offset 0,2; xpos 2; winsize 70,22;}
+window
+{
+	class	"edit";
+	title 	"0";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 90,22;
+	id		RID_LG_NEARPLANE;
+	border;
+}
+
+window { class "text"; title "Far"; offsetbysize 1,0; offset 8,0;winsize 30,22;}
+window
+{
+	class	"edit";
+	title 	"0";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 90,22;
+	id		RID_LG_FARPLANE;
+	border;
+}
+
+window { class "text"; title "Fog Start"; offsetbysize 0,1; offset 0,4; xpos 2; winsize 70,22;}
+window
+{
+	class	"edit";
+	title 	"0";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 90,22;
+	id		RID_LG_FOG_START;
+	border;
+}
+
+window { class "text"; title "End"; offsetbysize 1,0; offset 8,0; winsize 30,22;}
+window
+{
+	class	"edit";
+	title 	"0";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 90,22;
+	id		RID_LG_FOG_END;
+	border;
+}
+
+window { class "text"; title "Fog Density"; offsetbysize 0,1; offset 0,4; xpos 4; winsize 80,22;}
+window
+{
+	class	"edit";
+	title 	"0";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 60,22;
+	id		RID_LG_FOG_DENSITY;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	"Fog Type";
+	offsetbysize 1,0;
+	offset 8,0;
+	winsize 147,22;
+	id		RID_LG_FOG_TYPE;
+	border;
+}
+
+
+window { class "text"; title "Fog Color"; offsetbysize 0,1; offset 0,4; xpos 4; winsize 80,22;}
+window
+{
+	class	"edit";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 70,22;
+	id		RID_LG_FOG_COLOR_R;
+	border;
+}
+
+window
+{
+	class	"edit";
+	offsetbysize 1,0;
+	offset 2,0;
+	//winsize 60,22;
+	id		RID_LG_FOG_COLOR_G;
+	border;
+}
+
+window
+{
+	class	"edit";
+	offsetbysize 1,0;
+	offset 2,0;
+	//winsize 60,22;
+	id		RID_LG_FOG_COLOR_B;
+	border;
+}
+window{ class "button";
+	id RID_LG_BTN_FOG_COLOR;
+	offsetbysize 1,0; offset 8,0; winsize 50,22; border;
+}
+
+
+window { class "text"; title "Ambient Color"; offsetbysize 0,1; offset 0,4; xpos 4; winsize 80,22;}
+window
+{
+	class	"edit";
+	offsetbysize 1,0;
+	offset 2,0;
+	winsize 70,22;
+	id		RID_LG_AMBIENT_COLOR_R;
+	border;
+}
+
+window
+{
+	class	"edit";
+	offsetbysize 1,0;
+	offset 2,0;
+	//winsize 60,22;
+	id		RID_LG_AMBIENT_COLOR_G;
+	border;
+}
+
+window
+{
+	class	"edit";
+	offsetbysize 1,0;
+	offset 2,0;
+	//winsize 60,22;
+	id		RID_LG_AMBIENT_COLOR_B;
+	border;
+}
+window{ class "button";
+	id RID_LG_BTN_AMBIENT_COLOR;
+	offsetbysize 1,0; offset 8,0; winsize 50,22; border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Portal Render Mode";
+	offsetbysize 0,1;
+	xpos 2;
+	offset 2,2;
+	winsize 150,22;
+	id		RID_LG_PORTALRENDER;
+}
+
+window { class	"checkbox"; title "Shadow Map";	offsetbysize 0,1; xpos 2; offset 0,2; winsize 200,22; id RID_LG_SHADOWMAPRENDER; }
+window { class	"checkbox"; title "Show Shadow Map Camera"; offsetbysize 0,1; xpos 2; offset 0,2; winsize 200,22; id RID_LG_SHOWSHADOWMAPCAMERA; }
+window { class	"checkbox"; title "Shadow Map Camera Link"; offsetbysize 0,1; xpos 2; offset 0,2; winsize 200,22; id RID_LG_SHADOWMAP_LINKCAMTARGETS; }
+window { class	"text"; title "Shadow Map Camera Offset"; offsetbysize 0,1; xpos 2; offset 0,2; winsize 200,22; }
+window { class	"edit"; offsetbysize 1,0; winsize 90,22; border; id RID_LG_SHADOWMAPCAMOFFSET; }

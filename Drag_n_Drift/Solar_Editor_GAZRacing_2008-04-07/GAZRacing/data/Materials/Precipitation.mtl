@@ -1,0 +1,13 @@
+<MaterialLibrary>
+	<Material Name='LivsPrecipitation' DrawMaterial="PrecipitationRot">
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/textures/Particle_Leaves.tga'/>
+			<float Name='TexFrameWidth' Value='0.125'/>
+			<float Name='DepthSoftBound' Value='1.0'/>
+			<float Name='Turbulence' Value='3.0'/>
+			<float Name='TurbulenceSpeed' Value='0.1'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>
+
+

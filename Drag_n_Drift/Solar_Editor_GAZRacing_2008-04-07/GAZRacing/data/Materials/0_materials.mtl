@@ -1,0 +1,111 @@
+<MaterialLibrary>
+  <Material Name="Default"  Effect="/shaders/default.fx" DrawMaterial="Diffuse">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+  <Material Name="Forest_Branch" Technique="branch" Effect="/shaders/forest.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+  <Material Name="Forest_LeafMesh" Technique="leafmesh" Effect="/shaders/forest.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+  <Material Name="Forest_Frond" Technique="frond" Effect="/shaders/forest.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+  <Material Name="Trace" DrawMaterial="Trace">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/tire.dds"/>
+    </Parameters>
+  </Material>
+  <Material Name="debug" Effect="/shaders/debug.fx">
+    <Parameters>
+      <Float3 Name="AmbientColor" Value="0, 0.3, 0"/>
+      <Float3 Name="ObjColor" Value="0.5, 1, 0.5"/>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+   <Material Name="diffuse" Effect="/shaders/diffuse.fx">
+    <Parameters>
+      <Float3 Name="AmbientColor" Value="0, 0.3, 0"/>
+      <Float3 Name="ObjColor" Value="0.5, 1, 0.5"/>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+
+  <Material Name="copyfz" Effect="/shaders/copyfz.fx"/>
+  <Material Name="sky" Effect="/shaders/sky.fx"/>
+
+  <Material Name="skyCube" Effect="/shaders/skyCube.fx" DrawMaterial="SkyCube">
+    <Parameters>
+      <Texture Name="SkyMapRGB" Value="/loc/envmap_day_rgb.dds"/>
+      <Texture Name="SkyMapL16" Value="/loc/envmap_day_l16.dds"/>
+    </Parameters>
+  </Material>
+
+  <Material Name="lightmap" Effect="/shaders/lightmap.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+
+  <Material Name="lightmapHDR" Effect="/shaders/lightmapHDR.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+    <Material Name="debug_trig" Effect="/shaders/debug.fx">
+    <Parameters>
+      <Float3 Name="AmbientColor" Value="0, 0.3, 0"/>
+      <Float3 Name="ObjColor" Value="0, 0, 1"/>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+   <Material Name="debug_char" Effect="/shaders/debug.fx">
+
+    <Parameters>
+      <Float3 Name="AmbientColor" Value="0, 0.3, 0"/>
+      <Float3 Name="ObjColor" Value="1, 0, 0"/>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+   <Material Name="mirror" Effect="/shaders/mirror.fx">
+    <Parameters>
+      <Float3 Name="ObjColor" Value="1, 1, 1"/>
+      <Texture Name="DiffuseMap" Value="rt.texture"/>
+    </Parameters>
+  </Material>
+  <Material Name="EngineMetal" Effect="/shaders/metal.fx">
+    <Parameters>
+        <Texture Name="EnvMap" Value="/textures/sky.dds"/>
+    </Parameters>
+  </Material>
+  <Material Name="SkyColor" Effect="/shaders/skylight.fx"/>                           
+  <Material Name="Skin"     Effect="/shaders/skin.fx"/>
+  <Material Name="NormalMap" Effect="/shaders/normal.fx"/>
+
+  <Material Name="Water" DrawMaterial="Water">
+    <Parameters>
+        <Texture Name="WavesMap" Value="/textures/waves2.dds"/>
+    </Parameters>
+  </Material>
+
+  <Material Name="Wires" DrawMaterial="Wires">
+    <Parameters>
+      <Float Name="WireWorldRadius" Value="0.01"/>
+    </Parameters>
+  </Material>
+
+   <Material Name="Puddles" DrawMaterial="Puddles">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/WetPlace.tga"/>
+    </Parameters>
+  </Material>
+    
+</MaterialLibrary>

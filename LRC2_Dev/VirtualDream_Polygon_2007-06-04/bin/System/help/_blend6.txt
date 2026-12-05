@@ -1,0 +1,1 @@
+Blend factor is ( 1 - As, 1 - As, 1 - As, 1 - As). 

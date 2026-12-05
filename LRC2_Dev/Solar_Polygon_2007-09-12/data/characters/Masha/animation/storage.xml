@@ -1,0 +1,6 @@
+<Storage default_blend="0.3">
+  <Animations>
+    <Start looped="false"/>
+    <sit_in_auto/>
+  </Animations>
+</Storage>

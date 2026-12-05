@@ -1,0 +1,1150 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 60000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 9.426830,40.630630,-23.471172,51.339569,-6.355541,31.870586,51.339569,-6.355541,31.870586,9.426830,40.630630,-23.471172,0.595000,-5.635001,0.000000,83.827728;
+}
+
+group "Scene Root" 
+{
+	uid 41 23438608
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -990.573181,-1000.000000,-1023.471252,1009.426819,1000.000061,976.528870
+	dwflags 1
+	plvl 512
+	lodgroup 1
+
+	child group "LEVEL" 
+{
+	uid 58 24106680
+	coords 127.467285,3.728568,40.798931,0.000000,0.000000,0.000000
+	obbdata -148.446732,-3.833635,-68.826157,148.446716,3.833635,68.826157
+	dwflags 0
+	plvl 500
+	attr "name" "LEVEL"
+	attr "parent" "Scene Root"
+	attr "dwNode" "504343040"
+	attr "dwParent" "74390736"
+	attr "group" "1"
+	child gobj "Box2" 
+{
+	uid 59 24141904
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\ploshadka.g" 0 0.000000
+	coords 67.064301,-2.833635,-16.886856,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Box1" 
+{
+	uid 78 71902792
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\ploshadka.g" 1 0.000000
+	coords -20.878922,-2.833635,-16.886856,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "ds" 
+{
+	uid 42 23976448
+	coords 141.332184,6.403873,63.942841,0.000000,0.000000,0.000000
+	obbdata -146.197479,-6.469251,-109.130501,146.197479,6.469250,109.130508
+	dwflags 0
+	plvl 500
+	attr "name" "ds"
+	attr "parent" "Scene Root"
+	attr "dwNode" "309730480"
+	attr "dwParent" "53704368"
+	attr "group" "1"
+	child gobj "_DOUBLESIDE_ds_0" 
+{
+	uid 43 23910184
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 0 0.000000
+	coords 0.000000,0.000013,-5.472191,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "DoubleAlphaTest"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_DOUBLESIDE_ds_1" 
+{
+	uid 407 661812208
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 1 0.000000
+	coords 0.000000,0.000013,-5.472191,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "DoubleAlphaTest"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_DOUBLESIDE_ds_2" 
+{
+	uid 408 661773024
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 2 0.000000
+	coords 0.000000,0.000013,-5.472191,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "DoubleAlphaTest"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_DOUBLESIDE_ds_3" 
+{
+	uid 409 661775504
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 3 0.000000
+	coords 0.000000,0.000013,-5.472191,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "DoubleAlphaTest"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_DOUBLESIDE_ds_4" 
+{
+	uid 410 661777984
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 4 0.000000
+	coords 0.000000,0.000013,-5.472191,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "DoubleAlphaTest"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "vtx" 
+{
+	uid 411 661771528
+	coords 106.073410,19.014158,68.132233,0.000000,0.000000,0.000000
+	obbdata -187.100815,-19.245918,-117.137489,187.100815,19.245916,117.137497
+	dwflags 0
+	plvl 500
+	attr "name" "vtx"
+	attr "parent" "Scene Root"
+	attr "dwNode" "309762912"
+	attr "dwParent" "53704368"
+	attr "group" "1"
+	child gobj "_VERTEX_vtx_0" 
+{
+	uid 412 661780464
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 5 0.000000
+	coords 29.635361,0.193192,-28.121750,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_VERTEX_vtx_1" 
+{
+	uid 413 661815032
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 6 0.000000
+	coords 29.635361,0.193192,-28.121750,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_VERTEX_vtx_2" 
+{
+	uid 414 661817512
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 7 0.000000
+	coords 29.635361,0.193192,-28.121750,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_VERTEX_vtx_3" 
+{
+	uid 415 661819992
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 8 0.000000
+	coords 29.635361,0.193192,-28.121750,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_VERTEX_vtx_4" 
+{
+	uid 416 661822872
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 9 0.000000
+	coords 29.635361,0.193192,-28.121750,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_VERTEX_vtx_5" 
+{
+	uid 417 661825352
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 10 0.000000
+	coords 29.635361,0.193192,-28.121750,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_VERTEX_vtx_6" 
+{
+	uid 418 661828544
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 11 0.000000
+	coords 29.635361,0.193192,-28.121750,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_VERTEX_vtx_7" 
+{
+	uid 419 661831688
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 12 0.000000
+	coords 29.635361,0.193192,-28.121750,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_VERTEX_vtx_8" 
+{
+	uid 420 661834696
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 13 0.000000
+	coords 29.635361,0.193192,-28.121750,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_VERTEX_vtx_9" 
+{
+	uid 421 661837736
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 14 0.000000
+	coords 29.635361,0.193192,-28.121750,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "lm" 
+{
+	uid 422 661840808
+	coords 130.254517,20.436348,59.158745,0.000000,0.000000,0.000000
+	obbdata -213.436386,-21.648918,-131.466782,213.436371,21.648918,131.466766
+	dwflags 0
+	plvl 500
+	attr "name" "lm"
+	attr "parent" "Scene Root"
+	attr "dwNode" "267168208"
+	attr "dwParent" "53704368"
+	attr "group" "1"
+	child gobj "_HOUSES_lm1_0" 
+{
+	uid 423 661842576
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 15 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_2" 
+{
+	uid 424 661845712
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 16 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_3" 
+{
+	uid 425 661848880
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 17 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_4" 
+{
+	uid 426 661852080
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 18 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_5" 
+{
+	uid 427 663539720
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 19 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_7" 
+{
+	uid 428 663542200
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 20 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_9" 
+{
+	uid 429 663545496
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 21 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_10" 
+{
+	uid 430 663547976
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 22 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_11" 
+{
+	uid 431 663551336
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 23 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_12" 
+{
+	uid 432 663553816
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 24 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_13" 
+{
+	uid 433 663557240
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 25 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_14" 
+{
+	uid 434 663560944
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 26 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_15" 
+{
+	uid 435 663564432
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 27 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_16" 
+{
+	uid 436 663566912
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 28 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_17" 
+{
+	uid 437 663570464
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 29 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_18" 
+{
+	uid 438 663574048
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 30 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_19" 
+{
+	uid 439 663577720
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 31 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm1_20" 
+{
+	uid 440 663581688
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 32 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm2_4" 
+{
+	uid 441 663585616
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 33 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_lm2_5" 
+{
+	uid 442 663589328
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 34 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_HOUSES_vtx_9" 
+{
+	uid 443 663591808
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 35 0.000000
+	coords -6.031418,0.615601,-3.161026,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_lmgeom"
+	xshader_attr "technique" "non_valid"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ZABOR_lm2_0" 
+{
+	uid 444 663595584
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 36 0.000000
+	coords 8.350342,-14.315172,4.769775,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_diffuseColor" "flt3 (1.00, 1.00, 1.00)"
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ZABOR_lm2_1" 
+{
+	uid 445 663599392
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 37 0.000000
+	coords 8.350342,-14.315172,4.769775,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_diffuseColor" "flt3 (1.00, 1.00, 1.00)"
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ZABOR_lm2_2" 
+{
+	uid 446 663603232
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 38 0.000000
+	coords 8.350342,-14.315172,4.769775,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_diffuseColor" "flt3 (1.00, 1.00, 1.00)"
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ZABOR_lm2_3" 
+{
+	uid 447 663607104
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 39 0.000000
+	coords 8.350342,-14.315172,4.769775,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_diffuseColor" "flt3 (1.00, 1.00, 1.00)"
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ZABOR_lm2_4" 
+{
+	uid 448 663611008
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 40 0.000000
+	coords 8.350342,-14.315172,4.769775,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_diffuseColor" "flt3 (1.00, 1.00, 1.00)"
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ZABOR_lm2_5" 
+{
+	uid 449 663614944
+	dwflags 5699
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 41 0.000000
+	coords 8.350342,-14.315172,4.769775,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_diffuseColor" "flt3 (1.00, 1.00, 1.00)"
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "road" 
+{
+	uid 450 663588096
+	coords 134.337158,2.788620,59.552773,0.000000,0.000000,0.000000
+	obbdata -167.478622,-2.936932,-97.139755,167.478638,2.936932,97.139763
+	dwflags 0
+	plvl 500
+	attr "name" "road"
+	attr "parent" "Scene Root"
+	attr "dwNode" "267164112"
+	attr "dwParent" "53704368"
+	attr "group" "1"
+	child gobj "_ROAD_lm0_1" 
+{
+	uid 451 663620536
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 42 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_LightenCoef" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	attr "fx_overbrigth" "flt1 (1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_specLevel_asphalt" "flt1 (0.20)"
+	attr "fx_specLevel_water" "flt1 (1.00)"
+	attr "fx_specPower_asphalt" "flt1 (32.00)"
+	attr "fx_specPower_water" "flt1 (128.00)"
+	attr "fx_texScale" "flt2 (0.10, 0.10)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "asphalt_ext2_lm"
+	xshader_attr "technique" "asphalt_ext_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ROAD_lm0_2" 
+{
+	uid 452 663623016
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 43 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_LightenCoef" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	attr "fx_overbrigth" "flt1 (1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_specLevel_asphalt" "flt1 (0.20)"
+	attr "fx_specLevel_water" "flt1 (1.00)"
+	attr "fx_specPower_asphalt" "flt1 (32.00)"
+	attr "fx_specPower_water" "flt1 (128.00)"
+	attr "fx_texScale" "flt2 (0.10, 0.10)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "asphalt_ext2_lm"
+	xshader_attr "technique" "asphalt_ext_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ROAD_lm0_5" 
+{
+	uid 453 663627320
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 44 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_LightenCoef" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	attr "fx_overbrigth" "flt1 (1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_specLevel_asphalt" "flt1 (0.20)"
+	attr "fx_specLevel_water" "flt1 (1.00)"
+	attr "fx_specPower_asphalt" "flt1 (32.00)"
+	attr "fx_specPower_water" "flt1 (128.00)"
+	attr "fx_texScale" "flt2 (0.10, 0.10)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "asphalt_ext2_lm"
+	xshader_attr "technique" "asphalt_ext_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ROAD_lm0_6" 
+{
+	uid 454 663629832
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 45 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_LightenCoef" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	attr "fx_overbrigth" "flt1 (1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_specLevel_asphalt" "flt1 (0.20)"
+	attr "fx_specLevel_water" "flt1 (1.00)"
+	attr "fx_specPower_asphalt" "flt1 (32.00)"
+	attr "fx_specPower_water" "flt1 (128.00)"
+	attr "fx_texScale" "flt2 (0.10, 0.10)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "asphalt_ext2_lm"
+	xshader_attr "technique" "asphalt_ext_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ROAD_lm2_1" 
+{
+	uid 455 663617424
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 46 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_LightenCoef" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	attr "fx_overbrigth" "flt1 (1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_specLevel_asphalt" "flt1 (0.20)"
+	attr "fx_specLevel_water" "flt1 (1.00)"
+	attr "fx_specPower_asphalt" "flt1 (32.00)"
+	attr "fx_specPower_water" "flt1 (128.00)"
+	attr "fx_texScale" "flt2 (0.10, 0.10)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "asphalt_ext2_lm"
+	xshader_attr "technique" "asphalt_ext_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ROAD_lm2_2" 
+{
+	uid 456 663633992
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 47 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_LightenCoef" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	attr "fx_overbrigth" "flt1 (1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_specLevel_asphalt" "flt1 (0.20)"
+	attr "fx_specLevel_water" "flt1 (1.00)"
+	attr "fx_specPower_asphalt" "flt1 (32.00)"
+	attr "fx_specPower_water" "flt1 (128.00)"
+	attr "fx_texScale" "flt2 (0.10, 0.10)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "asphalt_ext2_lm"
+	xshader_attr "technique" "asphalt_ext_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "_ROAD_lm2_3" 
+{
+	uid 457 663638184
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\polygon.g" 48 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_LightenCoef" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	attr "fx_overbrigth" "flt1 (1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_specLevel_asphalt" "flt1 (0.20)"
+	attr "fx_specLevel_water" "flt1 (1.00)"
+	attr "fx_specPower_asphalt" "flt1 (32.00)"
+	attr "fx_specPower_water" "flt1 (128.00)"
+	attr "fx_texScale" "flt2 (0.10, 0.10)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "asphalt_ext2_lm"
+	xshader_attr "technique" "asphalt_ext_ps2"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child gobj "Box01" 
+{
+	uid 458 663642408
+	dwflags 536876097
+	tech "copyf"
+	mesh_lods 1
+	"resources\skybox.g" 0 0.000000
+	coords 9.426830,0.000000,-23.471172,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_sky"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+	child light "VDLight" 
+{
+	uid 466 663636472
+	dwflags 1
+	coords 0.000000,0.000000,0.000000,1.087808,3.141594,3.141594
+	type 2
+	diffuse 1.000000,1.000000,1.000000
+	ambient 0.100000,0.100000,0.100000
+	specular 0.000000,0.000000,0.000000
+	range 100.000000
+	falloff 1.000000
+	attenuation 0.000000,0.200000,0.000000
+	cone 10.000000,30.000000
+}
+
+	child locator "StartPosition" 
+{
+	uid 467 663644888
+	coords 0.000000,2.067518,0.000000,0.000000,0.000000,0.000000
+	dwflags 0
+	plvl 512
+}
+
+	child group "Ploshadka" 
+{
+	uid 517 23954472
+	coords 124.223114,20.629543,56.592804,0.000000,0.000000,0.000000
+	obbdata -144.227417,-22.505098,-83.982994,151.252167,-8.791145,51.956833
+	dwflags 0
+	plvl 500
+	attr "name" "Ploshadka"
+	attr "parent" "Scene Root"
+	attr "dwNode" "401001296"
+	attr "dwParent" "54032960"
+	attr "group" "1"
+	child gobj "Collign" 
+{
+	uid 516 663898888
+	dwflags 5186
+	tech "model"
+	mesh_lods 1
+	"resources\lrc_polygon\collign.g" 0 0.000000
+	coords 150.987488,-20.629543,-15.749870,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+}
+
+}
+
+}

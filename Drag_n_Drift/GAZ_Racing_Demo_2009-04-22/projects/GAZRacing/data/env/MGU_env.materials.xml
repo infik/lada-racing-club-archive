@@ -1,0 +1,8 @@
+<MaterialLibrary>
+  <Material Name="SkyCube/MGU_env" DrawMaterial="SkyCube">
+    <Parameters>
+      <Texture Name="SkyCubeMapL16" Value="MGU_env_l16.dds" />
+      <Texture Name="SkyCubeMapRGB" Value="MGU_env_rgb.dds" />
+    </Parameters>
+  </Material>
+</MaterialLibrary>

@@ -1,0 +1,56 @@
+// VD Window Resource Script
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Animation Bind List";
+	pos 	0,0,600,514;
+	closeicon;
+	caption;
+	border;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"list";
+	title	"list";
+	pos 	2,2,592,420;
+	id		RID_ANIBINDLIST_LIST;
+	border;
+	invborder;
+}
+
+window
+{
+	class	"button";
+	title 	" Add Geometry File";
+	pos		2,422,592,20;
+	offset		0,2;
+	id		RID_ANIBINDLIST_ADDGEOMETRY;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	" Delete Bind Record";
+	offsetbysize 0,1;
+	offset		0,2;
+	id		RID_ANIBINDLIST_DELRECORD;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	" Change Animation File";
+	offsetbysize 0,1;
+	offset		0,2;
+	id		RID_ANIBINDLIST_CNANGEANIFILE;
+	border;
+}

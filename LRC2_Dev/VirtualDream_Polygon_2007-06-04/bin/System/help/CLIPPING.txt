@@ -1,0 +1,1 @@
+TRUE to enable primitive clipping by Microsoft Direct3D, or FALSE to disable it. The default value is TRUE.

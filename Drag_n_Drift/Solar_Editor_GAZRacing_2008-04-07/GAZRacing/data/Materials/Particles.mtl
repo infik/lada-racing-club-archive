@@ -1,0 +1,45 @@
+<MaterialLibrary>
+	<Material Name='Particle' DrawMaterial="Particle_Blend">
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/textures/BasicSkidParticle.png'/>
+			<float2 Name='TexAnim_FrameSize' Value='1, 1'/>
+			<int Name='TexAnim_TotFrames' Value='1'/>
+			<int Name='TexAnim_RowFrames' Value='1'/>
+			<float Name='TexAnim_FPS' Value='25'/>
+			<float Name='DepthSoftBound' Value='1.0'/>
+		</Parameters>
+	</Material>
+	<Material Name='PChecker' DrawMaterial="Particle_Blend">
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/textures/checker_high.dds'/>
+			<float2 Name='TexAnim_FrameSize' Value='1, 1'/>
+			<int Name='TexAnim_TotFrames' Value='1'/>
+			<int Name='TexAnim_RowFrames' Value='1'/>
+			<float Name='TexAnim_FPS' Value='25'/>
+			<float Name='DepthSoftBound' Value='1.0'/>
+		</Parameters>
+	</Material>
+	<Material Name='BurnoutParticle' DrawMaterial="Particle_Blend">
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/textures/BasicSkidParticle.png'/>
+			<float2 Name='TexAnim_FrameSize' Value='1, 1'/>
+			<int Name='TexAnim_TotFrames' Value='1'/>
+			<int Name='TexAnim_RowFrames' Value='1'/>
+			<float Name='TexAnim_FPS' Value='25'/>
+			<float Name='DepthSoftBound' Value='0.2'/>
+		</Parameters>
+	</Material>
+	<Material Name='LivsParticle' DrawMaterial="Particle_Blend">
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/textures/anim_livs.tga'/>
+			<float2 Name='TexAnim_FrameSize' Value='0.2, 0.2'/>
+			<int Name='TexAnim_TotFrames' Value='25'/>
+			<int Name='TexAnim_RowFrames' Value='5'/>
+			<float Name='TexAnim_FPS' Value='25'/>
+			<float Name='DepthSoftBound' Value='1.0'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>
+
+
+

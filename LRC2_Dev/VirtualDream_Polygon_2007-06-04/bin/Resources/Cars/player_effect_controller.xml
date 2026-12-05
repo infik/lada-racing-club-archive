@@ -1,0 +1,103 @@
+<EffectController>
+  <Effects>
+    <Effect Name="GearShift">
+      <Or>
+        <Sound File="Resources\Cars\Sounds\GearShift1.wav" Volume="0.2" />
+        <Sound File="Resources\Cars\Sounds\GearShift2.wav" Volume="0.2" />
+        <Sound File="Resources\Cars\Sounds\GearShift3.wav" Volume="0.2" />
+        <Sound File="Resources\Cars\Sounds\GearShift4.wav" Volume="0.2" />
+      </Or>
+    </Effect>
+    <Effect Name="Nitro">
+      <Movie Node="FxNitro" />
+    </Effect>
+    <Effect Name="SkidLoop">
+      <Or>
+        <Sound File="Resources\Cars\Sounds\Skid2.wav" Volume="0.2" Loop="1" />
+      </Or>
+    </Effect>
+    <Effect Name="Skid">
+      <Or>
+        <Sound File="Resources\Cars\Sounds\Skid5.wav" Volume="0.2" />
+        <Sound File="Resources\Cars\Sounds\Skid8.wav" Volume="0.2" />
+      </Or>
+    </Effect>
+    <Effect Name="EngineLoop">
+      <Or>
+        <Sound File="Resources\Cars\Sounds\rabochie_oboroty.wav" Volume="0.5" Loop="1" />
+      </Or>
+    </Effect>
+    <Effect Name="Engine">
+      <Or>
+        <Sound File="Resources\Cars\Sounds\progazovka_na_holostye.wav" Volume="0.5" />
+      </Or>
+    </Effect>
+    <Effect Name="EngineIdleLoop">
+      <Or>
+        <Sound File="Resources\Cars\Sounds\holostye_oboroty.wav" Volume="1.0" Loop="1" />
+      </Or>
+    </Effect>
+    <Effect Name="Collision">
+      <Or>
+        <Sound File="Resources\Cars\Sounds\collision1.wav" Volume="0.5" />
+        <Sound File="Resources\Cars\Sounds\collision2.wav" Volume="0.5" />
+        <Sound File="Resources\Cars\Sounds\collision3.wav" Volume="0.5" />
+      </Or>
+    </Effect>
+    <Effect Name="CarsCollision">
+      <Or>
+        <Sound File="Resources\Cars\Sounds\Metal_impact1.wav" Volume="0.5" />
+        <Sound File="Resources\Cars\Sounds\Metal_impact2.wav" Volume="0.5" />
+        <Sound File="Resources\Cars\Sounds\Metal_impact3.wav" Volume="0.5" />
+        <Sound File="Resources\Cars\Sounds\Metal_impact4.wav" Volume="0.5" />
+      </Or>
+    </Effect>
+    <Effect Name="BrakeLoop">
+      <Or>
+        <Sound File="Resources\Cars\Sounds\wheelsq1.wav" Volume="1.0" Loop="1" />
+      </Or>
+    </Effect>
+  </Effects>
+  <Events>
+    <Event name="GearShift">
+      <StartEffect effect="GearShift" />
+    </Event>
+    <Event name="StartNitro">
+      <StartEffect effect="Nitro" />
+    </Event>
+    <Event name="StopNitro">
+      <StopEffect effect="Nitro" />
+    </Event>
+    <Event name="StartSkid">
+      <StartEffect effect="SkidLoop" />
+      <StartEffect effect="Skid" />
+    </Event>
+    <Event name="StopSkid">
+      <StopEffect effect="SkidLoop" />
+    </Event>
+    <Event name="StartEngine">
+      <StartEffect effect="EngineLoop" />
+      <StartEffect effect="Engine" />
+      <StopEffect effect="EngineIdleLoop" />
+    </Event>
+    <Event name="StopEngine">
+      <StopEffect effect="EngineLoop" />
+      <StartEffect effect="EngineIdleLoop" />
+    </Event>
+    <Event name="Collision">
+      <StartEffect effect="Collision" />
+    </Event>
+    <Event name="CarsCollision">
+      <StartEffect effect="CarsCollision" />
+    </Event>
+    <Event name="GroundContact">
+      <StartEffect effect="Collision" />
+    </Event>
+    <Event name="StartBrake">
+      <StartEffect effect="BrakeLoop" />
+    </Event>
+    <Event name="StopBrake">
+      <StartEffect effect="BrakeLoop" />
+    </Event>
+  </Events>
+</EffectController>

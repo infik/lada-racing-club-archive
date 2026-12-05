@@ -1,0 +1,57 @@
+<AnimatedObject Name="MashaAnim" AnimSystem="/characters/masha/animation/controller.xml" LinkAllChildsToBones="0" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+<!--Node Name="pants01" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1"-->
+    <SceneObjects>
+        <Surface Geometry="geometry/pants01.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin">
+            <ObjMaterial>
+                <Parameters>
+                    <Texture Name="DiffuseMap" Value="textures/Body.dds" />
+                </Parameters>
+            </ObjMaterial>
+        </Surface>
+        <Surface Geometry="geometry/pants01.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin">
+            <ObjMaterial>
+                <Parameters>
+                    <Texture Name="DiffuseMap" Value="textures/Hair.dds" />
+                </Parameters>
+            </ObjMaterial>
+        </Surface>
+        <Surface Geometry="geometry/pants01.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin">
+            <ObjMaterial>
+                <Parameters>
+                    <Texture Name="DiffuseMap" Value="textures/lifchik.dds" />
+                </Parameters>
+            </ObjMaterial>
+        </Surface>
+        <Surface Geometry="geometry/pants01.mesh" SubmeshID="3" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin">
+            <ObjMaterial>
+                <Parameters>
+                    <Texture Name="DiffuseMap" Value="textures/ojerelie.dds" />
+                </Parameters>
+            </ObjMaterial>
+        </Surface>
+        <Surface Geometry="geometry/pants01.mesh" SubmeshID="4" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin">
+            <ObjMaterial>
+                <Parameters>
+                    <Texture Name="DiffuseMap" Value="textures/Eye.dds" />
+                </Parameters>
+            </ObjMaterial>
+        </Surface>
+        <Surface Geometry="geometry/pants01.mesh" SubmeshID="5" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin">
+            <ObjMaterial>
+                <Parameters>
+                </Parameters>
+            </ObjMaterial>
+        </Surface>
+        <Surface Geometry="geometry/pants01.mesh" SubmeshID="6" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin">
+            <ObjMaterial>
+                <Parameters />
+            </ObjMaterial>
+        </Surface>
+        <Surface Geometry="geometry/pants01.mesh" SubmeshID="7" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin">
+            <ObjMaterial>
+                <Parameters />
+            </ObjMaterial>
+        </Surface>
+    </SceneObjects>
+<!--/Node-->
+</AnimatedObject>

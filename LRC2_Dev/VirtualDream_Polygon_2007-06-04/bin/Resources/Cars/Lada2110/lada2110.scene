@@ -1,0 +1,909 @@
+globalsettings 
+{
+	fov 0.870000;
+	farplane 60000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera -3.011508,1.142276,1.500750,0.574284,-0.444747,-1.314385,0.574284,-0.444747,-1.314385,-3.011508,1.142276,1.500750,0.335000,-10.329997,0.000000,4.827166;
+}
+
+group "Scene Root" 
+{
+	uid 49 24854456
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -2.081465,-0.677622,-0.912341,2.081465,0.677621,5.574893
+	dwflags 1
+	plvl 512
+	lodgroup 1
+	child group "Car" 
+{
+	uid 50 25451976
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -2.081465,-0.677622,-0.912341,2.081465,0.677621,5.574893
+	dwflags 0
+	plvl 500
+	attr "name" "Car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "259914928"
+	attr "dwParent" "53704496"
+	attr "group" "1"
+	child gobj "Brake_fl" 
+{
+	uid 51 25458640
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 9 0.000000
+	coords 1.292156,-0.367246,0.740531,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Brake_fr" 
+{
+	uid 110 101278464
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 10 0.000000
+	coords 1.292156,-0.367246,-0.738984,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Brake_rl" 
+{
+	uid 111 101125048
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 11 0.000000
+	coords -1.198292,-0.367246,0.740531,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Brake_rr" 
+{
+	uid 112 101127512
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 12 0.000000
+	coords -1.198300,-0.367246,-0.738984,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_back_on" 
+{
+	uid 113 101129976
+	dwflags 5697
+	tech "copyfz"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 14 0.000000
+	coords -0.025893,-0.019401,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_gabarit_off" 
+{
+	uid 114 101281384
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 15 0.000000
+	coords -0.025893,-0.019401,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_gabarit_on" 
+{
+	uid 115 101283848
+	dwflags 5185
+	tech "copyfz"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 16 0.000000
+	coords -0.025893,-0.019401,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_stop_off" 
+{
+	uid 116 101286312
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 17 0.000000
+	coords -0.025893,-0.019401,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_stop_on" 
+{
+	uid 117 101289128
+	dwflags 5185
+	tech "copyfz"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 18 0.000000
+	coords -0.025893,-0.019401,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_turn_left_off" 
+{
+	uid 118 101291592
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 19 0.000000
+	coords -0.025893,-0.019401,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_turn_left_on" 
+{
+	uid 119 101294056
+	dwflags 5185
+	tech "copyfz"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 20 0.000000
+	coords -0.025893,-0.019401,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_turn_right_off" 
+{
+	uid 120 101296520
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 21 0.000000
+	coords -0.025893,-0.019401,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_turn_right_on" 
+{
+	uid 121 101298984
+	dwflags 5185
+	tech "copyfz"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 22 0.000000
+	coords -0.025893,-0.019401,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child group "Body" 
+{
+	uid 122 101272712
+	coords -0.067482,-0.367904,-0.001175,0.000000,0.000000,0.000000
+	obbdata -2.013983,-0.138012,-0.911166,2.148947,1.045525,0.913516
+	dwflags 0
+	plvl 500
+	attr "name" "Body"
+	attr "parent" "Car"
+	attr "dwNode" "239741664"
+	attr "dwParent" "259914928"
+	attr "group" "1"
+	child gobj "Windows" 
+{
+	uid 123 101302280
+	dwflags 1073747009
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 0 0.000000
+	coords 0.041589,0.348503,0.001175,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_glossiness" "flt1 (0.95)"
+	attr "fx_opacity" "flt1 (0.75)"
+	attr "fx_reflectivity" "flt1 (0.25)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap_alpha"
+	xshader_attr "technique" "envmap_alpha_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Salon" 
+{
+	uid 124 101307768
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 1 0.000000
+	coords 0.041589,0.348503,0.001175,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_FuzzColor" "flt3 (0.70, 0.70, 0.75)"
+	attr "fx_FuzzPower" "flt1 (4.40)"
+	attr "fx_PrimaryColor" "flt3 (0.50, 0.50, 0.50)"
+	attr "fx_RollOff" "flt1 (0.75)"
+	attr "fx_UnderColor" "flt3 (0.20, 0.20, 1.00)"
+	attr "fx_bumpScale" "flt1 (1.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "velvet"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Mirror" 
+{
+	uid 125 101311888
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 2 0.000000
+	coords 0.041589,0.348503,0.001175,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_glossiness" "flt1 (1.00)"
+	attr "fx_reflectivity" "flt1 (0.40)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ffp"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Glass" 
+{
+	uid 126 101315456
+	dwflags 1073747009
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 3 0.000000
+	coords 0.041589,0.348503,0.001175,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 1024
+	attr "fx_glossiness" "flt1 (0.95)"
+	attr "fx_opacity" "flt1 (0.25)"
+	attr "fx_reflectivity" "flt1 (0.25)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap_alpha"
+	xshader_attr "technique" "envmap_alpha_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Fog" 
+{
+	uid 127 101319176
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 4 0.000000
+	coords 0.041589,0.348503,0.001175,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+}
+
+	child gobj "Fari" 
+{
+	uid 128 101322760
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 5 0.000000
+	coords 0.041589,0.348503,0.001175,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_glossiness" "flt1 (0.95)"
+	attr "fx_opacity" "flt1 (0.75)"
+	attr "fx_reflectivity" "flt1 (0.25)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ffp"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Dno" 
+{
+	uid 129 101325960
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 6 0.000000
+	coords 0.041589,0.348503,0.001175,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+}
+
+	child gobj "Chrome" 
+{
+	uid 130 101329456
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 7 0.000000
+	coords 0.041589,0.348503,0.001175,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_glossiness" "flt1 (1.00)"
+	attr "fx_reflectivity" "flt1 (0.40)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Body" 
+{
+	uid 131 101332720
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 8 0.000000
+	coords 0.041589,0.348503,0.001175,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_diff1Color" "flt3 (0.90, 1.00, 0.20)"
+	attr "fx_diff2Color" "flt3 (1.00, 0.30, 0.00)"
+	attr "fx_flakeColor" "flt3 (1.00, 1.00, 1.00)"
+	attr "fx_flake_shininess" "flt1 (96.00)"
+	attr "fx_glossiness" "flt1 (0.70)"
+	attr "fx_noisetile" "flt1 (32.00)"
+	attr "fx_overbrigth" "flt1 (1.00)"
+	attr "fx_reflectivity" "flt1 (0.15)"
+	attr "fx_shininess" "flt1 (512.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "metal_flake"
+	xshader_attr "technique" "metal_flake_ps2"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "wheel_rl" 
+{
+	uid 132 101132440
+	coords -1.198292,-0.367246,0.740531,0.000000,0.000000,0.000000
+	obbdata -0.310376,-0.310376,-0.105399,0.310376,0.310376,0.105399
+	dwflags 0
+	plvl 500
+	attr "name" "wheel_rl"
+	attr "parent" "Car"
+	attr "dwNode" "266499104"
+	attr "dwParent" "259914928"
+	attr "group" "1"
+	child gobj "Wheel_Rim01" 
+{
+	uid 133 101337544
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 27 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_glossiness" "flt1 (0.10)"
+	attr "fx_reflectivity" "flt1 (0.05)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Tyre01" 
+{
+	uid 134 101343240
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 28 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_bumpScale" "flt1 (-1.00)"
+	attr "fx_depth" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (0.50)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "normal"
+	xshader_attr "technique" "normal_ps2"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child gobj "light_back_off" 
+{
+	uid 135 101347312
+	dwflags 5184
+	tech "copyfz"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 13 0.000000
+	coords -0.025893,-0.019401,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 256
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child group "wheel_fr" 
+{
+	uid 136 101350736
+	coords 1.292156,-0.367246,-0.738984,0.000000,0.000000,0.000000
+	obbdata -0.310376,-0.310376,-0.105399,0.310376,0.310376,0.105399
+	dwflags 0
+	plvl 500
+	attr "name" "wheel_fr"
+	attr "parent" "Car"
+	attr "dwNode" "266462160"
+	attr "dwParent" "259914928"
+	attr "group" "1"
+	child gobj "Tyre03" 
+{
+	uid 137 101352888
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 26 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_bumpScale" "flt1 (-1.00)"
+	attr "fx_depth" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (0.50)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "normal"
+	xshader_attr "technique" "normal_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_Rim03" 
+{
+	uid 138 101356552
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 25 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_glossiness" "flt1 (0.10)"
+	attr "fx_reflectivity" "flt1 (0.05)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ps2"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "wheel_fl" 
+{
+	uid 139 101360648
+	coords 1.292293,-0.367246,0.740560,0.000000,0.000000,0.000000
+	obbdata -0.310378,-0.310376,-0.105400,0.310374,0.310376,0.105398
+	dwflags 0
+	plvl 500
+	attr "name" "wheel_fl"
+	attr "parent" "Car"
+	attr "dwNode" "239761520"
+	attr "dwParent" "259914928"
+	attr "group" "1"
+	child gobj "Tyre" 
+{
+	uid 140 101362896
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 23 0.000000
+	coords -0.000002,0.000000,-0.000001,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_bumpScale" "flt1 (-1.00)"
+	attr "fx_depth" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (0.50)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "normal"
+	xshader_attr "technique" "normal_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_Rim" 
+{
+	uid 141 101366480
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 24 0.000000
+	coords -0.000002,0.000000,-0.000001,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_glossiness" "flt1 (0.10)"
+	attr "fx_reflectivity" "flt1 (0.05)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ps2"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "wheel_rr" 
+{
+	uid 142 101370096
+	coords -1.198300,-0.367246,-0.738984,0.000000,0.000000,0.000000
+	obbdata -0.310376,-0.310376,-0.105399,0.310376,0.310376,0.105399
+	dwflags 0
+	plvl 500
+	attr "name" "wheel_rr"
+	attr "parent" "Car"
+	attr "dwNode" "258985136"
+	attr "dwParent" "259914928"
+	attr "group" "1"
+	child gobj "Tyre02" 
+{
+	uid 143 101372440
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 30 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_bumpScale" "flt1 (-1.00)"
+	attr "fx_depth" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (0.50)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "normal"
+	xshader_attr "technique" "normal_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_Rim02" 
+{
+	uid 144 101377224
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\lada2110\car2110.g" 29 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_glossiness" "flt1 (0.10)"
+	attr "fx_reflectivity" "flt1 (0.05)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ps2"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child particles "smoke_rl" 
+{
+	uid 145 101381320
+	coords -1.198292,-0.600000,0.740531,0.000000,0.000000,0.000000
+	dwflags 2049
+	psdwflags 232497
+	plvl 512
+	file "resources\Cars\Lada2110\fx\smoke.dds"
+	ps_number 400
+	ps_life 4.000000
+	gravity 0.100000
+	airres 0.000000
+	ps_emissionspeed 40.000000
+	ps_emismult 1
+	ps_emittervol 0.100000,0.100000,0.100000
+	spinrand 3.000000
+	speedrand 1.000000
+	sinpr 0.000000
+	framesu 1
+	framesv 1
+	direction_randomizer_x 1.000000
+	direction_randomizer_y 0.200000
+	direction_randomizer_z 1.000000
+	sizerandomizer 2.000000
+	spinstartrandom 1
+	usingtrajectory 0
+	tech "font"
+	dontfrustumprocess 1
+	objectemmitor 0
+	ps_interpolate 0.100000
+	ps_spline_track "Alpha",0.000000,0.300000,2;0.000000,0.300000,0.770000,-0.810000;1.000000,0.000000,0.720000,-0.020000;
+	ps_spline_track "Size",0.000000,2.000000,2;0.000000,0.438596,0.000000,0.000000;1.000000,2.000000,0.000000,0.000000;
+	ps_spline_track "Speed",0.000000,3.000000,1;1.000000,0.092105,0.000000,0.000000;
+	ps_spline_track "Spin",0.000000,1.000000,1;0.000000,0.166667,0.000000,0.000000;
+	ps_spline_track "Y/X Ratio",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Mass",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Force",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Red",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Green",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Blue",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+}
+
+	child particles "smoke_rr" 
+{
+	uid 147 101463936
+	coords -1.198300,-0.600000,-0.738984,0.000000,0.000000,0.000000
+	dwflags 2049
+	psdwflags 232497
+	plvl 512
+	file "resources\Cars\Lada2110\fx\smoke.dds"
+	ps_number 400
+	ps_life 4.000000
+	gravity 0.100000
+	airres 0.000000
+	ps_emissionspeed 40.000000
+	ps_emismult 1
+	ps_emittervol 0.100000,0.100000,0.100000
+	spinrand 3.000000
+	speedrand 1.000000
+	sinpr 0.000000
+	framesu 1
+	framesv 1
+	direction_randomizer_x 1.000000
+	direction_randomizer_y 0.200000
+	direction_randomizer_z 1.000000
+	sizerandomizer 2.000000
+	spinstartrandom 1
+	usingtrajectory 0
+	tech "font"
+	dontfrustumprocess 1
+	objectemmitor 0
+	ps_interpolate 0.100000
+	ps_spline_track "Alpha",0.000000,0.300000,2;0.000000,0.300000,0.490000,-0.800000;1.000000,0.000000,1.240000,-0.090000;
+	ps_spline_track "Size",0.000000,2.000000,2;0.000000,0.438596,0.000000,0.000000;1.000000,2.000000,0.000000,0.000000;
+	ps_spline_track "Speed",0.000000,3.000000,1;1.000000,0.092105,0.000000,0.000000;
+	ps_spline_track "Spin",0.000000,1.000000,1;0.000000,0.166667,0.000000,0.000000;
+	ps_spline_track "Y/X Ratio",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Mass",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Force",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Red",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Green",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Blue",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+}
+
+	child particles "smoke_fl" 
+{
+	uid 149 101466120
+	coords 1.292293,-0.600000,0.740560,0.000000,0.000000,0.000000
+	dwflags 2049
+	psdwflags 232497
+	plvl 512
+	file "resources\Cars\Lada2110\fx\smoke.dds"
+	ps_number 400
+	ps_life 4.000000
+	gravity 0.100000
+	airres 0.000000
+	ps_emissionspeed 40.000000
+	ps_emismult 1
+	ps_emittervol 0.100000,0.100000,0.100000
+	spinrand 3.000000
+	speedrand 1.000000
+	sinpr 0.000000
+	framesu 1
+	framesv 1
+	direction_randomizer_x 1.000000
+	direction_randomizer_y 0.200000
+	direction_randomizer_z 1.000000
+	sizerandomizer 2.000000
+	spinstartrandom 1
+	usingtrajectory 0
+	tech "font"
+	dontfrustumprocess 1
+	objectemmitor 0
+	ps_interpolate 0.100000
+	ps_spline_track "Alpha",0.000000,0.300000,2;0.000000,0.300000,0.610000,-0.900000;1.000000,0.000000,1.390000,-0.140000;
+	ps_spline_track "Size",0.000000,2.000000,2;0.000000,0.438596,0.000000,0.000000;1.000000,2.000000,0.000000,0.000000;
+	ps_spline_track "Speed",0.000000,3.000000,1;1.000000,0.092105,0.000000,0.000000;
+	ps_spline_track "Spin",0.000000,1.000000,1;0.000000,0.166667,0.000000,0.000000;
+	ps_spline_track "Y/X Ratio",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Mass",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Force",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Red",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Green",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Blue",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+}
+
+	child particles "smoke_fr" 
+{
+	uid 151 101554080
+	coords 1.292156,-0.600000,-0.738984,0.000000,0.000000,0.000000
+	dwflags 2049
+	psdwflags 232497
+	plvl 512
+	file "resources\Cars\Lada2110\fx\smoke.dds"
+	ps_number 400
+	ps_life 4.000000
+	gravity 0.100000
+	airres 0.000000
+	ps_emissionspeed 40.000000
+	ps_emismult 1
+	ps_emittervol 0.100000,0.100000,0.100000
+	spinrand 3.000000
+	speedrand 1.000000
+	sinpr 0.000000
+	framesu 1
+	framesv 1
+	direction_randomizer_x 1.000000
+	direction_randomizer_y 0.200000
+	direction_randomizer_z 1.000000
+	sizerandomizer 2.000000
+	spinstartrandom 1
+	usingtrajectory 0
+	tech "font"
+	dontfrustumprocess 1
+	objectemmitor 0
+	ps_interpolate 0.100000
+	ps_spline_track "Alpha",0.000000,0.300000,2;0.000000,0.298684,0.410000,-0.610000;1.000000,0.000000,1.490000,-0.140000;
+	ps_spline_track "Size",0.000000,2.000000,2;0.000000,0.438596,0.000000,0.000000;1.000000,2.000000,0.000000,0.000000;
+	ps_spline_track "Speed",0.000000,3.000000,1;1.000000,0.092105,0.000000,0.000000;
+	ps_spline_track "Spin",0.000000,1.000000,1;0.000000,0.166667,0.000000,0.000000;
+	ps_spline_track "Y/X Ratio",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Mass",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Force",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Red",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Green",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Blue",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+}
+
+	child locator "Camera_2" 
+{
+	uid 153 101642544
+	coords 0.022287,0.368477,5.563480,0.110000,3.103188,0.000000
+	dwflags 0
+	plvl 512
+}
+
+	child locator "Camera_3" 
+{
+	uid 154 101646016
+	coords 2.041723,0.284928,-0.083690,6.219648,1.581507,0.002012
+	dwflags 0
+	plvl 512
+}
+
+	child locator "Camera_1" 
+{
+	uid 155 101728856
+	coords 0.416861,0.000000,1.233004,0.000000,1.521787,0.000000
+	dwflags 0
+	plvl 512
+}
+
+}
+
+}
+

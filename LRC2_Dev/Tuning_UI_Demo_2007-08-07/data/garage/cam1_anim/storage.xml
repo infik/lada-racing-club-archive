@@ -1,0 +1,8 @@
+<Storage default_blend="0.3">
+  <Animations>
+    <getinside looped="false"/>
+    <focusonengine looped="false"/>
+    <blow looped="false"/>
+    <idle looped="false"/>
+  </Animations>
+</Storage>

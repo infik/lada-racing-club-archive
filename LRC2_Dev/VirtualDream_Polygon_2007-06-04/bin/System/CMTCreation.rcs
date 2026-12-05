@@ -1,0 +1,117 @@
+// Multiframed texture creation dialog 
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Parameters for new Cubemap Texture";
+	font	"default";
+	pos 	100,100,400,220;
+	color	120,120,120;
+	closeicon;
+	caption;
+	border;
+	center;
+}
+
+// Childs
+window
+{
+	class	"edit";
+	title	"Texture Name";
+	pos 	2,2,392,20;
+	id		RID_CMTCREATION_NAME;
+	border;
+}
+
+/*D3DCUBEMAP_FACE_POSITIVE_X = 0,
+		D3DCUBEMAP_FACE_NEGATIVE_X = 1,
+		D3DCUBEMAP_FACE_POSITIVE_Y = 2,
+		D3DCUBEMAP_FACE_NEGATIVE_Y = 3,
+		D3DCUBEMAP_FACE_POSITIVE_Z = 4,
+		D3DCUBEMAP_FACE_NEGATIVE_Z = 5,
+*/
+window { class "text"; title "Right"; pos 2,4,50,20; offsetbysize 0,1;}
+window { class "button"; title ""; border; offsetbysize 1,0; winsize 340,20; offset 2,0; id RID_CMTCREATION_TRIGHT;}
+window { class "text"; title "Left"; offsetbysize 0,1; xpos 2; winsize 50,20; }
+window { class "button"; title ""; border; offsetbysize 1,0; winsize 340,20; offset 2,0; id RID_CMTCREATION_TLEFT;}
+
+window { class "text"; title "Top"; offsetbysize 0,1; xpos 2; winsize 50,20;}
+window { class "button"; title ""; border; offsetbysize 1,0; winsize 340,20; offset 2,0; id RID_CMTCREATION_TTOP;}
+window { class "text"; title "Bottom"; offsetbysize 0,1; xpos 2; winsize 50,20; }
+window { class "button"; title ""; border; offsetbysize 1,0; winsize 340,20; offset 2,0; id RID_CMTCREATION_TBOTTOM;}
+
+window { class "text"; title "Front"; offsetbysize 0,1; xpos 2; winsize 50,20;}
+window { class "button"; title ""; border; offsetbysize 1,0; winsize 340,20; offset 2,0; id RID_CMTCREATION_TFRONT;}
+window { class "text"; title "Back"; offsetbysize 0,1; xpos 2; winsize 50,20; }
+window { class "button"; title ""; border; offsetbysize 1,0; winsize 340,20; offset 2,0; id RID_CMTCREATION_TBACK;}
+
+
+window
+{
+	class	"droplist";
+	offsetbysize 0,1;
+	offset 0,4;
+	xpos 2;
+	winsize 392,20;
+	id		RID_CMTCREATION_FORMAT;
+	border;
+}
+
+window
+{
+	class	"button";
+	title  "Make";
+	offsetbysize 0,1;
+	offset 0,4;
+	xpos 2;
+	winsize 392,20;
+	id		RID_CMTCREATION_MAKE;
+	border;
+}
+
+/*
+window
+{
+	class	"checkbox";
+	title	"No Mips";
+	pos		2,184,200,20;
+	id		RID_MFTCREATION_NOMIPS;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Smooth Blend";
+	offsetbysize 0,1;
+	//pos		2,206,200,20;
+	id		RID_MFTCREATION_SMOOTHBLEND;
+}
+
+window
+{
+	class	"text";
+	title	"FPS";
+	pos 	200,184,40,20;
+}
+
+window
+{
+	class	"edit";
+	title	"15.0";
+	pos 	230,184,162,20;
+	id		RID_MFTCREATION_FPS;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Convert";
+	pos		2,230,392,20;
+	id		RID_MFTCREATION_BTN_CONVERT;
+	border;
+}
+
+*/

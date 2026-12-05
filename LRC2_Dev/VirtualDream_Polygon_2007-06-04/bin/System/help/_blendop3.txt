@@ -1,0 +1,2 @@
+The result is the minimum of the source and destination. 
+Result = MIN(Source, Destination)

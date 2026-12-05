@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Node Name="LRC2Garage" Activated="1" MaterialGroup="garage.materials.xml">
+  <Childs>
+    <Node Name="Garage_Lightmap" Activated="1" Position="2, 1.8195, 0" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1">
+      <SceneObjects>
+        <Surface Geometry="geometry/Garage_Lightmap.mesh" Static="1" Order="0" ShadowCaster="0" ShadowReciever="0">
+          <Submesh SubmeshID="0" Material="LRC2Garage:Texture_Garage" />
+          <Submesh SubmeshID="1" Material="LRC2Garage:Texture_Garage" />
+          <Submesh SubmeshID="2" Material="LRC2Garage:Texture_Garage" />
+        </Surface>
+      </SceneObjects>
+    </Node>
+    <Node Name="Objects_VertexPaint" Activated="1" Position="-3.42483, 1.53445, -1.4443" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1">
+      <SceneObjects>
+        <Surface Geometry="geometry/Objects_VertexPaint.mesh" Static="1" Order="0" ShadowCaster="0" ShadowReciever="0">
+          <Submesh SubmeshID="0" Material="Default" />
+          <Submesh SubmeshID="1" Material="LRC2Garage:Texture" />
+        </Surface>
+      </SceneObjects>
+    </Node>
+  </Childs>
+</Node>

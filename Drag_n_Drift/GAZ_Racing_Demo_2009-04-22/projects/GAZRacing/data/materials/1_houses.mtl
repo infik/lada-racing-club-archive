@@ -1,0 +1,96 @@
+<?xml version="1.0" ?><MaterialLibrary>
+	<Material DrawMaterial="Lightmap" Name="Houses:LightMap">
+		<Parameters>
+		</Parameters>
+		<LightParams>
+			<Bool Name="BackSideCull" Value="True"/>
+		</LightParams>
+	</Material>
+	<Material DrawMaterial="LightmapMask" Name="Houses:LightMapMask">
+		<Parameters>
+		</Parameters>
+		<LightParams>
+			<Bool Name="AlphaTest" Value="True"/>
+			<Bool Name="BackSideCull" Value="True"/>
+		</LightParams>
+	</Material>
+
+	<Material DrawMaterial="VertexLight" Name="Houses:VertexLight">
+		<Parameters>
+		</Parameters>
+		<LightParams>
+		</LightParams>
+	</Material>
+	<Material DrawMaterial="VertexLightMask" Name="Houses:VertexLightMask">
+		<Parameters>
+		</Parameters>
+		<LightParams>
+			<Bool Name="AlphaTest" Value="True"/>
+		</LightParams>
+	</Material>
+	<Material DrawMaterial="VertexLightChrome" Name="Houses:VertexLightChrome">
+		<Parameters>
+		</Parameters>
+		<LightParams>
+		</LightParams>
+	</Material>
+	<Material DrawMaterial="VertexLightChromeMask" Name="Houses:VertexLightChromeMask">
+		<Parameters>
+		</Parameters>
+		<LightParams>
+			<Bool Name="AlphaTest" Value="True"/>
+		</LightParams>
+	</Material>
+
+	<Material DrawMaterial="VertexLight" Name="Houses:DoubleSided">
+		<Parameters>
+			<Int Name="CullMode" Value="1"/>
+		</Parameters>
+		<LightParams>
+			<Bool Name="DoubleSide" Value="True"/>
+		</LightParams>
+	</Material>
+	<Material DrawMaterial="VertexLightMask" Name="Houses:DoubleSidedMask">
+		<Parameters>
+			<Int Name="CullMode" Value="1"/>
+		</Parameters>
+		<LightParams>
+			<Bool Name="AlphaTest" Value="True"/>
+			<Bool Name="DoubleSide" Value="True"/>
+		</LightParams>
+	</Material>
+	<Material DrawMaterial="VertexLightChrome" Name="Houses:DoubleSidedChrome">
+		<Parameters>
+			<Int Name="CullMode" Value="1"/>
+		</Parameters>
+		<LightParams>
+			<Bool Name="DoubleSide" Value="True"/>
+		</LightParams>
+	</Material>
+	<Material DrawMaterial="VertexLightChromeMask" Name="Houses:DoubleSidedChromeMask">
+		<Parameters>
+			<Int Name="CullMode" Value="1"/>
+		</Parameters>
+		<LightParams>
+			<Bool Name="AlphaTest" Value="True"/>
+			<Bool Name="DoubleSide" Value="True"/>
+		</LightParams>
+	</Material>
+
+	<Material DrawMaterial="Glass" Name="Houses:DoubleSidedGlass">
+		<Parameters>
+			<Int Name="CullMode" Value="1"/>
+		</Parameters>
+		<LightParams>
+			<Bool Name="DoubleSide" Value="True"/>
+		</LightParams>
+	</Material>
+	<Material DrawMaterial="WindowDecal" Name="Houses:WindowDecal">
+		<Parameters>
+		</Parameters>
+		<LightParams>
+			<Bool Name="Ignore" Value="True"/>
+		</LightParams>
+	</Material>
+
+</MaterialLibrary>

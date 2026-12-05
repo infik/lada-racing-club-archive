@@ -1,0 +1,12 @@
+// NeoTank GUI Resource Header
+
+#ifndef _NEOTANK_GUI_DEFINES_H_
+#define _NEOTANK_GUI_DEFINES_H_
+
+
+#define GUIID_NEO_LOGIN_ACCOUNT			32000
+#define GUIID_NEO_LOGIN_PASSWORD		32001
+#define GUIID_NEO_LOGIN_LOGIN			32002
+#define GUIID_NEO_LOGIN_EXIT			32003
+
+#endif

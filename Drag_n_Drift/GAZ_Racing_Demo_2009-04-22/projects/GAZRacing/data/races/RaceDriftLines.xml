@@ -1,0 +1,6 @@
+<Race Name="RaceDriftLines" Physics="/loc/DriftLines/DriftLines.pscene.xml" Scene="/loc/DriftLines/DriftLines_lod1.scene.xml" Activated="1">
+  <SubRace Type="Freeride" Path="">
+    <Player Name="Player" UseSteeringHelper="1" Control="Freeride" Type="User" Car="/cars/Grom.car.xml" Lane="0" StartPos="0.0" FinishPos="1.0" />
+    <PlayerStart Pos="0, 1.4, 44" Rot="0, 0, 0" />
+  </SubRace>
+</Race>

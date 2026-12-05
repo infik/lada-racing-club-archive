@@ -1,0 +1,184 @@
+API::Start
+EntityMng::EntityMng()
+MaterialDB
+PhysWorld
+Material
+CarHUD
+Scene:levels\Frunze_nab\loc_06\L
+Scene:levels\Frunze_nab\loc_06\M
+Scene:levels\Frunze_nab\loc_06\H
+Scene:levels\Frunze_nab\loc_09\L
+Scene:levels\Frunze_nab\loc_03\M
+Scene:levels\Frunze_nab\loc_15\L
+Scene:levels\Frunze_nab\loc_10\M
+camera
+Location:Frunze_nab\loc_12
+Location:Frunze_nab\loc_02
+Location:Frunze_nab\loc_09
+Location:Frunze_nab\loc_13
+Location:Frunze_nab\loc_04
+Location:Frunze_nab\loc_08
+Location:Frunze_nab\loc_01
+Location:Frunze_nab\loc_03
+Location:Frunze_nab\loc_14
+Scene:levels\frunze\loc_0\H
+Scene:levels\mega\loc_01\H
+Scene:levels\mega
+Scene:levels\frunze
+Location:mega\loc_01
+Location:frunze\loc_0
+Car2112
+water
+CarPhysDB
+waterScn
+level_frunze
+level_mega
+Scene:levels\Frunze_nab\loc_08\H
+Scene:levels\Frunze_nab\loc_07\M
+Scene:levels\Frunze_nab\loc_07\H
+Scene:levels\Frunze_nab\loc_02\H
+Scene:levels\Frunze_nab\loc_07\L
+Scene:levels\Frunze_nab\loc_02\M
+Scene:levels\Frunze_nab\loc_04\L
+Scene:levels\Frunze_nab\loc_05\L
+Scene:levels\Frunze_nab\loc_01\L
+Scene:levels\Frunze_nab\loc_11\L
+Scene:levels\Frunze_nab\loc_09\M
+Scene:levels\Frunze_nab\loc_04\M
+Scene:levels\Frunze_nab\loc_10\H
+Scene:levels\Frunze_nab\loc_05\M
+Scene:levels\Frunze_nab\loc_03\H
+Scene:levels\Frunze_nab\loc_03\L
+Scene:levels\Frunze_nab\loc_05\H
+Scene:levels\Frunze_nab\loc_15\M
+Scene:levels\Frunze_nab\loc_02\L
+Scene:levels\Frunze_nab\loc_08\L
+Scene:levels\Frunze_nab\loc_10\L
+Scene:levels\Frunze_nab\loc_01\M
+Scene:levels\Frunze_nab\loc_04\H
+Scene:levels\Frunze_nab\loc_14\M
+Scene:levels\Frunze_nab\loc_11\M
+Scene:levels\Frunze_nab\loc_01\H
+Scene:levels\Frunze_nab\loc_09\H
+Scene:levels\Frunze_nab\loc_11\H
+Scene:levels\Frunze_nab\loc_12\L
+Scene:levels\Frunze_nab\loc_08\M
+Scene:levels\Frunze_nab\loc_12\M
+Geo2112
+wTrace
+Location:Frunze_nab\loc_06
+Location:Frunze_nab\loc_07
+Location:Frunze_nab\loc_05
+Location:Frunze_nab\loc_15
+Location:Frunze_nab\loc_10
+Location:Frunze_nab\loc_11
+Scene:levels\Frunze_nab\loc_14\L
+Scene:levels\Frunze_nab\loc_13\M
+Scene:levels\Frunze_nab\loc_14\H
+Scene:levels\Frunze_nab\loc_13\L
+Scene:levels\Frunze_nab\loc_13\H
+Scene:levels\Frunze_nab\loc_15\H
+Scene:levels\Frunze_nab\loc_12\H
+loadCtx ~->~
+switchCtxs ~<->~
+loadCtx ~->ctxGlob
+sm2\ctxGlob sheduled
+reload {{{{{{{{{{{{{{{{{
+reload F: ~->ctxGlob
+reload B: ctxGlob->~
+sm2\ctxGlob started
+switchCtxs ~<->ctxGlob
+sm2\ctxGlob finished
+sm2\ctxGlob onLoaded!!!
+loadCtx ~->~
+switchCtxs ~<->~
+loadCtx ~->ctxLevel1
+sm2\ctxLevel1 sheduled
+reload {{{{{{{{{{{{{{{{{
+reload F: ~->ctxLevel1
+reload B: ctxLevel1->~
+sm2\ctxLevel1 started
+switchCtxs ~<->ctxLevel1
+sm2\ctxLevel1 finished
+sm2\ctxLevel1 onLoaded!!!
+loadCtx ~->mega_loc_01_H
+sm2\mega_loc_01_H sheduled
+sm2\mega_loc_01_H started
+sm2\mega_loc_01_H finished
+sm2\mega_loc_01_H onLoaded!!!
+switchCtxs ~<->mega_loc_01_H
+loadCtx ~->mega_loc_01
+sm2\mega_loc_01 sheduled
+sm2\mega_loc_01 started
+sm2\mega_loc_01 finished
+sm2\mega_loc_01 onLoaded!!!
+snd[0]='GearR'
+snd[1]='GearN'
+snd[2]='Gear1'
+snd[3]='Gear2'
+snd[4]='Gear3'
+snd[5]='Gear4'
+snd[6]='Gear5'
+snd[7]='Gear6'
+Dno->Def 1 3
+DoorFL->Def 1 3
+DoorBL->Def 1 3
+Stuff->T1 1 2
+Stuff->Stock 1 2
+Susp->Stock 1 1
+ChairFR->Stock 1 1
+MudFlap->T1 1 1
+MudFlap->Stock 1 1
+MudFlap->T2 1 1
+Window->Def 1 1
+WindowB->Def 1 1
+Panel->Stock 1 1
+Back->Def 1 3
+Spoiler->T1 1 3
+Spoiler->T2 1 3
+DoorFR->Def 1 3
+Front->Def 1 3
+BumperB->Stock 1 3
+DoorBR->Def 1 3
+ChairFL->Stock 1 1
+GearArm->Stock 1 1
+Muffler->Stock 1 1
+Muffler->T2 1 3
+Hood->Def 1 3
+BumperF->Stock 1 3
+Trunk->Def 1 3
+QuarterPanelFL->Def 1 3
+Interior->Def 1 2
+HeadLights->Def 1 2
+QuarterPanelFR->Def 1 3
+HandBrake->Stock 1 1
+SteeringWheel->Stock 1 1
+HoodScope->T1 1 3
+WindowFL->Def 1 1
+WindowBL->Def 1 1
+BackIights->Def 1 2
+QuarterPanelBL->Def 1 3
+StopSignal->Stock 1 1
+LeftSignals->T1 1 2
+LeftSignals->Stock 1 1
+RoofScope->T1 1 1
+RadiatorGrill->T1 1 3
+RadiatorGrill->Stock 1 3
+RadiatorGrill->T2 1 3
+ChairBack->Stock 1 1
+MirrorOut->T1 1 1
+MirrorOut->Stock 1 1
+SideScope->T1 1 1
+RightSignals->T1 1 2
+RightSignals->Stock 1 1
+QuarterPanelBR->Def 1 3
+WindowFR->Def 1 1
+WindowBR->Def 1 1
+reload {{{{{{{{{{{{{{{{{
+reload F: mega_loc_01_H->mega_loc_01
+reload B: mega_loc_01->mega_loc_01_H
+switchCtxs mega_loc_01_H<->mega_loc_01
+reload {{{{{{{{{{{{{{{{{
+reload F: mega_loc_01->mega_loc_01_H
+reload B: mega_loc_01_H->mega_loc_01
+switchCtxs mega_loc_01<->mega_loc_01_H

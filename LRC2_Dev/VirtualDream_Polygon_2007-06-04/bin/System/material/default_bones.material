@@ -1,0 +1,11 @@
+normal = 1;
+tangentandbinormal = 0;
+bonespervertex = 4;
+meshtype = bones;
+fxshader = "System/dxeffect/test_bone.fx"
+
+vertex_uv 0 = "uv0";
+texture 0 = "tex_diffuse";
+
+//fxshader = "System/dxeffect/test_static.fx"
+// vertex_color 0 = "Vertex_Color";

@@ -1,0 +1,2 @@
+The result is the maximum of the source and destination. 
+Result = MAX(Source, Destination)

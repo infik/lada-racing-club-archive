@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Node Name="Camera" Activated="1" X_Axis="-0.671277, -7.56211e-009, 0.741206" Y_Axis="-0.0222262, 0.99955, -0.0201292" Z_Axis="-0.740873, -0.0299865, -0.670975" Position="9.84585, 2.51996, 13.8266">
+  <SceneObjects>
+    <Camera TargetViewport="Primary" Sector="0" FOV="60" ZNear="0.3" ZFar="1000" InMin="0, 0, 0" InMax="1, 1, 1" OutMin="0, 0, 0" OutMax="1, 1, 1" Gamma="1, 1, 1"/>
+  </SceneObjects>
+</Node>

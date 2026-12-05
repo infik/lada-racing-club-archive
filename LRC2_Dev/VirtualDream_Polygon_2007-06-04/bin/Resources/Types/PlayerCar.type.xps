@@ -1,0 +1,122 @@
+<Types>
+  <Type TypeName="CarPlayerLada2110" Class="PlayerCar" Acceleration="100" MaxSpeed="83.0 83.0" Mass="5.0" UpdateStep="0.04" Health="500" MaxHealth="500" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45" Driver="LadaDriver">
+    <Controller Type="CarX" WheelInverseMass="0.3" Colors="resources\Cars\Lada2110\lada2110.colors.xps" Settings="resources\Cars\Lada2110\lada2110.xps">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\Lada2110\lada2110.scene" />
+    <EffectController file="Resources\Cars\player_effect_controller.xml" />
+    <Sounds>
+      <Engine MixTime="0.3">
+        <Gear N="-1" DefaultRPM="4000" Sound="resources\cars\sounds\engine02.wav" />
+        <Gear N="0" DefaultRPM="1000" Sound="resources\cars\sounds\engine05.wav" />
+        <Gear N="1" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="2" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="3" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="4" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="5" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="6" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+      </Engine>
+      <Skid sound="resources\cars\sounds\skid1.wav" />
+    </Sounds>
+  </Type>
+  <Type TypeName="CarPlayerGrom" Class="PlayerCar" Acceleration="100" MaxSpeed="83.0 83.0" Mass="5.0" UpdateStep="0.04" Health="500" MaxHealth="500" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45">
+    <Controller Type="CarX" WheelInverseMass="0.3" Colors="resources\Cars\grom.colors.xps" Settings="resources\Cars\grom.xps">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\car_volga.scene" />
+    <EffectController file="Resources\Cars\player_effect_controller.xml" />
+    <Sounds>
+      <Engine MixTime="0.3">
+        <Gear N="-1" DefaultRPM="4000" Sound="resources\cars\sounds\engine02.wav" />
+        <Gear N="0" DefaultRPM="1000" Sound="resources\cars\sounds\engine05.wav" />
+        <Gear N="1" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="2" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="3" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="4" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="5" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="6" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+      </Engine>
+      <Skid sound="resources\cars\sounds\skid1.wav" />
+    </Sounds>
+  </Type>
+  <Type TypeName="CarPlayerGrom2" Class="PlayerCar" Acceleration="100" MaxSpeed="83.0 83.0" Mass="5.0" UpdateStep="0.04" Health="500" MaxHealth="500" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45">
+    <Controller Type="CarX" WheelInverseMass="0.3" Colors="resources\Cars\grom.colors.xps" Settings="resources\Cars\grom.xps">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\grom\grom.scene" />
+    <EffectController file="Resources\Cars\player_effect_controller.xml" />
+    <Sounds>
+      <Engine MixTime="0.3">
+        <Gear N="-1" DefaultRPM="4000" Sound="resources\cars\sounds\engine02.wav" />
+        <Gear N="0" DefaultRPM="1000" Sound="resources\cars\sounds\engine05.wav" />
+        <Gear N="1" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="2" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="3" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="4" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="5" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="6" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+      </Engine>
+      <Skid sound="resources\cars\sounds\skid1.wav" />
+    </Sounds>
+  </Type>
+  <Type TypeName="CarPlayerMazdaRX8" Class="PlayerCar" Acceleration="100" MaxSpeed="83.0 83.0" Mass="5.0" UpdateStep="0.04" Health="500" MaxHealth="500" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45" Driver="LadaDriver" DriverOffset="-0.1 0.05 -0.065">
+    <Controller Type="CarX" WheelInverseMass="0.3" Colors="resources\Cars\mazdarx8\mazdarx8.colors.xps" Settings="resources\Cars\mazdarx8\mazdarx8.xps">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\mazdarx8\rx8.scene" />
+    <EffectController file="Resources\Cars\player_effect_controller.xml" />
+    <Sounds>
+      <Engine MixTime="0.3">
+        <Gear N="-1" DefaultRPM="4000" Sound="resources\cars\sounds\engine02.wav" />
+        <Gear N="0" DefaultRPM="1000" Sound="resources\cars\sounds\engine05.wav" />
+        <Gear N="1" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="2" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="3" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="4" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="5" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="6" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+      </Engine>
+      <Skid sound="resources\cars\sounds\skid1.wav" />
+    </Sounds>
+  </Type>
+  <Type TypeName="CarPlayerMazdaMPS" Class="PlayerCar" Acceleration="100" MaxSpeed="83.0 83.0" Mass="5.0" UpdateStep="0.04" Health="500" MaxHealth="500" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45">
+    <Controller Type="CarX" WheelInverseMass="0.3" Colors="resources\Cars\mazdamps\mazdamps.colors.xps" Settings="resources\Cars\mazdamps\mazdamps.xps">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\mazdamps\mps.scene" />
+    <EffectController file="Resources\Cars\player_effect_controller.xml" />
+    <Sounds>
+      <Engine MixTime="0.3">
+        <Gear N="-1" DefaultRPM="4000" Sound="resources\cars\sounds\engine02.wav" />
+        <Gear N="0" DefaultRPM="1000" Sound="resources\cars\sounds\engine05.wav" />
+        <Gear N="1" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="2" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="3" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="4" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="5" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="6" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+      </Engine>
+      <Skid sound="resources\cars\sounds\skid1.wav" />
+    </Sounds>
+  </Type>
+  <Type TypeName="CarPlayerGAZ3111" Class="PlayerCar" Acceleration="100" MaxSpeed="83.0 83.0" Mass="5.0" UpdateStep="0.04" Health="500" MaxHealth="500" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45" Driver="LadaDriver" DriverOffset="-0.07 0.07 0.16">
+    <Controller Type="CarX" WheelInverseMass="0.3" Colors="resources\Cars\gaz3111.colors.xps" Settings="resources\Cars\gaz3111.xps">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\gaz3111\gaz3111.scene" />
+    <EffectController file="Resources\Cars\player_effect_controller.xml" />
+    <Sounds>
+      <Engine MixTime="0.3">
+        <Gear N="-1" DefaultRPM="4000" Sound="resources\cars\sounds\engine02.wav" />
+        <Gear N="0" DefaultRPM="1000" Sound="resources\cars\sounds\engine05.wav" />
+        <Gear N="1" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="2" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="3" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="4" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="5" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+        <Gear N="6" DefaultRPM="4000" Sound="resources\cars\sounds\engine01.wav" />
+      </Engine>
+      <Skid sound="resources\cars\sounds\skid1.wav" />
+    </Sounds>
+  </Type>
+</Types>

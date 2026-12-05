@@ -1,0 +1,70 @@
+<EffectController>
+   <Effects>
+      <Effect Name="StepLeft">
+		<Or>
+           <Sound File="Resources\Characters\Common\sound\stepL1.wav" Volume="0.4"/>
+           <Sound File="Resources\Characters\Common\sound\stepL2.wav" Volume="0.4"/>
+           <Sound File="Resources\Characters\Common\sound\stepL3.wav" Volume="0.4"/>
+		</Or>
+      </Effect>
+      <Effect Name="StepRight">
+		<Or>
+           <Sound File="Resources\Characters\Common\sound\stepR1.wav" Volume="0.4"/>
+           <Sound File="Resources\Characters\Common\sound\stepR2.wav" Volume="0.4"/>
+           <Sound File="Resources\Characters\Common\sound\stepR3.wav" Volume="0.4"/>
+		</Or>
+      </Effect>
+      <Effect Name="Hited">
+		<Or>
+         <Sound File="Resources\Characters\Common\sound\hit1.wav"/>
+         <Sound File="Resources\Characters\Common\sound\hit2.wav"/>
+         <Sound File="Resources\Characters\Common\sound\hit3.wav"/>
+         <Sound File="Resources\Characters\Common\sound\hit4.wav"/>
+		</Or>
+      </Effect>
+      <Effect Name="Pain">
+		<Or>
+         <Sound File="Resources\Characters\Ganster-Taxi\sound\poluchenie_udara.wav"/>
+		</Or>
+      </Effect>
+      <Effect Name="DeathScream">
+         <Sound File="Resources\Characters\Ganster-Taxi\sound\death.wav"/>
+      </Effect>
+      <Effect Name="PunchLeftHigh">
+         <Sound File="Resources\Characters\Serega\sound\punch_left_high.wav"/>
+      </Effect>
+      <Effect Name="PunchRightHigh">
+         <Sound File="Resources\Characters\Serega\sound\punch_right_high.wav"/>
+      </Effect>
+      <Effect Name="PunchRightLow">
+         <Sound File="Resources\Characters\Serega\sound\punch_right_low.wav"/>
+      </Effect>
+      <Effect Name="PunchLeftLow">
+         <Sound File="Resources\Characters\Serega\sound\punch_left_low.wav"/>
+      </Effect>
+      <Effect Name="PunchJump">
+         <Sound File="Resources\Characters\Serega\sound\punch_jump_down.wav"/>
+      </Effect>
+      <Effect Name="PunchBack">
+         <Sound File="Resources\Characters\Serega\sound\punch_bck.wav"/>
+      </Effect>
+      <Effect Name="PunchRotate">
+         <Sound File="Resources\Characters\Serega\sound\punch_bck_turn.wav"/>
+      </Effect>
+   </Effects>
+   <Events>
+      <Event name="StepLeft" effect="StepLeft"/>
+      <Event name="StepRight" effect="StepRight"/>
+      <Event name="Hited" effect="Hited"/>
+      <Event name="Pain" effect="Pain"/>
+	  <Event name="DeathScream" effect="DeathScream"/>
+      <Event name="PunchBack" effect="PunchBack"/>
+      <Event name="PunchRotate" effect="PunchRotate"/>
+      <Event name="PunchLeftHigh" effect="PunchLeftHigh"/>
+      <Event name="PunchRightHigh" effect="PunchRightHigh"/>
+      <Event name="PunchRightLow" effect="PunchRightLow"/>
+      <Event name="PunchLeftLow" effect="PunchLeftLow"/>
+      <Event name="PunchJump" effect="PunchJump"/>
+      <!--Event name="Step" effect="Step"/-->
+   </Events>
+</EffectController>

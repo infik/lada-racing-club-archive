@@ -1,0 +1,65 @@
+<Types>
+  <Type Driver="DriverSerega" TypeName="FreerideCarBmw" Class="FreerideCar" FSMFactory="NPCCarFactory" Acceleration="100" MaxSpeed="40.0 90.0" Mass="5.0" UpdateStep="0.04" Health="500" MaxHealth="500" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45">
+    <Controller Type="Car" WheelInverseMass="0.5">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\car_bmw_shader.scene" />
+    <States DefaultState="Drive:Default" LogEnabled="1">
+      <State id="Drive:Default" Animation="DriveIdle" />
+    </States>
+  </Type>
+  <Type Driver="DriverSerega" TypeName="FreerideCarEclipce1" Class="FreerideCar" FSMFactory="NPCCarFactory" Acceleration="100" MaxSpeed="40.0 90.0" Mass="5.0" UpdateStep="0.04" Health="500000" MaxHealth="500000" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45">
+    <Controller Type="Car" WheelInverseMass="0.5">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\car_eclipce_shader.scene" />
+    <States DefaultState="Drive:Default" LogEnabled="1">
+      <State id="Drive:Default" Animation="DriveIdle" />
+    </States>
+  </Type>
+  <Type Driver="DriverSerega" TypeName="FreerideCarEclipce2" Class="FreerideCar" FSMFactory="NPCCarFactory" Acceleration="100" MaxSpeed="40.0 90.0" Mass="5.0" UpdateStep="0.04" Health="500" MaxHealth="500" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45">
+    <Controller Type="Car" WheelInverseMass="0.5">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\car_eclipce_graf_shader.scene" />
+    <States DefaultState="Drive:Default" LogEnabled="1">
+      <State id="Drive:Default" Animation="DriveIdle" />
+    </States>
+  </Type>
+  <Type Driver="DriverSerega" TypeName="FreerideCarBently" Class="FreerideCar" FSMFactory="NPCCarFactory" Acceleration="100" MaxSpeed="40.0 90.0" Mass="5.0" UpdateStep="0.04" Health="500000" MaxHealth="500000" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45">
+    <Controller Type="Car" WheelInverseMass="0.5">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\car_Bently_shader.scene" />
+    <States DefaultState="Drive:Default" LogEnabled="1">
+      <State id="Drive:Default" Animation="DriveIdle" />
+    </States>
+  </Type>
+  <Type Driver="DriverSerega" TypeName="FreerideCarCadillac" Class="FreerideCar" FSMFactory="NPCCarFactory" Acceleration="100" MaxSpeed="40.0 90.0" Mass="5.0" UpdateStep="0.04" Health="500" MaxHealth="500" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45">
+    <Controller Type="Car" WheelInverseMass="0.5">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\car_Cadillac_shader.scene" />
+    <States DefaultState="Drive:Default" LogEnabled="1">
+      <State id="Drive:Default" Animation="DriveIdle" />
+    </States>
+  </Type>
+  <Type Driver="DriverSerega" TypeName="FreerideCarFerrari1" Class="FreerideCar" FSMFactory="NPCCarFactory" Acceleration="100" MaxSpeed="40.0 90.0" Mass="5.0" UpdateStep="0.04" Health="500" MaxHealth="500" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45">
+    <Controller Type="Car" WheelInverseMass="0.5">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\car_Ferrari_shader.scene" />
+    <States DefaultState="Drive:Default" LogEnabled="1">
+      <State id="Drive:Default" Animation="DriveIdle" />
+    </States>
+  </Type>
+  <Type Driver="DriverSerega" TypeName="FreerideCarFerrari2" Class="FreerideCar" FSMFactory="NPCCarFactory" Acceleration="100" MaxSpeed="40.0 90.0" Mass="5.0" UpdateStep="0.04" Health="500" MaxHealth="500" Ammo="60" MaxAmmo="100" SoundController="resources/Characters/Serega/sound/controller.xml" SmoothTurn="1" SmoothTurnSamples="5" Damage="45">
+    <Controller Type="Car" WheelInverseMass="0.5">
+      <Geometry GroupID="Player" MaskID="PlayerMask" />
+    </Controller>
+    <CarMesh G="resources\Cars\car_Ferrari_cabrio_shader.scene" />
+    <States DefaultState="Drive:Default" LogEnabled="1">
+      <State id="Drive:Default" Animation="DriveIdle" />
+    </States>
+  </Type>
+</Types>

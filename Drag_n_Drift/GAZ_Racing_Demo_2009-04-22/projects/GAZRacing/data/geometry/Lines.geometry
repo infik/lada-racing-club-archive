@@ -1,0 +1,8 @@
+<Geometry PrimitiveType="TRIANGLELIST">
+  <VertexBuffer Usage="WriteOnly" Pool="Managed">
+    <Declaration Type="float3" Usage="Position" />
+    <Declaration Type="float3" Usage="Normal" />
+    <Declaration Type="float2" Usage="TexCoord" />
+  </VertexBuffer>
+  <IndexBuffer Usage="WriteOnly" Format="INDEX32" Pool="Managed" />
+</Geometry>

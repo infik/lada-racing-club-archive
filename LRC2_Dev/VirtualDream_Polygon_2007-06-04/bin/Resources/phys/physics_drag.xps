@@ -1,0 +1,28 @@
+<Settings Gravity="-10.0" ConstructActorPairs="1">
+  <CollisionGroups>
+    <Groups>
+      <Group name="Static" />
+      <Group name="Dynamic" />
+      <Group name="Player" />
+      <Group name="Trigger" />
+      <Group name="Missile" />
+    </Groups>
+    <Masks>
+      <Mask Name="PlayerMask" Groups="Player Player Dynamic" />
+      <Mask Name="DynamicMask" Groups="Dynamic Dynamic" />
+    </Masks>
+    <Exclusions />
+    <Collisions>
+      <CollisionPair Group1="Missile" Group2="Player" />
+      <CollisionPair Group1="Missile" Group2="Enemy" />
+      <CollisionPair Group1="Missile" Group2="Dynamic" />
+      <CollisionPair Group1="Missile" Group2="Static" />
+      <CollisionPair Group1="Missile" Group2="Missile" />
+    </Collisions>
+  </CollisionGroups>
+  <Ground Type="Mesh" GroupID="Static" Level="10" file="resources\phys\level.3ds" />
+  <Materials Default="Asphalt">
+    <Material Name="Asphalt" DynamicFriction="0.4" StaticFriction="0.45" Restitution="0.1" />
+    <Material Name="Grass" DynamicFriction="0.4" StaticFriction="0.45" Restitution="0.1" />
+  </Materials>
+</Settings>

@@ -1,0 +1,7 @@
+<!--<Node ref="cutscenes/cars/camera/camera.scene.xml"/>-->
+<Node Name="Camera" Position="6100, 140, 7600" Activated="1">
+<!--Node Name="Camera" Position="20, 0, 0" Activated="1"-->
+   <SceneObjects>
+      <Camera TargetViewport="Primary" Sector="0" FOV="60" ZNear="0.5" ZFar="1500" InMin="0, 0, 0" InMax="1, 1, 1" OutMin="0, 0, 0" OutMax="1, 1, 1" Gamma="1, 1, 1"/>
+   </SceneObjects>
+</Node>

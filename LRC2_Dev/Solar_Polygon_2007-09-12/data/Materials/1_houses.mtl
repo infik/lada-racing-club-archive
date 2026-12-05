@@ -1,0 +1,14 @@
+<MaterialLibrary>
+  <Material Name="Houses:LightMap" Effect="/shaders/house_env.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+      <Texture Name="EnvMapRGB" Value="/textures/envmap_rgb.dds"/>
+      <Texture Name="EnvMapL16" Value="/textures/envmap_l16.dds"/>
+    </Parameters>
+  </Material>
+  <Material Name="Houses:DoubleSided" Effect="/shaders/diffuse.fx" Technique="alpha_test">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/textures/checker_high.dds"/>
+    </Parameters>
+  </Material>
+</MaterialLibrary>

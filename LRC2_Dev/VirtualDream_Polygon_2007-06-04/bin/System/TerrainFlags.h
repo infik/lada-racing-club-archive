@@ -1,0 +1,7 @@
+#ifndef _TERRAIN_FLAGS_H_
+#define _TERRAIN_FLAGS_H_
+
+#define VDTERRAIN_FLAG_WATER_BRUSH	1
+#define VDTERRAIN_FLAG_FIXED_HEIGHT	2
+
+#endif

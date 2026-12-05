@@ -1,0 +1,1 @@
+Mask value for all arguments; not used when setting texture arguments.

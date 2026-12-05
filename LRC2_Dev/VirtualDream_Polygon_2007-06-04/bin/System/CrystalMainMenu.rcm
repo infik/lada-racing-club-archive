@@ -1,0 +1,47 @@
+// Crystall Main Menu Resource Configuration File
+#include "vd_mm_defines.h"
+
+menu "Main"
+{
+	background "resources\\image.t";
+	command "New Game",MMCOMMAND_NEW_GAME;
+	command "Resume Game",MMCOMMAND_RESUME;
+	command "Load",MMCOMMAND_LOAD;
+	command "Save",MMCOMMAND_SAVE;
+	submenu "Options","Options";
+	command "Credits",MMCOMMAND_CREDITS;
+	command "Exit",MMCOMMAND_EXIT;
+}
+
+menu "Options"
+{
+	submenu "Video","Video Options";
+	submenu "Audio","Audio Options";
+	submenu "Controls","Controls Options";
+	submenu "Back","Main";
+}
+
+menu "Video Options"
+{
+	submenu "Resolution","Resolution";
+	submenu "Full Screen","Full Screen";
+	submenu "Shadows","Shadows Options";
+	submenu "Back","Options";
+}
+
+menu "Resolution"
+{
+	radio "800 x 600",MMCOMAND_RESOLUTION_800X600;
+	radio "1024 x 768",MMCOMAND_RESOLUTION_1024X768;
+	radio "1280 x 960",MMCOMAND_RESOLUTION_1280X960;
+	radio "1280 x 1024",MMCOMAND_RESOLUTION_1280X1024;
+	command "Apply",MMCOMMAND_APPLY;
+	submenu "Back","Video Options";
+}
+
+menu "Full Screen"
+{
+	checkbox "Use Fullscreen Mode",0;
+	command "Apply",MMCOMMAND_APPLY;
+	submenu "Back","Video Options";
+}

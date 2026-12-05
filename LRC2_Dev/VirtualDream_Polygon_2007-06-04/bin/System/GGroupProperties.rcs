@@ -1,0 +1,69 @@
+// Geometry Objects Group Properties Window Resource Script
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Group Properties";
+	font	"default";
+	pos 	100,100,308,260;
+	color	120,120,120;
+	image	"DefaultBackground.t"
+	closeicon;
+	caption;
+	border;
+	movelock;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"edit";
+	title	"Object Name";
+	pos 	0,2,302,20;
+	id		RID_GGROUPPROPERTIES_OBJECTNAME;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Add Object";
+	pos		1,24,100,20;
+	border;
+	flip;
+	id RID_GGROUPPROPERTIES_ADDOBJECT;
+}
+
+window
+{
+	class	"button";
+	title	"Add Selected";
+	offsetbysize 1,0;
+	//pos		0,22,302,60;
+	border;
+	id RID_GGROUPPROPERTIES_ADDSELECTED;
+}
+
+window
+{
+	class	"button";
+	title	"Del Object";
+	offsetbysize 1,0;
+	//pos		0,22,302,60;
+	border;
+	id RID_GGROUPPROPERTIES_DELOBJECT;
+}
+
+window
+{
+	class	"list";
+	border;
+	invborder;
+	pos		1,45,300,189;
+	id RID_GGROUPPROPERTIES_LIST;
+}
+

@@ -1,0 +1,10 @@
+<!--Node Name="Camera" Position="6150, 140, 8050" Activated="1"-->
+<AnimatedObject Name="Cam1" AnimSystem="/animation/camera/controller.xml" LinkAllChildsToBones="1" >
+    <Childs>
+<Node Name="Camera"  Position="115.488, 0.876235, 20.0697" X_Axis="0.0174521, 0, -0.999848" Z_Axis="0.999695, -0.0174526, 0.0174495" Y_Axis="0.01745, 0.999848, 0.000304586"  Activated="1">
+   <SceneObjects>
+      <Camera TargetViewport="Primary" Sector="0" FOV="60"/>
+   </SceneObjects>
+</Node>
+    </Childs>
+</AnimatedObject>

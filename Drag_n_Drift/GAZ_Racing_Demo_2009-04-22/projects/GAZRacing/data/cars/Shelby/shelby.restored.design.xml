@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Design>
+  <Body fxColors="Chameleon_2" fxGradientAngle="0" Paint="Metal" fx_diff1Color="0.3 0.4 0.7" fx_diff2Color="0.2 0.2 0.3">
+    <BodyDetails>
+      <Bodywork />
+    </BodyDetails>
+    <PaintMaterials>
+      <Metal MaterialName="Shelby:Varnish" />
+      <Varnish MaterialName="Shelby:Varnish" />
+      <Chrome MaterialName="Shelby:Metal" />
+      <Dull MaterialName="Shelby:Varnish" />
+    </PaintMaterials>
+  </Body>
+  <Windows fx_Opacity="0.69">
+    <WindowsDetails>
+      <Windows />
+    </WindowsDetails>
+  </Windows>
+  <Glass fx_Opacity="0.12">
+    <GlassDetails>
+      <Glass />
+    </GlassDetails>
+  </Glass>
+  <Chrome fx_Reflectivity="0.81" />
+</Design>

@@ -1,0 +1,339 @@
+<Node Name="Scene Root" MaterialGroup="car.materials.xml" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="0">
+    <Childs>
+        <Node Name="Car_g" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000563085, 2.98023e-008, 0" Activated="1">
+            <Childs>
+                <Node Name="2110_Panel" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.0475078, 0.0394908, 0.407451" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/2110_Panel.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="11 - Default1212" />
+                        <Surface Geometry="geometry/2110_Panel.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="2110_Salon" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.25175e-005, 0.0394908, 0.407451" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/2110_Salon.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="17 - Default" />
+                        <Surface Geometry="geometry/2110_Salon.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="01 - Desdsdfault" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="2110_Speed_Tablo" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.0475078, 0.0394908, 0.407451" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/2110_Speed_Tablo.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="08 - Default" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body_BumperFront" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body_BumperFront.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                        <Surface Geometry="geometry/Body_BumperFront.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body_BumperRear" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body_BumperRear.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body_Hood" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body_Hood.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body_Interior" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.25175e-005, 0.0394908, 0.407451" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body_Interior.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body_Porog_right" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body_Porog_right.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body_porog_right" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body_porog_right.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body_QuarterPanel_Rear_left" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body_QuarterPanel_Rear_left.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                        <Surface Geometry="geometry/Body_QuarterPanel_Rear_left.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body_QuaterPanel_Rear_right" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body_QuaterPanel_Rear_right.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                        <Surface Geometry="geometry/Body_QuaterPanel_Rear_right.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body_Roof" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body_Roof.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body_Spoiler" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body_Spoiler.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.763037, -0.376872, 1.32647" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.760789, -0.376872, 1.32647" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.763037, -0.376872, -1.22999" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.760789, -0.376872, -1.22999" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Chrome" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Chrome.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Dno" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.25175e-005, -0.223454, 0.0161567" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Dno.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                        <Surface Geometry="geometry/Dno.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                        <Surface Geometry="geometry/Dno.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                        <Surface Geometry="geometry/Dno.mesh" SubmeshID="3" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Door_F_Left" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.25175e-005, -0.0212214, 0.81714" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Door_F_Left.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Door_F_Left_Int" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.24905e-005, 0.0394908, 0.407451" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Door_F_Left_Int.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="17 - Default" />
+                        <Surface Geometry="geometry/Door_F_Left_Int.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="17 - Default" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Door_F_Right" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.25175e-005, -0.0212214, 0.81714" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Door_F_Right.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Door_F_Right_Int" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.24905e-005, 0.0394908, 0.407451" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Door_F_Right_Int.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="17 - Default" />
+                        <Surface Geometry="geometry/Door_F_Right_Int.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="17 - Default" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Door_R_Left" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Door_R_Left.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Door_R_Left_Int" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.25175e-005, 0.0394908, 0.407451" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Door_R_Left_Int.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="17 - Default" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Door_R_Right" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Door_R_Right.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Door_R_Right_Int" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.25175e-005, 0.0394908, 0.407451" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Door_R_Right_Int.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="17 - Default" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Glass_front_left" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Glass_front_left.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Glass" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Glass_front_right" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Glass_front_right.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Glass" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Mirror" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Mirror.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Chrome" />
+                        <Surface Geometry="geometry/Mirror.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object02" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object02.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object03" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object03.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object04" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object04.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object05" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object05.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object06" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object06.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                        <Surface Geometry="geometry/Object06.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object08" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object08.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Glass" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Object09" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Object09.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Glass" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="QuarterPanel_Front" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/QuarterPanel_Front.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                        <Surface Geometry="geometry/QuarterPanel_Front.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shiftarm" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.0475078, 0.0394908, 0.407451" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shiftarm.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="16 - Default" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Steering_Wheel" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.0475078, 0.0394908, 0.407451" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Steering_Wheel.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="06 - Default" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="trunk" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/trunk.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Skin" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Wheel_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.762784, -0.376617, 1.32669" Activated="1">
+                    <Childs>
+                        <Node Name="Wheel_Brake_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="1.52135, -0.00165492, -0.000220537" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.00263906, -0.00165492, -2.55664" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.00606954, 0, 2.38419e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Tyre" />
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.761195, -0.376617, 1.32668" Activated="1">
+                    <Childs>
+                        <Node Name="Wheel_Brake_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.00263226, -0.00165486, -0.00020647" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.52134, -0.00165486, -2.55663" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.53005, 0, 1.43051e-005" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Tyre" />
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.762775, -0.376617, -1.22972" Activated="1">
+                    <Childs>
+                        <Node Name="Wheel_Brake_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="1.52134, -0.00165492, 2.55619" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.00262952, -0.00165492, -0.000231743" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.00607908, 0, 2.55641" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Tyre" />
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_RR" X_Axis="0.903812, 0, 0" Y_Axis="0, 0.903812, 0" Z_Axis="0, 0, 0.903812" Position="0.761186, -0.376617, -1.22973" Activated="1">
+                    <Childs>
+                        <Node Name="Tyre_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.69287, 0, 2.8285" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Tyre" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Brake_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.00290221, -0.00183105, 2.82825" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.68324, -0.00183105, -0.000239372" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Windows_back" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Windows_back.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Glass" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Windows_Black" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Windows_Black.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                        <Surface Geometry="geometry/Windows_Black.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:BodyPaint" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Windows_F_Left" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Windows_F_Left.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Glass" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Windows_F_Right" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Windows_F_Right.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Glass" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Windows_lob" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Windows_lob.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Glass" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Windows_R_Left" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Windows_R_Left.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Glass" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Windows_R_Right" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.00937e-008, -0.0212214, -0.0264853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Windows_R_Right.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Glass" />
+                    </SceneObjects>
+                </Node>
+            </Childs>
+        </Node>
+        <Node ref="/characters/masha/auto_masha.xml"/>
+    </Childs>
+</Node>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Design>
+  <Body fxColors="Chameleon_2" fxGradientAngle="257.140015" Paint="Metal" fx_diff1Color="0.16 0.19 0.25" fx_diff2Color="0.09 0.13 0.18">
+    <BodyDetails /><PaintMaterials>
+      <Metal MaterialName="RX8:paint" />
+      <Varnish MaterialName="RX8:paint" />
+      <Chrome MaterialName="RX8:metal" />
+      <Dull MaterialName="RX8:paint" />
+    </PaintMaterials>
+  </Body>
+  <Windows fx_Opacity="0.69">
+    <WindowsDetails /></Windows>
+  <Glass fx_Opacity="0.12">
+    <GlassDetails /></Glass>
+  <Chrome fx_Reflectivity="0.81" />
+</Design>

@@ -1,0 +1,12 @@
+<Logic>
+  <Triggers TimeStep="0.1">
+    <Trigger Class="EventTrigger" Name="TriggerStartMission">
+      <UserProps Event="On_Start_Mission">
+        <Actions>
+          <Action Time="0" Receiver="Mission" ReceiverType="ID" Msg="Start_Time" />
+          <Action Time="0" Receiver="Camera" ReceiverType="ID" Msg="Set_Camera_Mode" ExtraInfo="FreeModeX" ExtraInfoType="String" />
+        </Actions>
+      </UserProps>
+    </Trigger>
+  </Triggers>
+</Logic>

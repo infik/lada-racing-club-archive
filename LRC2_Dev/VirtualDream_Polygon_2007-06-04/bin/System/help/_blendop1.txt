@@ -1,0 +1,2 @@
+The result is the destination subtracted from to the source. 
+Result = Source - Destination

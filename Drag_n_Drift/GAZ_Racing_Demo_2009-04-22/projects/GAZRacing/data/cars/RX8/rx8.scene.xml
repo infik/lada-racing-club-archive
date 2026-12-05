@@ -1,0 +1,298 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Node Name="Scene Root" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1" MaterialGroup="rx8.materials.xml">
+  <Childs>
+    <Node Name="Car" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+      <Childs>
+        <Node Name="Brake_RL" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="-0.778569, -0.340133, -1.30426" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/Brake_RL.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="Brake_FL" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="-0.778569, -0.340133, 1.39105" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/Brake_FL.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="Brake_FR" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="0.777663, -0.337905, 1.38667" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/Brake_FR.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="Brake_RR" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="0.77399, -0.340133, -1.30426" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/Brake_RR.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="light_gabarit_off" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.04308e-07, 0.063058, -0.00265241" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/light_gabarit_off.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="light_stop_off" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.04308e-07, 0.063058, -0.00265241" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/light_stop_off.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="light_turn_left_off" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.04308e-07, 0.063058, -0.00265241" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/light_turn_left_off.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="light_turn_right_off" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.04308e-07, 0.063058, -0.00265241" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/light_turn_right_off.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="light_gabarit_on" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.04308e-07, 0.063058, -0.00265241" Activated="0">
+          <SceneObjects>
+            <Surface Geometry="geometry/light_gabarit_on.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="light_stop_on" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.04308e-07, 0.063058, -0.00265241" Activated="0">
+          <SceneObjects>
+            <Surface Geometry="geometry/light_stop_on.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="light_turn_left_on" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.04308e-07, 0.063058, -0.00265241" Activated="0">
+          <SceneObjects>
+            <Surface Geometry="geometry/light_turn_left_on.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="light_turn_right_on" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.04308e-07, 0.063058, -0.00265241" Activated="0">
+          <SceneObjects>
+            <Surface Geometry="geometry/light_turn_right_on.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="light_back_off" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.04308e-07, 0.063058, -0.00265241" Activated="1">
+          <SceneObjects>
+            <Surface Geometry="geometry/light_back_off.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="light_back_on" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.04308e-07, 0.063058, -0.00265241" Activated="0">
+          <SceneObjects>
+            <Surface Geometry="geometry/light_back_on.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+              <Submesh SubmeshID="0" Material="RX8:body" />
+            </Surface>
+          </SceneObjects>
+        </Node>
+        <Node Name="Body" X_Axis="-0, 0, 1" Y_Axis="-0, 1, 0" Z_Axis="-1, 0, 0" Position="-0, 0.0630579, 0" Activated="1">
+          <Childs>
+            <Node Name="Body" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-0.00265145, 1.19209e-007, -1.04308e-007" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Body.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:paint" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Chrome" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-0.00265145, 1.19209e-007, -1.04308e-007" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Chrome.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:metal" />
+                  <Submesh SubmeshID="1" Material="RX8:metal" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Glass" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-0.00265145, 1.19209e-007, -1.04308e-007" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Glass.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:glass" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="HightReflective_Black" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-0.00265145, 1.19209e-007, -1.04308e-007" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/HightReflective_Black.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:body" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Lights" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-0.00265145, 1.19209e-007, -1.04308e-007" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Lights.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:body" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Mirror" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-0.00265145, 1.19209e-007, -1.04308e-007" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Mirror.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:metal" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Nomera" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-0.00265145, 1.19209e-007, -1.04308e-007" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Nomera.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:body" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Plastic" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-0.00265145, 1.19209e-007, -1.04308e-007" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Plastic.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:body" />
+                  <Submesh SubmeshID="1" Material="RX8:body" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Salon" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-0.00265145, 1.19209e-007, -1.04308e-007" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Salon.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:body" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Windows" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-0.00265145, 1.19209e-007, -1.04308e-007" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Windows.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:glass" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Windshield" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="-0.00265145, 1.19209e-007, -1.04308e-007" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Windshield.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:glass" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+          </Childs>
+        </Node>
+        <Node Name="Wheel_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.778569, -0.340132, 1.39105" Activated="1">
+          <Childs>
+            <Node Name="Wheel_Rim" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="-0, -5.96046e-08, 2.38419e-07" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Wheel_Rim.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:metal" />
+                  <Submesh SubmeshID="1" Material="RX8:metal" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Wheel_Brake" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="-0, -5.96046e-08, 2.38419e-07" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Wheel_Brake.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:body" />
+                  <Submesh SubmeshID="1" Material="RX8:body" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Tyre" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="-0, -5.96046e-08, 2.38419e-07" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Tyre.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:Tyre" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+          </Childs>
+        </Node>
+        <Node Name="Wheel_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.778569, -0.340132, -1.30426" Activated="1">
+          <Childs>
+            <Node Name="Wheel_Rim" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="-0, -5.96046e-08, 2.38419e-07" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Wheel_Rim.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:metal" />
+                  <Submesh SubmeshID="1" Material="RX8:metal" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Wheel_Brake" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="-0, -5.96046e-08, 2.38419e-07" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Wheel_Brake.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:body" />
+                  <Submesh SubmeshID="1" Material="RX8:body" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Tyre" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="-0, -5.96046e-08, 2.38419e-07" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Tyre.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:Tyre" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+          </Childs>
+        </Node>
+        <Node Name="Wheel_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.773987, -0.340133, -1.30426" Activated="1">
+          <Childs>
+            <Node Name="Wheel_Rim" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.19209e-07, -1.3113e-06, 4.29153e-06" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Wheel_Rim.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:metal" />
+                  <Submesh SubmeshID="1" Material="RX8:metal" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Wheel_Brake" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="1.19209e-07, -1.3113e-06, 4.29153e-06" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Wheel_Brake.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:body" />
+                  <Submesh SubmeshID="1" Material="RX8:body" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Tyre" X_Axis="-0, -1.74846e-07, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 1.74846e-07" Position="2.98023e-06, 0, 0" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Tyre.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:Tyre" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+          </Childs>
+        </Node>
+        <Node Name="Wheel_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.773988, -0.337905, 1.38667" Activated="1">
+          <Childs>
+            <Node Name="Wheel_Rim" X_Axis="-0, -6.99382e-07, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 6.99382e-07" Position="-1.43051e-06, -0.00222903, 0.00438333" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Wheel_Rim.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:metal" />
+                  <Submesh SubmeshID="1" Material="RX8:metal" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Wheel_Brake" X_Axis="-0, 0, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 0" Position="-1.43051e-06, -0.00222909, 0.00438333" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Wheel_Brake.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:body" />
+                  <Submesh SubmeshID="1" Material="RX8:body" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+            <Node Name="Tyre" X_Axis="-0, -1.74846e-07, 1" Y_Axis="-1, 0, 0" Z_Axis="-0, 1, 1.74846e-07" Position="0.00367486, 0, 2.38419e-07" Activated="1">
+              <SceneObjects>
+                <Surface Geometry="geometry/Tyre.mesh" ShadowCaster="1" ShadowReciever="1" Static="0">
+                  <Submesh SubmeshID="0" Material="RX8:Tyre" />
+                </Surface>
+              </SceneObjects>
+            </Node>
+          </Childs>
+        </Node>
+      </Childs>
+    </Node>
+  </Childs>
+</Node>

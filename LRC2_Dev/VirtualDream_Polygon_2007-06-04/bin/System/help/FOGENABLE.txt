@@ -1,0 +1,1 @@
+TRUE to enable fog blending. The default value is FALSE. For more information about using fog blending, see Fog.

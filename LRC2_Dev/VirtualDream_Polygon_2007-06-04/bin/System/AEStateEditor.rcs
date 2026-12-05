@@ -1,0 +1,169 @@
+// VD Window Resource Script
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"State Editor";
+	pos 	0,0,338,565;
+	closeicon;
+	caption;
+	border;
+	center;
+	makewindow;
+}
+
+window
+{
+	class	"button";
+	title 	"Track File";
+	pos		2,0,80,22;
+	id		RID_AESE_SET_TRACK_FILE;
+	border;
+}
+window { class "edit"; title "file not set"; offsetbysize 1,0; offset 2,0;winsize 248,22; border; id RID_AESE_EDIT_TRACK_FILE;}
+window { class "text"; title "Affected Bones"; pos 2,28,100,22;}
+window { class "text"; title "0"; offsetbysize 1,0;offset 2,0; id RID_AE_BONES_NUM;}
+window
+{
+	class	"droplist";
+	title	"";
+	pos 	2,52,330,22;
+	id		RID_AE_BONES_LIST;
+	border;
+	invborder;
+}
+
+window
+{
+	class	"button";
+	title 	"Import";
+	offsetbysize 0,1;
+	offset 0,4;
+	winsize 164,22;
+	id		RID_AE_STATE_RENAME;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	"Delete";
+	offsetbysize 1,0;
+	offset 2,0;
+	id		RID_AE_STATE_ADD;
+	border;
+}
+
+window { class "text"; title "Frames"; offsetbysize 0,1; xpos 2;offset 0,4; winsize 50,22;}
+window { class "edit"; title "0"; offsetbysize 1,0; offset 5,0; winsize 90,22; border; id RID_AESE_EDIT_FRAME0;digital;}
+window { class "edit"; title "1"; offsetbysize 1,0; offset 4,0; border; id RID_AESE_EDIT_FRAME1;digital;}
+window { class	"checkbox"; title "Loop"; offsetbysize 1,0; offset 2,0;id	RID_AESE_EDIT_LOOP;}
+
+window { class "text"; title "FPS"; offsetbysize 0,1; xpos 2;offset 0,4; winsize 30,22;}
+window { class "edit"; title "25"; offsetbysize 1,0; xpos 56; winsize 90,22; border; id RID_AESE_EDIT_FPS;digital;}
+window { class "text"; title "Priority"; offsetbysize 1,0; offset 8,0; winsize 50,22;}
+window { class "edit"; title ""; offsetbysize 1,0; offset 2,0; winsize 40,22;border; id RID_AESE_EDIT_PRIORITY;digital;}
+
+window { class "text"; title "Events"; offsetbysize 0,1; xpos 2;offset 0,4; winsize 30,22;}
+
+window
+{
+	class	"list";
+	title	"list";
+	offsetbysize 0,1;
+	xpos 2;
+	winsize 330,80;
+	id		RID_AESE_EVENTSLIST;
+	border;
+	invborder;
+}
+
+window { class	"text"; title "Name"; offsetbysize 0,1;	offset 0,2;	winsize 40,22; }
+window { class	"edit"; title "Name"; offsetbysize 1,0;	offset 2,0;	winsize 180,22; border; id RID_AESE_EVENTNAME;}
+window { class	"text"; title "Frame"; offsetbysize 1,0; offset 4,0;winsize 40,22;}
+window { class	"edit"; title ""; offsetbysize 1,0;	offset 2,0;	winsize 60,22; border; id RID_AESE_EVENTFRAME;digital;}
+
+window
+{
+	class	"button";
+	title 	"New";
+	offsetbysize 0,1;
+	offset 0,4;
+	xpos 2;
+	winsize 164,22;
+	id		RID_AESE_EVENTSADD;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	"Delete";
+	offsetbysize 1,0;
+	offset 2,0;
+	id		RID_AESE_EVENTSDEL;
+	border;
+}
+
+window { class	"text"; title "Links"; offsetbysize 0,1; offset 0,2; winsize 40,22; xpos 2;}
+window
+{
+	class	"list";
+	title	"list";
+	offsetbysize 0,1;
+	xpos 2;
+	winsize 330,80;
+	id		RID_AESE_LINKSLIST;
+	border;
+	invborder;
+}
+
+window
+{
+	class	"droplist";
+	offsetbysize 0,1;
+	offset 0,4;
+	xpos 2;
+	winsize 330,22;
+	id		RID_AESE_STATESLIST;
+	border;
+}
+
+window
+{
+	class	"droplist";
+	offsetbysize 0,1;
+	offset 0,2;
+	xpos 2;
+	winsize 330,22;
+	id		RID_AESE_JUMPCONDITIONLIST;
+	border;
+}
+
+
+window
+{
+	class	"button";
+	title 	"Set Link";
+	offsetbysize 0,1;
+	offset 0,4;
+	xpos 2;
+	winsize 164,22;
+	id		RID_AESE_SETLINK;
+	border;
+}
+
+window
+{
+	class	"button";
+	title 	"Delete Link";
+	offsetbysize 1,0;
+	offset 2,0;
+	id		RID_AESE_DELLINK;
+	border;
+}
+
+window { class	"text"; title "Default Link [goto after end if not looped] "; offsetbysize 0,1; offset 0,2; xpos 2; winsize 330,22;}
+window { class	"droplist"; offsetbysize 0,1; offset 0,2; xpos 2; winsize 330,22;id RID_AESE_DEFAULTLINK; border;}

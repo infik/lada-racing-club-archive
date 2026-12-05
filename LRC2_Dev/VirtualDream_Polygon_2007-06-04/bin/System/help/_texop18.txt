@@ -1,0 +1,1 @@
+Modulate the color of the second argument, using the alpha of the first argument; then add the result to argument one. This operation is supported only for color operations (D3DTSS_COLOROP).  S = Arg1rgb + Arg1a*Arg2rgb

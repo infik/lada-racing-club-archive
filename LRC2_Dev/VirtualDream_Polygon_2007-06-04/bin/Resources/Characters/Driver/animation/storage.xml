@@ -1,0 +1,8 @@
+<Storage default_blend="0.3">
+	<Animations>
+		<DriveIdle/>
+		<DriveLeft looped="false"/>
+		<DriveRight looped="false"/>
+		<DriveChangeGear looped="false"/>
+ 	</Animations>
+</Storage>

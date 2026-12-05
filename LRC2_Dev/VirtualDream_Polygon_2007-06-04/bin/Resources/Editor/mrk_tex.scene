@@ -1,0 +1,37 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 90000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 14.751385,54.584557,-78.990036,14.847506,54.185947,-78.077965,20.049704,32.612644,11.170105,14.751385,54.584557,-78.990036,0.410000,0.105000,0.000000,39.885540;
+}
+
+group "Scene Root" 
+{
+	uid 42 25279612
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -0.100000,-0.100000,-0.100000,0.100000,0.100000,0.100000
+	dwflags 1
+	plvl 512
+	child gobj "newMarker" 
+{
+	uid 43 87017380
+	dwflags 5697
+	tech "copyfz"
+	mesh_lods 1
+	"resources\editor\mrk_tex.g" 0 0.000000
+	coords -0.133213,-0.700752,0.015274,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+}
+
+}
+

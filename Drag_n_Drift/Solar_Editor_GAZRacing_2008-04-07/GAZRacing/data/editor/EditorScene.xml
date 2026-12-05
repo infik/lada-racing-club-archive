@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Node Name="Root" Activated="1" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0">
+  <Childs>
+    <Node Name="CarMount" Activated="1" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.0, 3.0, 0.0" />
+    <Node ref="\loc\DriftLines\DriftLines_lod1.scene.xml"/>
+  </Childs>
+</Node>

@@ -1,0 +1,20 @@
+<Types>
+  <Type TypeName="PaperBox1" Class="PhysEntity" UpdateStep="10.0">
+    <Controller Type="PhysObj" GroupID="Dynamic" MaskID="EnemyMask" SkinWidth="0.01" Mass="50">
+      <Geometry Type="Box" Size="1.0 1.0 1.0" />
+    </Controller>
+    <Mesh Scene="resources/DynamicObjects/DynamicBox1.scene" solid="1" />
+  </Type>
+  <Type TypeName="PaperBox2" Class="PhysEntity" UpdateStep="10.0">
+    <Controller Type="PhysObj" GroupID="Dynamic" MaskID="EnemyMask" SkinWidth="0.01" Mass="50">
+      <Geometry Type="Box" Size="1.0 1.0 1.0" />
+    </Controller>
+    <Mesh Scene="resources/DynamicObjects/DynamicBox2.scene" solid="1" />
+  </Type>
+  <Type TypeName="Cone1" Class="PhysEntity" UpdateStep="10.0" Enabled="1">
+    <Controller Type="PhysObj" GroupID="Dynamic" MaskID="EnemyMask" SkinWidth="0.01" Mass="10">
+      <Geometry Type="Box" Size="0.4 0.60 0.4" />
+    </Controller>
+    <Mesh Scene="resources/DynamicObjects/Cone1.scene" solid="1" />
+  </Type>
+</Types>

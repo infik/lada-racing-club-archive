@@ -1,0 +1,512 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 60000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 248.146790,18.981014,65.433662,215.449234,1.227519,53.089256,215.449234,1.227519,53.089256,248.146790,18.981014,65.433662,0.470000,-77.330009,0.000000,39.200779;
+}
+
+group "Scene Root" 
+{
+	uid 48 23438608
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -751.853210,-1000.000000,-934.566406,1248.146729,1000.000061,1065.433716
+	dwflags 1
+	plvl 512
+	lodgroup 1
+	child light "VDLight" 
+{
+	uid 49 24096048
+	dwflags 1
+	coords 0.000000,0.000000,0.000000,0.956358,3.141594,3.141594
+	type 2
+	diffuse 1.000000,1.000000,1.000000
+	ambient 0.100000,0.100000,0.100000
+	specular 0.000000,0.000000,0.000000
+	range 100.000000
+	falloff 1.000000
+	attenuation 0.000000,0.200000,0.000000
+	cone 10.000000,30.000000
+}
+
+	child gobj "Box01" 
+{
+	uid 50 24097744
+	dwflags 536876097
+	tech "copyf"
+	mesh_lods 1
+	"resources\skybox.g" 0 0.000000
+	coords 248.146790,0.000000,65.433662,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_sky"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+	child group "LEVEL" 
+{
+	uid 58 24106680
+	coords 127.467285,3.728568,40.798931,0.000000,0.000000,0.000000
+	obbdata -148.446732,-3.833635,-68.826157,148.446716,3.833635,68.826157
+	dwflags 0
+	plvl 500
+	attr "name" "LEVEL"
+	attr "parent" "Scene Root"
+	attr "dwNode" "504343040"
+	attr "dwParent" "74390736"
+	attr "group" "1"
+	child gobj "Box2" 
+{
+	uid 59 24141904
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\ploshadka.g" 0 0.000000
+	coords 67.064301,-2.833635,-16.886856,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Box1" 
+{
+	uid 78 71902792
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\ploshadka.g" 1 0.000000
+	coords -20.878922,-2.833635,-16.886856,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Bordur" 
+{
+	uid 79 71905624
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\ploshadka.g" 2 0.000000
+	coords -12.048508,-3.523296,9.215271,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wall" 
+{
+	uid 80 71734320
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\ploshadka.g" 3 0.000000
+	coords -110.936996,-1.071101,21.154953,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "ROAD2" 
+{
+	uid 81 71737360
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\ploshadka.g" 14 0.000000
+	coords 137.383514,-3.673246,-27.954601,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "ROAD" 
+{
+	uid 82 71740760
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\ploshadka.g" 15 0.000000
+	coords -80.924850,-3.728529,67.555801,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child locator "StartPosition" 
+{
+	uid 83 71744216
+	coords 127.000000,0.841762,27.570923,0.000000,0.000000,0.000000
+	dwflags 0
+	plvl 512
+}
+
+	child group "DriftFlag" 
+{
+	uid 84 71745344
+	coords 109.079193,2.560451,37.498295,0.000000,1.570796,0.000000
+	obbdata -0.099998,-2.544594,-2.149834,0.099998,2.544592,2.149834
+	dwflags 2
+	plvl 500
+	attr "name" "DFlag"
+	attr "parent" "Scene Root"
+	attr "dwNode" "251808384"
+	attr "dwParent" "53966544"
+	attr "group" "1"
+	child gobj "Cylinder02" 
+{
+	uid 85 71746488
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\drift.g" 1 0.000000
+	coords -2.049835,-2.544594,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (0.50, 0.50, 0.50)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Cylinder01" 
+{
+	uid 90 71931472
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\drift.g" 2 0.000000
+	coords 2.049835,-2.544594,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (0.50, 0.50, 0.50)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Plane01" 
+{
+	uid 91 71921184
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\drift.g" 0 0.000000
+	coords -0.009639,1.415307,-0.016479,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "DoubleSide"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "BigLapFlag" 
+{
+	uid 92 71934136
+	coords 250.182007,2.560451,101.025276,0.000000,4.712389,0.000000
+	obbdata -0.100006,-2.544594,-2.149834,0.100006,2.544592,2.149834
+	dwflags 2
+	plvl 500
+	attr "name" "DFlag"
+	attr "parent" "Scene Root"
+	attr "dwNode" "251808384"
+	attr "dwParent" "53966544"
+	attr "group" "1"
+	child gobj "Plane01" 
+{
+	uid 93 71935808
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\biglap.g" 0 0.000000
+	coords -0.009646,1.415307,-0.016479,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "DoubleSide"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Cylinder02" 
+{
+	uid 98 71983584
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\biglap.g" 1 0.000000
+	coords -2.049838,-2.544594,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (0.51, 0.51, 0.51)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Cylinder01" 
+{
+	uid 99 71972072
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\biglap.g" 2 0.000000
+	coords 2.049833,-2.544594,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (0.51, 0.50, 0.50)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "RoundZigZagFlag" 
+{
+	uid 100 71987208
+	coords 215.039078,2.560000,65.599998,0.000000,4.712389,0.000000
+	obbdata -0.100006,-2.544594,-2.149837,0.100006,2.544592,2.149834
+	dwflags 2
+	plvl 500
+	attr "name" "DFlag"
+	attr "parent" "Scene Root"
+	attr "dwNode" "251808384"
+	attr "dwParent" "53966544"
+	attr "group" "1"
+	child gobj "Plane01" 
+{
+	uid 101 71988352
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\rzigzag.g" 0 0.000000
+	coords -0.009646,1.415307,-0.016479,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "DoubleSide"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Cylinder02" 
+{
+	uid 106 72024200
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\rzigzag.g" 1 0.000000
+	coords -2.049838,-2.544594,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (0.50, 0.50, 0.50)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Cylinder01" 
+{
+	uid 107 72036336
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\rzigzag.g" 2 0.000000
+	coords 2.049833,-2.544594,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (0.50, 0.50, 0.50)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "ZigZagFlag" 
+{
+	uid 108 72039568
+	coords 215.501373,2.560000,53.060768,0.000000,4.712389,0.000000
+	obbdata -0.100006,-2.544594,-2.149834,0.100006,2.544592,2.149834
+	dwflags 2
+	plvl 500
+	attr "name" "DFlag"
+	attr "parent" "Scene Root"
+	attr "dwNode" "251808384"
+	attr "dwParent" "53966544"
+	attr "group" "1"
+	child gobj "Plane01" 
+{
+	uid 109 72040712
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\zigzag.g" 0 0.000000
+	coords -0.009638,1.415307,-0.016479,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "DoubleSide"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Cylinder02" 
+{
+	uid 114 72076488
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\zigzag.g" 1 0.000000
+	coords -2.049834,-2.544594,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (0.50, 0.50, 0.50)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Cylinder01" 
+{
+	uid 115 72089608
+	dwflags 5187
+	tech "model"
+	mesh_lods 1
+	"resources\phisicstest\zigzag.g" 2 0.000000
+	coords 2.049837,-2.544594,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (0.50, 0.50, 0.50)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+}

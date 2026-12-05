@@ -1,0 +1,16 @@
+numfragment 5;
+id 1000;
+coord 109, 57;
+push;
+id 1001;
+coord 108, 137;
+push;
+id 1002;
+coord 109, 226;
+push;
+id 1007;
+coord 109, 307;
+push;
+id 1003;
+coord 110, 418;
+push;

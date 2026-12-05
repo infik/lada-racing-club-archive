@@ -1,2 +1,8 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Preserve the bytes of archived builds, including text resources.
+/LRC1/** -text
+/LRC2_Dev/** -text
+/Drag_n_Drift/** -text
+/media/** -text
+/README.md text eol=lf
+/.gitignore text eol=lf
+/.gitattributes text eol=lf

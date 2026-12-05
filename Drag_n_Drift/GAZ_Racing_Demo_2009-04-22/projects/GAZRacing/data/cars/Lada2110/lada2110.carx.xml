@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<ObjectCluster Name="Lada">
+  <VehicleCarX Name="Car" Mass="999.999939" MassTransform="1 0 0 0 1 0 0 0 1 0 -0.25 0.3" MassSpaceInertia="1750 1750 420" Group="Dynamic" Transform="1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 0.0909966 0.00828505 0.53175">
+    <Geometry>
+      <Box Name="Collision_Box147" Size="1.09988 1.32067 0.563028" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="0.013586 0.274737 -0.272146"/>
+      <Capsule Name="Collision_Capsule01" Radius="0.0661253" Height="0.596301" AxisAngle="-0.0058308 0.0429457 0.99906 -2.70827" Position="0.611737 0.240438 -0.121266"/>
+      <Capsule Name="Collision_Capsule03" Radius="0.0661253" Height="0.783455" AxisAngle="0.0763534 0.866384 -0.493506 -3.22005" Position="-0.65536 0.271384 0.741852"/>
+      <Capsule Name="Collision_Capsule04" Radius="0.0661253" Height="0.783455" AxisAngle="0.0393318 0.494568 0.868249 -2.98886" Position="0.685899 0.271384 0.741852"/>
+      <Capsule Name="Collision_Capsule05" Radius="0.403366" Height="2.86236" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="0.399374 -0.247042 0.145698"/>
+      <Capsule Name="Collision_Capsule06" Radius="0.403366" Height="2.86236" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="-0.401376 -0.247042 0.145698"/>
+      <Capsule Name="Collision_Capsule07" Radius="0.0661253" Height="0.610895" AxisAngle="-0.00321332 -0.262904 0.964817 -2.80929" Position="0.704641 0.273882 -1.09218"/>
+      <Capsule Name="Collision_Capsule08" Radius="0.0661253" Height="0.610895" AxisAngle="0.165388 0.951535 0.259285 -3.13525" Position="-0.674778 0.273882 -1.09218"/>
+      <Capsule Name="Collision_Capsule09" Radius="0.0661253" Height="0.596301" AxisAngle="0.214972 0.975719 -0.0419423 -3.1302" Position="-0.717609 0.240438 -0.121265"/>
+    </Geometry>
+    <!--Triggers>
+      <Trigger Name="Box04" AxisAngle="1.48503e-006 1.0 -3.19261e-006 -0.0274905" Position="1.01179 -0.428277 0.00542584">
+        <Geometry>
+          <Box Name="Box04" Size="0.0568572 0.624915 0.474478" AxisAngle="0.00971958 0.707073 0.707073 -3.16103" Position="-0.914272 -0.289175 -0.436562"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box56" AxisAngle="0.0 1.0 -2.23256e-007 -0.436332" Position="0.937643 -0.466292 0.497014">
+        <Geometry>
+          <Box Name="Box56" Size="0.13936 0.607787 0.162449" AxisAngle="0.15487 0.698575 0.698575 -3.44889" Position="-0.81232 0.0388787 -0.474577"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box61" AxisAngle="-1.21366e-006 -3.00204e-006 -1.0 -0.0292803" Position="0.974871 -0.449973 -0.136807">
+        <Geometry>
+          <Box Name="Box61" Size="0.107773 0.752274 0.0682913" AxisAngle="0.0103524 0.707069 0.707069 -3.12089" Position="-0.883874 -0.634411 -0.458259"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box62" AxisAngle="0.0 1.0 -2.45375e-007 -0.349066" Position="0.954524 0.292733 0.503956">
+        <Geometry>
+          <Box Name="Box62" Size="0.106361 0.61786 0.162449" AxisAngle="0.123724 0.701674 0.701674 -3.38779" Position="-0.835747 0.0485319 0.284448"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box64" AxisAngle="0.0 1.0 -2.23256e-007 -0.436332" Position="0.944568 0.850543 0.469547">
+        <Geometry>
+          <Box Name="Box64" Size="0.125424 0.343176 0.164648" AxisAngle="0.15487 0.698575 0.698575 -3.44889" Position="-0.818779 0.0124085 0.842258"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box68" AxisAngle="-0.00426754 -0.97854 -0.206013 -0.0423224" Position="0.84072 0.317394 0.00920551">
+        <Geometry>
+          <Box Name="Box68" Size="0.37011 0.64944 0.47293" AxisAngle="-0.0115604 0.707123 0.706996 -3.10614" Position="-0.759514 -0.286282 0.309109"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box70" AxisAngle="0.0 0.0 1.0 -1.26441e-007" Position="0.843966 0.882081 0.000305698">
+        <Geometry>
+          <Box Name="Box70" Size="0.37011 0.424257 0.451663" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="-0.752969 -0.305613 0.873796"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box71" AxisAngle="-1.4266e-007 1.0 -2.11449e-007 -0.377982" Position="0.847849 -0.582283 0.697527">
+        <Geometry>
+          <Box Name="Box71" Size="0.111211 0.709706 0.395478" AxisAngle="0.134031 0.700727 0.700727 -3.40807" Position="-0.683878 0.349558 -0.590568"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box76" AxisAngle="-1.23814e-007 1.0 -1.63576e-007 -0.436529" Position="0.860891 0.289077 0.691581">
+        <Geometry>
+          <Box Name="Box76" Size="0.0935061 0.697751 0.408531" AxisAngle="0.154941 0.698568 0.698568 -3.44903" Position="-0.683531 0.344941 0.280792"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box77" AxisAngle="1.82742e-007 -2.32802e-007 1.0 -0.349066" Position="0.969459 0.720358 0.688148">
+        <Geometry>
+          <Box Name="Box77" Size="0.287443 0.134681 0.121402" AxisAngle="-0.123724 0.701674 0.701674 -3.38779" Position="-0.878463 0.217099 0.712073"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box79" AxisAngle="-1.89743e-006 -4.16759e-006 1.0 -0.0210866" Position="0.974871 0.597372 -0.136807">
+        <Geometry>
+          <Box Name="Box79" Size="0.107773 0.996975 0.0682913" AxisAngle="-0.00745531 0.707087 0.707087 -3.1565" Position="-0.883874 -0.634411 0.589087"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box87" AxisAngle="0.984808 2.17714e-007 -0.173648 -3.14159" Position="-0.808332 0.292733 0.503956">
+        <Geometry>
+          <Box Name="Box87" Size="0.106361 0.61786 0.162449" AxisAngle="-0.123724 0.701675 -0.701673 -3.38779" Position="0.871548 0.0485319 0.284448"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box88" AxisAngle="0.999768 -0.00601711 0.0207053 -3.14134" Position="-0.694528 0.443496 0.00920564">
+        <Geometry>
+          <Box Name="Box88" Size="0.370435 0.267356 0.47293" AxisAngle="-0.0188967 -0.706892 0.707069 -3.16237" Position="0.795314 -0.286282 0.435211"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box89" AxisAngle="0.999944 0.0105432 0.0 -3.14159" Position="-0.828678 0.597372 -0.136807">
+        <Geometry>
+          <Box Name="Box89" Size="0.107773 0.996975 0.0682913" AxisAngle="-0.00745537 0.707088 -0.707086 -3.12668" Position="0.919675 -0.634411 0.589087"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box90" AxisAngle="0.976296 2.5709e-007 -0.21644 -3.14159" Position="-0.798375 0.850543 0.469547">
+        <Geometry>
+          <Box Name="Box90" Size="0.125424 0.343176 0.164648" AxisAngle="-0.154871 0.698576 -0.698575 -3.44889" Position="0.85458 0.0124085 0.842258"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box91" AxisAngle="1.0 0.0 0.0 -3.14159" Position="-0.697773 0.882081 0.000305833">
+        <Geometry>
+          <Box Name="Box91" Size="0.37011 0.424257 0.451663" AxisAngle="0.0 0.707107 -0.707106 -3.14159" Position="0.78877 -0.305613 0.873797"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box92" AxisAngle="0.984808 0.173648 1.28262e-007 -3.14159" Position="-0.823267 0.720358 0.688148">
+        <Geometry>
+          <Box Name="Box92" Size="0.287443 0.134681 0.121402" AxisAngle="-0.123724 0.701675 -0.701673 -2.8954" Position="0.914263 0.217099 0.712073"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box93" AxisAngle="0.976275 2.57095e-007 -0.216536 -3.14159" Position="-0.714698 0.289077 0.691581">
+        <Geometry>
+          <Box Name="Box93" Size="0.0935061 0.697751 0.408531" AxisAngle="-0.154941 0.698568 -0.698567 -3.44903" Position="0.719332 0.344941 0.280793"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box94" AxisAngle="-1.06336e-006 -3.00738e-006 1.0 -0.0292801" Position="-0.828678 -0.449974 -0.136807">
+        <Geometry>
+          <Box Name="Box94" Size="0.107773 0.752274 0.0682913" AxisAngle="-0.0103523 0.707069 0.707069 -3.1623" Position="0.919675 -0.634411 -0.458259"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box95" AxisAngle="0.999906 0.0 -0.0137449 -3.14159" Position="-0.865596 -0.62042 0.00542601">
+        <Geometry>
+          <Box Name="Box95" Size="0.0568572 0.297254 0.474478" AxisAngle="-0.00971959 0.707074 -0.707073 -3.16103" Position="0.950072 -0.289175 -0.628704"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box96" AxisAngle="0.982194 2.24733e-007 -0.187868 -3.14159" Position="-0.701656 -0.582284 0.697527">
+        <Geometry>
+          <Box Name="Box96" Size="0.111211 0.709706 0.395478" AxisAngle="-0.134031 0.700727 -0.700726 -3.40807" Position="0.719678 0.349558 -0.590568"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box97" AxisAngle="0.0 -1.0 -1.65397e-007 -0.436332" Position="-0.832999 -0.953824 0.341952">
+        <Geometry>
+          <Box Name="Box97" Size="0.156071 0.291912 0.338314" AxisAngle="-0.15487 0.698575 0.698575 -2.83429" Position="0.852507 -0.0364891 -0.962109"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box99" AxisAngle="0.976296 2.5709e-007 -0.21644 -3.14159" Position="-0.79145 -0.466292 0.497014">
+        <Geometry>
+          <Box Name="Box99" Size="0.13936 0.607787 0.162449" AxisAngle="-0.154871 0.698576 -0.698575 -3.44889" Position="0.84812 0.0388787 -0.474577"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box100" AxisAngle="0.743151 0.037362 0.66808 -0.150222" Position="0.368885 0.143563 1.05924">
+        <Geometry>
+          <Box Name="Box100" Size="0.51169 0.587544 0.121402" AxisAngle="-0.0334903 0.666147 0.745068 -3.21647" Position="-0.277888 0.587817 0.142046"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box101" AxisAngle="-0.98976 -0.00543447 -0.142639 -0.0769332" Position="0.368885 -0.578207 1.06454">
+        <Geometry>
+          <Box Name="Box101" Size="0.51169 0.77569 0.121401" AxisAngle="0.00373111 0.733504 0.679674 -3.13354" Position="-0.277939 0.593312 -0.59111"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box102" AxisAngle="0.999985 -0.00548928 0.000209056 -3.06545" Position="-0.213292 -0.578207 1.06454">
+        <Geometry>
+          <Box Name="Box102" Size="0.51169 0.77569 0.121402" AxisAngle="-0.00402647 -0.679673 0.733504 -3.13413" Position="0.304339 0.593312 -0.59111"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box103" AxisAngle="0.998735 0.0502111 -0.00280799 -3.25319" Position="-0.213292 0.143563 1.05924">
+        <Geometry>
+          <Box Name="Box103" Size="0.51169 0.587544 0.121402" AxisAngle="-0.0374528 0.744964 -0.666053 -3.07465" Position="0.304289 0.587817 0.142046"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box104" AxisAngle="0.999966 0.00192496 -0.00806595 -3.29262" Position="0.0800848 1.5425 0.554603">
+        <Geometry>
+          <Box Name="Box104" Size="0.51169 0.413024 0.121402" AxisAngle="-0.00704454 0.75842 -0.651728 -3.15025" Position="0.00995581 0.0828548 1.54335"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box106" AxisAngle="0.999966 0.00192496 -0.00806595 -3.29262" Position="-0.509177 1.49727 0.554603">
+        <Geometry>
+          <Box Name="Box106" Size="0.635119 0.390367 0.121402" AxisAngle="-0.00704454 0.75842 -0.651728 -3.15025" Position="0.599218 0.0828548 1.49812"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box110" AxisAngle="0.999965 0.00175586 -0.00812007 -3.33524" Position="0.0729622 2.03879 0.496293">
+        <Geometry>
+          <Box Name="Box110" Size="0.438238 0.524231 0.121402" AxisAngle="-0.00695067 0.772137 -0.635418 -3.15055" Position="0.0170784 0.0241013 2.04219"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box111" AxisAngle="0.999261 0.0373922 -0.00886488 -3.08025" Position="-0.274641 2.37355 0.287772">
+        <Geometry>
+          <Box Name="Box111" Size="0.624223 0.292483 0.121401" AxisAngle="0.0326999 -0.684708 0.728084 -3.18192" Position="0.364424 -0.183401 2.36159"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box112" AxisAngle="-0.623913 0.180279 0.760415 -0.0983397" Position="0.4514 2.37355 0.287772">
+        <Geometry>
+          <Box Name="Box112" Size="0.677879 0.292483 0.121402" AxisAngle="-0.020173 0.728325 0.684935 -3.20699" Position="-0.35919 -0.183401 2.36159"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box113" AxisAngle="0.963262 0.268101 -0.0157372 -3.08604" Position="-0.610436 2.26695 0.287772">
+        <Geometry>
+          <Box Name="Box113" Size="0.438238 0.292483 0.121401" AxisAngle="0.203896 -0.672005 0.711924 -3.50027" Position="0.69869 -0.183401 2.25593"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box114" AxisAngle="-0.102909 0.0582867 0.992982 -0.54656" Position="0.754768 2.26695 0.287772">
+        <Geometry>
+          <Box Name="Box114" Size="0.438238 0.292483 0.121402" AxisAngle="-0.182081 0.715044 0.67495 -3.54559" Position="-0.661029 -0.183401 2.25593"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box115" AxisAngle="0.999261 0.0373922 -0.00886488 -3.08025" Position="-0.151638 2.41994 -0.0309182">
+        <Geometry>
+          <Box Name="Box115" Size="0.438238 0.292483 0.205761" AxisAngle="0.0326999 -0.684708 0.728084 -3.18192" Position="0.240578 -0.459997 2.40542"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box116" AxisAngle="-0.623913 0.180279 0.760415 -0.0983397" Position="0.307162 2.41994 -0.0309184">
+        <Geometry>
+          <Box Name="Box116" Size="0.438238 0.292483 0.205761" AxisAngle="-0.020173 0.728325 0.684935 -3.20699" Position="-0.214109 -0.459997 2.40542"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box117" AxisAngle="-0.102909 0.0582867 0.992982 -0.54656" Position="0.756673 2.31268 -0.0309183">
+        <Geometry>
+          <Box Name="Box117" Size="0.438238 0.292483 0.205761" AxisAngle="-0.182081 0.715044 0.67495 -3.54559" Position="-0.661029 -0.459997 2.29976"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box118" AxisAngle="0.963262 0.268101 -0.0157373 -3.08604" Position="-0.607413 2.31268 -0.0309182">
+        <Geometry>
+          <Box Name="Box118" Size="0.438238 0.292483 0.205761" AxisAngle="0.203896 -0.672005 0.711924 -3.50027" Position="0.693761 -0.459997 2.29976"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box121" AxisAngle="0.999966 0.00192496 -0.00806595 -3.29262" Position="0.667544 1.49727 0.554603">
+        <Geometry>
+          <Box Name="Box121" Size="0.635119 0.390367 0.121402" AxisAngle="-0.00704454 0.75842 -0.651728 -3.15025" Position="-0.577503 0.0828548 1.49812"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box123" AxisAngle="-0.0205464 0.495315 -0.86847 -0.0954655" Position="0.993407 1.60835 0.274074">
+        <Geometry>
+          <Box Name="Box123" Size="0.125424 0.907607 0.164648" AxisAngle="0.0460169 0.707051 0.705664 -3.11641" Position="-0.89853 -0.175444 1.59974"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box124" AxisAngle="0.999873 0.0143143 0.00701154 -3.67415" Position="0.0759141 0.813629 0.834914">
+        <Geometry>
+          <Box Name="Box124" Size="1.21783 0.587544 0.121402" AxisAngle="-0.00498232 0.868262 -0.496082 -3.1125" Position="0.016316 0.355453 0.836148"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box125" AxisAngle="1.0 0.000210845 3.12344e-006 -2.52155" Position="0.0759124 -1.28462 0.856733">
+        <Geometry>
+          <Box Name="Box125" Size="1.10479 0.587544 0.121402" AxisAngle="0.000139859 -0.457672 0.889121 -3.14188" Position="0.0150772 0.374385 -1.32818"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box127" AxisAngle="0.992521 0.0857979 -0.0868344 -3.12658" Position="-0.8223 -1.61677 0.352283">
+        <Geometry>
+          <Box Name="Box127" Size="0.103147 0.596304 0.162449" AxisAngle="0.122066 -0.696491 0.707107 -3.14013" Position="0.899193 -0.0994759 -1.62506"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box128" AxisAngle="0.994143 0.0876667 -0.0631962 -3.16587" Position="-0.815243 -1.79824 0.0318524">
+        <Geometry>
+          <Box Name="Box128" Size="0.103147 0.387084 0.306323" AxisAngle="-0.106684 0.711604 -0.694433 -3.10699" Position="0.887323 -0.348004 -1.80113"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box129" AxisAngle="0.995254 0.0434381 -0.0870735 -3.13399" Position="-0.731558 -1.57943 0.53667">
+        <Geometry>
+          <Box Name="Box129" Size="0.103147 0.771213 0.162449" AxisAngle="0.0923289 -0.701393 0.70677 -3.07987" Position="0.808451 0.0849106 -1.58771"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box134" AxisAngle="0.976723 0.0743612 -0.201203 -3.71466" Position="-0.647663 -1.23977 0.713281">
+        <Geometry>
+          <Box Name="Box134" Size="0.103147 0.165101 0.377232" AxisAngle="-0.187605 0.865548 -0.464361 -3.31387" Position="0.678052 0.325962 -1.14298"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box135" AxisAngle="0.80845 0.552068 0.204034 -0.714276" Position="0.809428 -1.23977 0.713281">
+        <Geometry>
+          <Box Name="Box135" Size="0.103147 0.165101 0.377232" AxisAngle="0.0875774 0.470939 0.877808 -3.51762" Position="-0.657825 0.325963 -1.14298"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box136" AxisAngle="-0.0390241 0.894151 0.446063 -0.19507" Position="0.893324 -1.57943 0.53667">
+        <Geometry>
+          <Box Name="Box136" Size="0.103147 0.771213 0.162449" AxisAngle="0.0309869 0.709461 0.704063 -3.32643" Position="-0.788223 0.0849106 -1.58771"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box138" AxisAngle="-0.0613749 0.709998 0.701524 -0.245211" Position="0.935725 -1.62591 0.352283">
+        <Geometry>
+          <Box Name="Box138" Size="0.103147 0.623465 0.162449" AxisAngle="0.00073844 0.712434 0.701739 -3.38634" Position="-0.830624 -0.099476 -1.63419"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box139" AxisAngle="0.11163 0.581115 0.806129 -0.217915" Position="0.977008 -1.79824 0.0318523">
+        <Geometry>
+          <Box Name="Box139" Size="0.103147 0.387084 0.306323" AxisAngle="-0.0174011 0.698314 0.71558 -3.35534" Position="-0.867095 -0.348004 -1.80113"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box145" AxisAngle="0.998861 -0.0414387 -0.0236339 -3.13963" Position="-0.845406 1.60835 0.274074">
+        <Geometry>
+          <Box Name="Box145" Size="0.125424 0.907607 0.164648" AxisAngle="-0.0126032 -0.706357 0.707744 -3.04953" Position="0.932523 -0.175444 1.59974"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box146" AxisAngle="0.976296 -1.7297e-007 0.21644 -3.14159" Position="0.992561 -0.953824 0.341952">
+        <Geometry>
+          <Box Name="Box146" Size="0.156071 0.291912 0.338314" AxisAngle="0.154871 0.698576 -0.698575 -2.83429" Position="-0.830075 -0.0364891 -0.962108"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box149" AxisAngle="0.0420762 0.0428648 0.998194 -1.57093" Position="-0.150771 -2.2083 0.0785726">
+        <Geometry>
+          <Box Name="Box149" Size="0.103147 0.432933 0.204144" AxisAngle="0.55948 -0.560921 -0.610205 -2.04657" Position="0.241855 -0.351473 -2.20792"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box150" AxisAngle="0.0420762 0.0428648 0.998194 -1.57093" Position="0.30715 -2.2083 0.0785727">
+        <Geometry>
+          <Box Name="Box150" Size="0.103147 0.436725 0.204144" AxisAngle="0.55948 -0.560921 -0.610205 -2.04657" Position="-0.216066 -0.351473 -2.20792"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box151" AxisAngle="0.0420762 0.0428648 0.998194 -1.57093" Position="-0.150789 -2.19729 0.367048">
+        <Geometry>
+          <Box Name="Box151" Size="0.103147 0.432933 0.162449" AxisAngle="0.55948 -0.560921 -0.610205 -2.04657" Position="0.241855 -0.08377 -2.19868"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box152" AxisAngle="0.0420762 0.0428648 0.998194 -1.57093" Position="0.307132 -2.19729 0.367048">
+        <Geometry>
+          <Box Name="Box152" Size="0.103147 0.436725 0.162449" AxisAngle="0.55948 -0.560921 -0.610205 -2.04657" Position="-0.216066 -0.08377 -2.19868"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box153" AxisAngle="0.0420762 0.0428648 0.998194 -1.57093" Position="-0.211375 -1.94636 0.611447">
+        <Geometry>
+          <Box Name="Box153" Size="0.572845 0.522397 0.162449" AxisAngle="0.55948 -0.560921 -0.610205 -2.04657" Position="0.302441 0.160629 -1.94775"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box154" AxisAngle="0.0420762 0.0428648 0.998194 -1.57093" Position="0.354486 -1.94636 0.611447">
+        <Geometry>
+          <Box Name="Box154" Size="0.572845 0.526972 0.162449" AxisAngle="0.55948 -0.560921 -0.610205 -2.04657" Position="-0.26342 0.160629 -1.94775"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box155" AxisAngle="0.0420762 0.0428648 0.998194 -1.57093" Position="0.0755741 -1.92955 0.994131">
+        <Geometry>
+          <Box Name="Box155" Size="0.296645 1.12405 0.108889" AxisAngle="0.55948 -0.560921 -0.610205 -2.04657" Position="0.0154694 0.516629 -1.93321"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box156" AxisAngle="-0.611683 0.560135 0.558652 -2.04309" Position="-0.486522 -1.85532 0.885154">
+        <Geometry>
+          <Box Name="Box156" Size="0.410595 0.345248 0.108889" AxisAngle="-0.00121169 -0.999999 -0.000319191 -1.66036" Position="0.631745 0.353357 -1.86847"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box157" AxisAngle="0.611928 0.558519 -0.560001 -2.04387" Position="0.64223 -1.85532 0.885154">
+        <Geometry>
+          <Box Name="Box157" Size="0.410595 0.345248 0.108889" AxisAngle="0.674744 -0.000235574 0.738052 -3.1398" Position="-0.60546 0.353357 -1.86847"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box158" AxisAngle="0.999906 0.0 -0.0137449 -3.14159" Position="-0.865597 -0.278658 0.00542601">
+        <Geometry>
+          <Box Name="Box158" Size="0.0568572 0.297254 0.474478" AxisAngle="-0.00971959 0.707074 -0.707073 -3.16103" Position="0.950072 -0.289175 -0.286942"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Box159" AxisAngle="0.999768 -0.00601711 0.0207053 -3.14134" Position="-0.694527 0.104154 0.00920564">
+        <Geometry>
+          <Box Name="Box159" Size="0.370435 0.267356 0.47293" AxisAngle="-0.0188967 -0.706892 0.707069 -3.16237" Position="0.795314 -0.286282 0.095869"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Sphere01" AxisAngle="0.0 0.0 1.0 -1.26441e-007" Position="-0.440413 1.99488 0.468381">
+        <Geometry>
+          <Sphere Name="Sphere01" Radius="0.321229" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="0.53141 -0.0633689 1.98659"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Sphere04" AxisAngle="0.0 0.0 1.0 -1.26441e-007" Position="0.707136 -2.02701 0.468381">
+        <Geometry>
+          <Sphere Name="Sphere04" Radius="0.231229" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="-0.61614 -0.0633687 -2.03529"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Sphere06" AxisAngle="0.0 0.0 1.0 -1.26441e-007" Position="-0.59492 -2.02701 0.468381">
+        <Geometry>
+          <Sphere Name="Sphere06" Radius="0.231229" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="0.685917 -0.0633687 -2.03529"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Sphere07" AxisAngle="0.0 0.0 1.0 -1.26441e-007" Position="0.737135 -2.06396 0.108974">
+        <Geometry>
+          <Sphere Name="Sphere07" Radius="0.231229" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="-0.646139 -0.422776 -2.07224"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Sphere08" AxisAngle="0.0 0.0 1.0 -1.26441e-007" Position="-0.613865 -2.06396 0.108974">
+        <Geometry>
+          <Sphere Name="Sphere08" Radius="0.231229" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="0.704862 -0.422776 -2.07224"/>
+        </Geometry>
+      </Trigger>
+      <Trigger Name="Sphere09" AxisAngle="0.0 0.0 1.0 -1.26441e-007" Position="0.588262 1.99488 0.468381">
+        <Geometry>
+          <Sphere Name="Sphere09" Radius="0.321229" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="-0.497266 -0.0633689 1.98659"/>
+        </Geometry>
+      </Trigger>
+    </Triggers-->
+    <Transmission GearType="FWD" GearAuto="1" DiffBlockCoef="30.000000"/>
+    <Engine MaxTorque="170.000000" MaxTorqueRPM="4500.000000"/>
+    <Brakes MaxTorque="3000.000000" FrontBalance="0.670000" Abs="1" TC="0"/>
+    <Wheels>
+      <Front TyreType="AllSeason" Radius="0.37" Width="260" Profile="30"/>
+      <Rear TyreType="Drag" Radius="0.37" Width="260" Profile="30"/>
+    </Wheels>
+    <Suspension Ackerman="0.000000">
+      <Front SpringLen="0.160000" SpringCoef="50000.000000" Stabilizer="30000.000000" AbsorbCoef="3500.000" BaseWidth="1.480000" BaseY="-0.300000" BaseZ="1.400000" ToeIn="0.000000" ToeOut="-1.000000" Caster="4.000000"/>
+      <Rear SpringLen="0.170000" SpringCoef="30000.000000" Stabilizer="13000.000000" AbsorbCoef="2000.000" BaseWidth="1.440000" BaseY="-0.300000" BaseZ="-1.450000" ToeIn="0.000000" ToeOut="1.000000" Caster="0.000000"/>
+    </Suspension>
+    <Aero CX="0.350000" SX="2.200000" FrontDownForce="20.000000" RearDownForce="50.000000"/>
+  </VehicleCarX>
+</ObjectCluster>
+

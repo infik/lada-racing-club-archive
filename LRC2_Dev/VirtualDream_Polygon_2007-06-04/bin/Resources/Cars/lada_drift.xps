@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<Car>
+	<Settings>
+		<Colors>
+			<Body fx_diff1Color='flt3 (0.11, 0.49, 0.21)' fx_diff2Color='flt3 (0.07, 0.13, 0.64)' fx_flakeColor='flt3 (1.00, 1.00, 1.00)'/>
+			<Windows fx_Opacity='flt1 (0.45)'/>
+			<Glass fx_Opacity='flt1 (0.46)'/>
+			<Chrome fx_Reflectivity='flt1 (0.81)'/>
+		</Colors>
+		<Weight Mass='1000.000' WeightFront='65.0' WeightTop='30.000' WeightRight='50.000'/>
+		<Transmission GearType='1' GearShifting='0' DiffBlockCoef='6.000' NumGears='6' FinalDrive='5.420' GearUpRPM='7600.000' GearDownRPM='4000.000'>
+			<Ratios Rear='3.900' G1='3.458' G2='2.314' G3='1.625' G4='1.170' G5='0.910' G6='0.650'/>
+		</Transmission>
+		<Engine MaxTorque='200.000' MaxTorqueRPM='6000.000'/>
+		<Brakes MaxTorque='2500.000' FrontPercent='55.000' Abs='0' TC='0'/>
+		<Tyres>
+			<Front Type='2' Width='260' Profile='60'/>
+			<Rear Type='2' Width='260' Profile='60'/>
+		</Tyres>
+		<Suspension>
+			<Front SpringLen='0.150' SpringCoef='45000.000' Stabilizer='30001.000' AbsorbCoef='5500.000' BaseWidth='1.490' BaseY='0.000' BaseZ='1.300' ToeIn='0.000' ToeOut='1.000' Caster='5.000' Ackerman='0.000' MaxSteer='35.000' WheelRadius='0.310000'/>
+			<Rear SpringLen='0.160' SpringCoef='30000.000' Stabilizer='20001.000' AbsorbCoef='3000.000' BaseWidth='1.480' BaseY='0.000' BaseZ='-1.210' ToeIn='0.500' ToeOut='2.000' WheelRadius='0.310000'/>
+		</Suspension>
+		<Aero CX='0.350' SX='2.200' FrontDownForce='20.000' RearDownForce='40.000'/>
+	</Settings>
+</Car>

@@ -1,0 +1,31 @@
+<MaterialLibrary>
+   <Material Name="Lada2108:Default" Extends="Car:Simple">
+      <Parameters>
+        <Texture Name="DiffuseMap" Value="/cars/VAZ2108/textures/body2108.dds" />
+      </Parameters>
+   </Material>
+   <Material Name="Lada2108:BodyPaint" Extends="Car:BodyPaint">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/VAZ2108/textures/body2108.dds"/>
+         <Float3 Name="diff1Color" Value="1, 0.2, 0.2"/>
+         <Float3 Name="diff2Color" Value="1, 0, 0"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2108:Tyre" Effect="/shaders/diffuse.fx">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/tyre.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2108:Metal" Extends="Car:Chrome">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/VAZ2108/textures/body2108.dds"/>
+         <Float Name="reflectivity" Value="0.5"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2108:Lights" Extends="Car:Chrome">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/VAZ2108/textures/body2108.dds"/>
+         <Float Name="reflectivity" Value="0.3"/>
+      </Parameters>
+   </Material>
+</MaterialLibrary>

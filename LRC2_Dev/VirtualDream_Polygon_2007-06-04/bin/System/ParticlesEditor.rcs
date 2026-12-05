@@ -1,0 +1,428 @@
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Particles System Editor";
+	font	"default";
+	pos 	100,100,308,671;
+	color	120,120,120;
+	image	"DefaultBackground.t"
+	closeicon;
+	caption;
+	border;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"droplist";
+	title	"Fire";
+	pos 	2,2,298,20;
+	id		RID_PE_TYPE;
+	border;
+	makewindow;
+	item "Fire";
+	item "Smoke";
+	item "Snow";
+	item "Explosion";
+}
+
+
+window
+{
+	class	"button";
+	title	"Texture file *.t";
+	offsetbysize 0,1;
+	offset 0,2;
+	//winsize 301,20;
+	id		RID_PE_TEXTURE;
+	border;
+}
+
+window
+{
+	class	"droplist";
+	title	"technique";
+	offsetbysize 0,1;
+	offset 0,2;
+	id		RID_PE_TECHNIQUE;
+	border;
+}
+
+window
+{
+	class	"text";
+	title	"Particles Number";
+	offsetbysize 0,1; offset 0,4; xpos 26;
+	winsize 150,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_PARTICLESNUMBER;
+	border;
+}
+
+window
+{
+	class	"text";
+	title	"Particle Lifetime";
+	offsetbysize 0,1; offset 0,4; xpos 26;
+	winsize 150,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_LIFETIME;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Emission speed";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 150,20;
+	id		RID_PE_EMISSIONSPEED;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_EMISSIONSPEED_V;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Gravity";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 150,20;
+	id		RID_PE_GRAVITY;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_GRAVITY_V;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Emitter Volume X";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 150,20;
+	id		RID_PE_EMITTERVOLUMEX;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_EMITTERVOLUMEX_V;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Emitter Volume Y";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 150,20;
+	id		RID_PE_EMITTERVOLUMEY;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_EMITTERVOLUMEY_V;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Emitter Volume Z";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 150,20;
+	id		RID_PE_EMITTERVOLUMEZ;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_EMITTERVOLUMEZ_V;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Direction Randomizer";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 160,20;
+	id		RID_PE_DIRRANDOM;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_DIRRANDOM_V;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Speed Randomizer";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 160,20;
+	id		RID_PE_SPEEDRANDOM;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_SPEEDRANDOM_V;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Spin Randomizer";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 170,20;
+	id		RID_PE_SPINRANDOMDIR;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_SPINRANDOMDIR_V;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Emissions Multiplier";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 160,20;
+	id		RID_PE_EMISSIONSMULTIPLIER;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_EMISSIONSMULTIPLIER_V;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Air Resistance";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 160,20;
+	id		RID_PE_AIRRESISTANCE;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_AIRRESISTANCE_V;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Sin Phase Randomizer";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 160,20;
+	id		RID_PE_SINPHASERANDOMIZER;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0; xpos 170;
+	winsize 80,20;
+	id		RID_PE_SINPHASERANDOMIZER_V;
+	border;
+}
+
+
+
+window
+{
+	class	"checkbox";
+	title	"Loop";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 150,20;
+	id		RID_PE_LOOP;
+}
+
+
+
+
+window
+{
+	class	"checkbox";
+	title	"Render Emitter";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 150,20;
+	id		RID_PE_RENDEREMITTER;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Local Emitter Space";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 150,20;
+	id		RID_PE_LOCALEMITTERSPACE;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Allign To Emmiter Dir";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 150,20;
+	id		RID_PE_ALIGNDIR2EMITTER;
+}
+
+window
+{
+	class	"button";
+	title	"Track Editor";
+	offsetbysize 0,1;
+	offset 0,4;
+	winsize 300,20;
+	id		RID_PE_OPENTRACKEDITOR;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Texture Mapping Options";
+	offsetbysize 0,1;
+	offset 0,2;
+	id		RID_PE_MAPPINGOPTIONS;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Reinitialize";
+	offsetbysize 0,1;
+	offset 0,16;
+	id		RID_PE_REINITIALIZE;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Load Template";
+	offsetbysize 0,1;
+	offset 0,2;
+	winsize 149,20; 
+	id		RID_PE_LOADTEMPLATE;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Update Template";
+	offsetbysize 1,0;
+	offset 2,0;
+	id		RID_PE_UPDATETEMPLATE;
+	border;
+}
+
+
+
+window
+{
+	class	"droplist";
+	title	"";
+	
+	offsetbysize 0,1;
+	offset 0,2;
+	xpos 2;
+	winsize 300,20;
+	
+	id		RID_PE_LOADTEMPLATEDROPLIST;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Save As Template";
+	offsetbysize 0,1;
+	offset 0,2;
+	id		RID_PE_SAVETEMPLATE;
+	border;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 0,1;
+	offset 0,2;
+	id		RID_PE_SAVETEMPLATENAME;
+	border;
+}

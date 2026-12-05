@@ -1,0 +1,87 @@
+<Types>
+   <Type TypeName="Player" Class="Player" FSMFactory="PlayerFactory" UpdateStep="0.04" Health="900" MaxHealth="900" AnimController="resources/Characters/Serega/animation/controller.xml" SmoothTurn="1" SmoothTurnLag="0.3" AutoAimDistance="2.0" AutoAim="1" AutoAimAngle="1.56">
+      <Anims>
+         <Anim Name="Walk" Speed="1.0"/>
+         <Anim Name="RunJump" Speed="1.0"/>
+         <Anim Name="Run" Speed="1.2"/>
+         <Anim Name="StepForwardHand" Speed="1.0"/>
+         <Anim Name="ThrowSmallGanster" Speed="1.0"/>
+         <Anim Name="KickJumpRun" Speed="0.6"/>
+      </Anims>
+      <Controller Type="PhysChar" SkinWidth="0.05" SlopeLimit="0.7" StepOffset="0.06">
+         <Geometry Type="Capsule" GroupID="Player" MaskID="PlayerMask" Radius="0.35" Height="1.1" Pos="0 0 0"/>
+      </Controller>
+      <Mesh G="resources/Characters/Serega/body.g" Anim="resources/Characters/Serega/anim.ac">
+         <Settech obj="Serega1" shadow="1" Tech="model"/>
+      </Mesh>
+      <EffectController file="Resources\Characters\Serega\effect_controller.xml"/>
+      <States DefaultState="NormalMode:Walk" LogEnabled="0">
+         <State id="NormalMode:Idle" Animation="Idle"/>
+         <State id="NormalMode:Walk" Animation="Walk"/>
+         <State id="NormalMode:WalkBack" Animation="WalkBack"/>
+         <State id="NormalMode:Run" Animation="Run"/>
+         <State id="NormalMode:Item:Idle" Animation="IdleHand"/>
+         <State id="NormalMode:Item:Walk:Forward" Animation="WalkForwardClub"/>
+         <State id="NormalMode:Item:Walk:Backward" Animation="StepBackwardHand"/>
+         <State id="NormalMode:Item:Throw" Animation="ClubThrow"/>
+         <State id="NormalMode:Item:Damaged" Animation="HitedClub"/>
+         <State id="JumpMode:Walk" Animation="WalkJump"/>
+         <State id="JumpMode:WalkBack" Animation="WalkBackJump"/>
+         <State id="JumpMode:Run" Animation="RunJump"/>
+         <State id="JumpMode:Idle" Animation="IdleJump"/>
+         <State id="JumpMode:Idle:Hand" Animation="IdleJumpHand"/>
+         <State id="JumpMode:Idle:Club" Animation="IdleJumpClub"/>
+         <State id="JumpMode:Walk:Club" Animation="WalkJumpClub"/>
+         <State id="JumpMode:Walk:Hand:Forward" Animation="WalkJumpHand"/>
+         <State id="JumpMode:Walk:Hand:Backward" Animation="WalkBackJump"/>
+         <State id="ActionSelect"/>
+         <State id="Pickup:Item:Club" Animation="PickupClub"/>
+         <State id="Pickup:Item:AK" Animation="PickupAK"/>
+         <State id="Pickup:PhysObj" Animation="PickupClub"/>
+         <State id="Pickup:Item:Barrel" Animation="PickupBarrel"/>
+         <State id="ThrowEnemy:BigGanster" Animation="ThrowBigGanster" Variations="2" Damage="45"/>
+         <State id="ThrowEnemy:Ment" Animation="ThrowMent" Damage="45"/>
+         <State id="ThrowEnemy:SmallGanster" Animation="ThrowSmallGanster" Damage="45"/>
+         <State id="ThrowEnemy:SpartakFan" Animation="ThrowSpartakFan" Damage="45"/>
+         <State id="BattleMode:Idle:Hand" Animation="IdleHand"/>
+         <State id="BattleMode:Idle:Club" Animation="IdleClub"/>
+         <State id="BattleMode:Idle:AK" Animation="IdleAK"/>
+         <State id="BattleMode:Idle:Barrel" Animation="IdleBarrel"/>
+         <State id="BattleMode:Walk:Hand:Forward" Animation="StepForwardHand"/>
+         <State id="BattleMode:Walk:Hand:Backward" Animation="StepBackwardHand"/>
+         <State id="BattleMode:Walk:Club:Forward" Animation="WalkForwardClub"/>
+         <State id="BattleMode:Walk:AK:Forward" Animation="WalkForwardAK"/>
+         <State id="BattleMode:Walk:Barrel" Animation="WalkForwardBarrel"/>
+         <State id="BattleMode:Run:AK" Animation="RunForwardAK"/>
+         <State id="BattleMode:Attack:Hand:Stage1" Animation="PunchRightHigh" Damage="25" HitType="0"/>
+         <State id="BattleMode:Attack:Hand:Stage2" Animation="PunchLeftLow" Damage="25" HitType="0"/>
+         <State id="BattleMode:Attack:Hand:Stage3" Animation="PunchLeftHigh" Damage="25" HitType="0"/>
+         <State id="BattleMode:Attack:Hand:Stage4" Animation="ZidaneHit" Damage="25" HitType="0"/>
+         <State id="BattleMode:Attack:Hand:Stage5" Animation="UpperCoat" Damage="25" HitType="0"/>
+         <State id="BattleMode:Attack:Hand:Stage6" Animation="PunchRightLow" Damage="25" HitType="0"/>
+         <State id="BattleMode:Attack:Hand:Stage7" Animation="PunchLeftLow" Damage="25" HitType="0"/>
+         <State id="BattleMode:Attack:Hand:Back" Animation="PunchBack" Damage="25" HitType="1"/>
+         <State id="BattleMode:Attack:Hand:Rotate" Animation="PunchRotate" Damage="25" HitType="1"/>
+         <State id="BattleMode:Attack:Club:Stage1" Animation="ClubHitRight" Damage="75" Distance="1.5" HitType="0"/>
+         <State id="BattleMode:Throw:Club" Animation="ClubThrow" Damage="35" HitType="0"/>
+         <State id="BattleMode:Throw:AK" Animation="ClubThrow" Damage="35" HitType="0"/>
+         <State id="BattleMode:Attack:Club:Back" Animation="ClubHitBack" Damage="40" HitType="0"/>
+         <State id="BattleMode:Attack:Club:Rotate" Animation="ClubHitRotate" Damage="40" HitType="0"/>
+         <State id="BattleMode:Attack:Barrel:Throw" Aniamtion="BarrelThrow" Damage="60" HitType="0"/>
+         <State id="BattleMode:Attack:Barrel:Set" Animation="BarrelSet" Damage="10" HitType="0"/>
+         <State id="BattleMode:Attack:Leg:DoubleKick" Animation="KickLowDouble" Damage="30" Height="0.1" Distance="1.5"/>
+         <State id="BattleMode:Attack:Leg:RunJumpKick" Animation="KickJumpRun" Damage="50" Height="-0.1" Distance="1.5"/>
+         <State id="BattleMode:Attack:Leg:WalkJumpKick" Animation="KickJumpRun" Damage="50" Height="-0.3" Distance="1.5"/>
+         <State id="BattleMode:Shoot:AK1" Animation="ShootAK1" MissileType="Bullet" Dispersion="0.01"/>
+         <State id="BattleMode:Shoot:AK3" Animation="ShootAK3" MissileType="Bullet" Dispersion="0.05"/>
+         <State id="BattleMode:Damaged:HitBack" Animation="HitedBack"/>
+         <State id="BattleMode:Damaged:HitForward" Animation="HitedForward"/>
+         <State id="BattleMode:Damaged:HitLeft" Animation="HitedLeft"/>
+         <State id="BattleMode:Damaged:HitRight" Animation="HitedRight"/>
+         <State id="BattleMode:Damaged:Club" Animation="HitedClub"/>
+         <State id="BattleMode:Damaged:AK" Animation="HitedAK"/>
+         <State id="BattleMode:Damaged:Frenzy" Animation="Frenzy"/>
+         <State id="Dead" Animation="Die"/>
+      </States>
+   </Type>
+</Types>

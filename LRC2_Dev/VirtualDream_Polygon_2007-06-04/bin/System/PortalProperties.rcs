@@ -1,0 +1,63 @@
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Portal Properties";
+	font	"default";
+	pos 	100,100,308,140;
+	color	120,120,120;
+	closeicon;
+	caption;
+	border;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"text"; title "Sector 0 (Red)"; pos 	4,2,120,20;
+}
+
+window
+{
+	class	"edit"; title ""; offsetbysize 1,0; offset 4,0; id RID_PP_SECTOR0; border;
+}
+
+window
+{
+	class	"text"; title "Sector 1 (Green)"; offsetbysize 0,1; offset 0,2; xpos 4; winsize 120,20;
+}
+
+window
+{
+	class	"edit"; title ""; offsetbysize 1,0; offset 4,0; id RID_PP_SECTOR1; border; winsize 120,20;
+}
+
+
+window
+{
+	class	"text"; title "XSize"; offsetbysize 0,1; offset 0,2; xpos 4; winsize 120,20;
+}
+
+window
+{
+	class	"edit"; title ""; offsetbysize 1,0; offset 4,0; id RID_PP_XSIZE; border; winsize 120,20;
+}
+
+window
+{
+	class	"text"; title "YSize"; offsetbysize 0,1; offset 0,2; xpos 4; winsize 120,20;
+}
+
+window
+{
+	class	"edit"; title ""; offsetbysize 1,0; offset 4,0; id RID_PP_YSIZE; border; winsize 120,20;
+}
+
+window
+{
+	class	"checkbox"; title "Render"; offsetbysize 0,1; offset 0,2; xpos 4; winsize 120,20; id RID_PP_RENDER;
+}

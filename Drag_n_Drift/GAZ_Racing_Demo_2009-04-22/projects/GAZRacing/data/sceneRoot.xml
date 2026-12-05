@@ -1,0 +1,13 @@
+<Node Name="Root" Activated="1">
+  <Childs>
+    <Node ref="/env/Test_env.graph.xml"/>
+
+    <Node ref="/traces.scene.xml"/>
+    <Node ref="/puddletraces.scene.xml"/>
+    <Node ref="/PrecipitationLeaves.xml"/>
+    <Node ref="/Particles/ParticleSystem.xml"/>
+<!--
+    <Node ref="/leavesSystem.scene.xml"/>
+-->
+  </Childs>
+</Node>

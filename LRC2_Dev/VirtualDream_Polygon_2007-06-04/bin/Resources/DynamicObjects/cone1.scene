@@ -1,0 +1,46 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 60000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera -0.007991,0.442197,0.524933,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,-0.007991,0.442197,0.524933,0.700000,-9.440001,0.000000,0.686409;
+}
+
+group "Scene Root" 
+{
+	uid 41 23438608
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -0.157872,-0.260657,-0.157872,0.157872,0.260657,0.157872
+	dwflags 1
+	plvl 512
+	lodgroup 1
+	child gobj "Konus_104" 
+{
+	uid 42 23901840
+	dwflags 5697
+	tech "model"
+	mesh_lods 1
+	"resources\dynamicobjects\konus1.g" 0 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "DoubleSide"
+	xshader_attr "bones" "0"
+}
+
+}
+

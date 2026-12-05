@@ -1,0 +1,1 @@
+Multiply the components of the arguments. S = Arg1 * Arg2

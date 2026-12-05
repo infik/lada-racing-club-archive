@@ -1,0 +1,152 @@
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Level Octree Tool";
+	font	"default";
+	pos 	100,100,308,260;
+	color	120,120,120;
+	image	"DefaultBackground.t"
+	closeicon;
+	caption;
+	border;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"text";
+	title	"none";
+	pos 	2,2,302,20;
+	id		RID_OT_FILENAME;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Build";
+	offsetbysize 0,1;
+	offset 0,2;
+	winsize 301,20;
+	id		RID_OT_BUILD;
+	border;
+}
+
+/*window
+{
+	class	"button";
+	title	"Save";
+	offsetbysize 1,0;
+	offset 1,0;
+	id		RID_OT_SAVE;
+	border;
+}*/
+
+window
+{
+	class	"button";
+	title	"Load";
+	offsetbysize 0,1;
+	offset 0,2;
+	xpos 2;
+	winsize 150,20;
+	id		RID_OT_LOAD;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Assign to Level";
+	offsetbysize 1,0;
+	offset 1,0;
+	id		RID_OT_SETFORLEVEL;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Node Triangles Limit";
+	offsetbysize 0,1; offset 0,4; xpos 2;
+	winsize 160,20;
+	id		RID_OT_TRIANGLES_LIMIT;
+}
+
+window
+{
+	class	"edit";
+	title	"200";
+	offsetbysize 1,0; offset 4,0;
+	winsize 80,20;
+	id		RID_OT_TRIANGLES_LIMIT_VALUE;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Tree Depth Limit";
+	offsetbysize 0,1; offset 0,2; xpos 2;
+	winsize 160,20;
+	id		RID_OT_DEPTH_LIMIT;
+}
+
+window
+{
+	class	"edit";
+	title	"8";
+	offsetbysize 1,0; offset 4,0;
+	winsize 80,20;
+	id		RID_OT_DEPTH_LIMIT_VALUE;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Render";
+	offsetbysize 0,1; offset 0,2; xpos 2;
+	winsize 140,20;
+	id		RID_OT_RENDER;
+}
+
+
+/*
+window
+{
+	class	"button";
+	title	"Default State";
+	pos		1,24,150,20;
+	border;
+	id RID_BP_DEFSTATE;
+}
+
+window
+{
+	class	"button";
+	title	"Link to Object";
+	offsetbysize 1,0;
+	//pos		0,22,302,60;
+	border;
+	id RID_BP_LINK;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Render";
+	offsetbysize 0,1;
+	offset 0,2;
+	xpos 2;
+	//pos		0,22,302,60;
+	//border;
+	id RID_BP_RENDER;
+}
+*/
+

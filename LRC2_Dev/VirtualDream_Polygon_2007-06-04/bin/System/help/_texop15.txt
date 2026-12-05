@@ -1,0 +1,1 @@
+Linearly blend a texture stage that uses a premultiplied alpha. S = Arg1+Arg2*(1-Alpha)

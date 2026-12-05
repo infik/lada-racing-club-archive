@@ -1,0 +1,712 @@
+<Node Name="Scene Root" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="0">
+    <Childs>
+        <Node Name="static" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-18.4174, 400.548, -1006.1" Activated="0">
+            <Childs>
+                <Node Name="Car_VertexPaint" X_Axis="1, 0, -3.01992e-007" Y_Axis="0, 1, 0" Z_Axis="3.01992e-007, 0, 1" Position="14.9173, -174.744, 52.205" Activated="1">
+                    <Childs>
+                        <Node Name="Body" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000220537, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Body.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="body11" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000724792, 0.34082, -223.567" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/body11.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/gray.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                                <Surface Geometry="geometry/body11.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/gray.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Brake_fl" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="84.1038, -41.7091, -146.754" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Brake_fl.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Brake_fr" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-83.9288, -41.7091, -146.753" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Brake_fr.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Brake_rl" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="84.1049, -41.7091, 136.093" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Brake_rl.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Brake_rr" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-83.9278, -41.7091, 136.095" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Brake_rr.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Chrome" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000220537, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Chrome.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Dno" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.193302, -24.5817, -1.77869" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Dno.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Fari" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000220537, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Fari.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Fog" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000220537, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Fog.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim03" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-83.9288, -41.7091, -146.753" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim03.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="light_back_off" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000216722, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/light_back_off.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="light_back_on" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000216722, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/light_back_on.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="light_gabarit_off" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000216722, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/light_gabarit_off.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="light_gabarit_on" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000216722, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/light_gabarit_on.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="light_stop_off" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000216722, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/light_stop_off.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="light_stop_on" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000216722, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/light_stop_on.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="light_turn_left_off" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000216722, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/light_turn_left_off.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="light_turn_left_on" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000216722, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/light_turn_left_on.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="light_turn_right_off" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000216722, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/light_turn_right_off.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="light_turn_right_on" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000216722, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/light_turn_right_on.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Mirror" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000220537, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Mirror.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Salon" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000220537, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Salon.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tuning" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000220537, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tuning.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Weel_Brake" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-83.9288, -41.7091, -146.753" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Weel_Brake.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Weel_Brake" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="84.1038, -41.7091, -146.754" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Weel_Brake.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Weel_Brake" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="84.1049, -41.7091, 136.093" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Weel_Brake.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Weel_Brake" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-83.9278, -41.7091, 136.095" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Weel_Brake.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="84.1038, -41.7091, -146.754" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                                <Surface Geometry="geometry/Wheel_Rim.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                                <Surface Geometry="geometry/Wheel_Rim.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim01" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="84.1049, -41.7091, 136.093" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim01.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                                <Surface Geometry="geometry/Wheel_Rim01.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                                <Surface Geometry="geometry/Wheel_Rim01.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim02" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-83.9278, -41.7091, 136.095" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim02.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                                <Surface Geometry="geometry/Wheel_Rim02.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                                <Surface Geometry="geometry/Wheel_Rim02.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Windows" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000220537, -2.20337, 2.94067" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Windows.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre11" X_Axis="-1.62921e-007, 1, 0" Y_Axis="-1, -1.62921e-007, 0" Z_Axis="0, 0, 1" Position="-84.8905, -41.5253, 136.07" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre11.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/tyre.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre11.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/tyre.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre07" X_Axis="-1.62921e-007, 1, 0" Y_Axis="-1, -1.62921e-007, 0" Z_Axis="0, 0, 1" Position="-84.8915, -41.5253, -146.778" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre07.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/tyre.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre07.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/tyre.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre13" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="85.0685, -41.5253, -146.78" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre13.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/tyre.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre13.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/tyre.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre12" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="85.0674, -41.5253, 136.068" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre12.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/tyre.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre12.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/tyre.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Garage_Lightmap" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="205.884, -81.1343, 40.6256" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Garage_Lightmap.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters>
+                                    <Texture Name="DiffuseMap" Value="textures/Texture_Garage.dds" />
+                                </Parameters>
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Garage_Lightmap.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters>
+                                    <Texture Name="DiffuseMap" Value="textures/Texture_Garage.dds" />
+                                </Parameters>
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Garage_Lightmap.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters>
+                                    <Texture Name="DiffuseMap" Value="textures/Texture_Garage.dds" />
+                                </Parameters>
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Objects_VertexPaint" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-336.599, -109.639, -103.804" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Objects_VertexPaint.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters>
+                                    <Texture Name="DiffuseMap" Value="textures/wall.dds" />
+                                </Parameters>
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Objects_VertexPaint.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters>
+                                    <Texture Name="DiffuseMap" Value="textures/Texture.dds" />
+                                </Parameters>
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Accum" X_Axis="-1, 0, 1.50996e-007" Y_Axis="0, 1, 0" Z_Axis="-1.50996e-007, 0, -1" Position="62.7654, -181.583, -115.868" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Accum.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Accum.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Accum.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Ba4ok" X_Axis="-1, 0, -3.25841e-007" Y_Axis="0, 1, 0" Z_Axis="3.25841e-007, 0, -1" Position="74.103, -167.98, -80.8875" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Ba4ok.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Ba4ok.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Ba4ok.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Ba4ok.mesh" SubmeshID="3" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Ba4ok.mesh" SubmeshID="4" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Ba4ok.mesh" SubmeshID="5" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_ClunchPedal" X_Axis="-1, 0, 1.50996e-007" Y_Axis="0, 1, 0" Z_Axis="-1.50996e-007, 0, -1" Position="55.349, -187.871, -46.9343" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_ClunchPedal.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_ClunchPedal.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_ClunchPedal.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_ParootovodyashiyShlang" X_Axis="-1, 0, 1.50996e-007" Y_Axis="0, 1, 0" Z_Axis="-1.50996e-007, 0, -1" Position="49.9881, -223.52, -108.532" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_ParootovodyashiyShlang.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_ParootovodyashiyShlang.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_ThrottlePedal" X_Axis="-1, 0, 1.50996e-007" Y_Axis="0, 1, 0" Z_Axis="-1.50996e-007, 0, -1" Position="39.7651, -190.805, -47.2351" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_ThrottlePedal.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_ThrottlePedal.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_ThrottlePedal.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Engine_Zapravo4niyShlang" X_Axis="-1, 0, 1.50996e-007" Y_Axis="0, 1, 0" Z_Axis="-1.50996e-007, 0, -1" Position="45.6322, -187.067, -87.3638" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Engine_Zapravo4niyShlang.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Engine_Zapravo4niyShlang.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Exhaust_Catalizator" X_Axis="-1, 0, 1.50996e-007" Y_Axis="0, 1, 0" Z_Axis="-1.50996e-007, 0, -1" Position="16.9568, -220.106, -44.4851" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Exhaust_Catalizator.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/Exhaust_Catalizator.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Exhaust_Tube_1" X_Axis="-1, 0, 8.02679e-007" Y_Axis="0, 1, 0" Z_Axis="-8.02679e-007, 0, -1" Position="9.16122, -197.182, -87.7351" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Exhaust_Tube_1.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Exhaust_Tube_2" X_Axis="-1, -8.74228e-008, 3.01992e-007" Y_Axis="-8.74227e-008, 1, 8.74228e-008" Z_Axis="-3.01992e-007, 8.74228e-008, -1" Position="44.3007, -220.015, 34.8242" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Exhaust_Tube_2.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Exhaust_Tube_3" X_Axis="-1, 0, -3.25841e-007" Y_Axis="0, 1, 0" Z_Axis="3.25841e-007, 0, -1" Position="61.2977, -214.42, 111.853" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Exhaust_Tube_3.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="GearBox_KPP" X_Axis="-1, 0, 1.50996e-007" Y_Axis="0, 1, 0" Z_Axis="-1.50996e-007, 0, -1" Position="30.9336, -223.605, -48.4465" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/GearBox_KPP.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_KPP.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_KPP.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/GearBox_KPP.mesh" SubmeshID="3" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+            </Childs>
+        </Node>
+    </Childs>
+</Node>

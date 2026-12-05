@@ -1,0 +1,1111 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 60000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera -2.086276,2.902198,3.319215,1.401972,0.302873,-0.000019,1.401972,0.302873,-0.000019,-2.086276,2.902198,3.319215,0.495000,-10.234999,0.000000,5.471899;
+}
+
+group "Scene Root" 
+{
+	uid 43 23479016
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -2.294978,-0.527684,-0.958018,2.362488,1.358644,3.709141
+	dwflags 1
+	plvl 512
+	lodgroup 1
+	child group "car" 
+{
+	uid 44 23692496
+	coords 0.184230,0.509059,0.000000,0.000000,0.000000,0.000000
+	obbdata -2.479208,-1.036743,-0.958018,2.178258,0.849585,3.709141
+	dwflags 0
+	plvl 500
+	attr "name" "car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "235071536"
+	attr "dwParent" "53966464"
+	attr "group" "1"
+	child gobj "Brake_RR" 
+{
+	uid 45 23911848
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 0 0.000000
+	coords -1.400826,-0.206186,-0.746297,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Brake_FR" 
+{
+	uid 119 173763352
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 1 0.000000
+	coords 1.217742,-0.206186,-0.744652,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Brake_RL" 
+{
+	uid 120 173765832
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 2 0.000000
+	coords -1.400826,-0.206186,0.750137,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_back_off" 
+{
+	uid 121 173768312
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 3 0.000000
+	coords -0.061207,0.296560,-0.000020,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_gabarit_off" 
+{
+	uid 122 173770792
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 4 0.000000
+	coords -0.061207,0.296560,-0.000020,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_turn_right_off" 
+{
+	uid 123 173773272
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 5 0.000000
+	coords -0.061207,0.296560,-0.000020,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Brake_FL" 
+{
+	uid 124 326852944
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 7 0.000000
+	coords 1.217742,-0.206186,0.748348,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_back_on" 
+{
+	uid 125 326855424
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 8 0.000000
+	coords -0.061207,0.296560,-0.000020,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_stop_on" 
+{
+	uid 126 326857904
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 10 0.000000
+	coords -0.061207,0.296560,-0.000020,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_turn_left_on" 
+{
+	uid 127 326861280
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 11 0.000000
+	coords -0.061207,0.296560,-0.000020,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_turn_right_on" 
+{
+	uid 128 326864800
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 12 0.000000
+	coords -0.061207,0.296560,-0.000020,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child group "Wheel_RR" 
+{
+	uid 129 326868272
+	coords -1.400826,-0.206186,-0.744585,0.000000,0.000000,0.000000
+	obbdata -0.323268,-0.321498,-0.111436,0.323268,0.321498,0.111435
+	dwflags 0
+	plvl 500
+	attr "name" "Wheel_RR"
+	attr "parent" "car"
+	attr "dwNode" "251798528"
+	attr "dwParent" "235071536"
+	attr "group" "1"
+	child gobj "Tyre03" 
+{
+	uid 130 326871536
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 14 0.000000
+	coords 0.000000,0.000000,0.748445,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_Brake03" 
+{
+	uid 131 324668496
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 16 0.000000
+	coords 0.007240,0.002342,0.003511,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_Rim03" 
+{
+	uid 132 326877200
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 15 0.000000
+	coords 0.000000,0.000000,-0.001711,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "chrome"
+	xshader_attr "technique" "chrome_ps2"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "Wheel_RL" 
+{
+	uid 133 324670976
+	coords -1.400826,-0.206186,0.748426,0.000000,0.000000,0.000000
+	obbdata -0.323268,-0.321498,-0.111435,0.323268,0.321498,0.111436
+	dwflags 0
+	plvl 500
+	attr "name" "Wheel_RL"
+	attr "parent" "car"
+	attr "dwNode" "251941520"
+	attr "dwParent" "235071536"
+	attr "group" "1"
+	child gobj "Wheel_Brake01" 
+{
+	uid 134 324672120
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 17 0.000000
+	coords 0.007240,0.002342,-0.003519,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Tyre01" 
+{
+	uid 135 324675472
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 19 0.000000
+	coords 0.000000,0.000000,-0.748445,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_Rim01" 
+{
+	uid 136 324678608
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 18 0.000000
+	coords 0.000000,0.000000,0.001711,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "chrome"
+	xshader_attr "technique" "chrome_ps2"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "Wheel_FL" 
+{
+	uid 137 324681776
+	coords 1.217742,-0.206186,0.748426,0.000000,0.000000,0.000000
+	obbdata -0.323268,-0.321498,-0.111435,0.323268,0.321498,0.111436
+	dwflags 0
+	plvl 500
+	attr "name" "Wheel_FL"
+	attr "parent" "car"
+	attr "dwNode" "252144576"
+	attr "dwParent" "235071536"
+	attr "group" "1"
+	child gobj "Tyre" 
+{
+	uid 138 324683640
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 21 0.000000
+	coords 0.000000,0.000000,-0.748445,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_Brake" 
+{
+	uid 139 324686872
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 22 0.000000
+	coords 0.007240,0.002342,-0.003519,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_Rim" 
+{
+	uid 140 324690384
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 20 0.000000
+	coords 0.000000,0.000000,-0.748445,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "chrome"
+	xshader_attr "technique" "chrome_ps2"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "Wheel_FR" 
+{
+	uid 141 324693680
+	coords 1.217742,-0.206186,-0.744586,0.000000,0.000000,0.000000
+	obbdata -0.323268,-0.321498,-0.111436,0.323268,0.321498,0.111435
+	dwflags 0
+	plvl 500
+	attr "name" "Wheel_FR"
+	attr "parent" "car"
+	attr "dwNode" "252341312"
+	attr "dwParent" "235071536"
+	attr "group" "1"
+	child gobj "Wheel_Brake02" 
+{
+	uid 142 324695672
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 25 0.000000
+	coords 0.007248,0.002342,0.003511,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Tyre02" 
+{
+	uid 143 324699032
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 23 0.000000
+	coords 0.000000,0.000000,0.748445,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Wheel_Rim02" 
+{
+	uid 144 324702672
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 24 0.000000
+	coords 0.000000,0.000000,0.748445,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "chrome"
+	xshader_attr "technique" "chrome_ps2"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "body" 
+{
+	uid 145 324706096
+	coords -0.060528,0.348223,-0.000020,0.000000,0.000000,0.000000
+	obbdata -2.234450,-0.767258,-0.957998,2.234449,0.767257,0.957998
+	dwflags 0
+	plvl 500
+	attr "name" "body"
+	attr "parent" "car"
+	attr "dwNode" "252542128"
+	attr "dwParent" "235071536"
+	attr "group" "1"
+	child gobj "Fog" 
+{
+	uid 146 324708216
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 29 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "HightReflective_Black" 
+{
+	uid 147 324711704
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 31 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.10)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (0.95)"
+	attr "fx_opacity" "flt1 (0.75)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Dno" 
+{
+	uid 148 324715224
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 32 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Chrome" 
+{
+	uid 149 324718776
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 33 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Nomera" 
+{
+	uid 150 324722360
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 34 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Plastic" 
+{
+	uid 151 324725976
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 35 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Body" 
+{
+	uid 152 324729624
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 37 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Windows" 
+{
+	uid 153 324733304
+	dwflags 1073747521
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 36 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.01)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (0.55)"
+	attr "fx_opacity" "flt1 (0.75)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Windshield" 
+{
+	uid 154 325623912
+	dwflags 1073747009
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 27 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.01)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (0.55)"
+	attr "fx_opacity" "flt1 (0.75)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Glass" 
+{
+	uid 155 325626392
+	dwflags 1073747009
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 30 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (0.95)"
+	attr "fx_opacity" "flt1 (0.75)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap_alpha"
+	xshader_attr "technique" "envmap_alpha_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Mirror" 
+{
+	uid 156 324735784
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 26 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Fari" 
+{
+	uid 157 325631496
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 28 0.000000
+	coords -0.000680,-0.051663,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child particles "smoke_rl" 
+{
+	uid 158 325628872
+	coords -1.400610,-0.487565,0.780312,0.000000,0.000000,0.000000
+	dwflags 2049
+	psdwflags 232497
+	plvl 512
+	file "resources\Cars\Lada2110\fx\smoke.dds"
+	ps_number 400
+	ps_life 4.000000
+	gravity 0.100000
+	airres 0.000000
+	ps_emissionspeed 40.000000
+	ps_emismult 1
+	ps_emittervol 0.100000,0.100000,0.100000
+	spinrand 3.000000
+	speedrand 1.000000
+	sinpr 0.000000
+	framesu 1
+	framesv 1
+	direction_randomizer_x 0.000000
+	direction_randomizer_y 0.000000
+	direction_randomizer_z 0.000000
+	sizerandomizer 0.000000
+	spinstartrandom 1
+	usingtrajectory 0
+	tech "font"
+	dontfrustumprocess 0
+	objectemmitor 0
+	ps_interpolate 0.100000
+	ps_spline_track "Alpha",0.000000,0.300000,2;0.000000,0.300000,0.770000,-0.810000;1.000000,0.000000,0.720000,-0.020000;
+	ps_spline_track "Size",0.000000,2.000000,2;0.000000,0.438596,0.000000,0.000000;1.000000,2.000000,0.000000,0.000000;
+	ps_spline_track "Speed",0.000000,3.000000,1;1.000000,0.092105,0.000000,0.000000;
+	ps_spline_track "Spin",0.000000,1.000000,1;0.000000,0.166667,0.000000,0.000000;
+	ps_spline_track "Y/X Ratio",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Mass",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Force",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Red",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Green",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Blue",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+}
+
+	child locator "Camera_1" 
+{
+	uid 160 325715216
+	coords 0.583171,-0.073772,1.239556,6.248182,1.503181,0.000000
+	dwflags 0
+	plvl 512
+}
+
+	child locator "Camera_2" 
+{
+	uid 161 325635336
+	coords -0.029846,0.064911,3.698391,0.032539,3.185663,6.282454
+	dwflags 0
+	plvl 512
+}
+
+	child locator "Camera_3" 
+{
+	uid 162 325716344
+	coords 2.168010,0.129373,-0.032165,6.278194,1.550758,6.282948
+	dwflags 0
+	plvl 512
+}
+
+	child particles "smoke_fl" 
+{
+	uid 163 174287752
+	coords 1.218903,-0.487565,0.765939,0.000000,0.000000,0.000000
+	dwflags 2049
+	psdwflags 232497
+	plvl 512
+	file "resources\Cars\Lada2110\fx\smoke.dds"
+	ps_number 400
+	ps_life 4.000000
+	gravity 0.100000
+	airres 0.000000
+	ps_emissionspeed 40.000000
+	ps_emismult 1
+	ps_emittervol 0.100000,0.100000,0.100000
+	spinrand 3.000000
+	speedrand 1.000000
+	sinpr 0.000000
+	framesu 1
+	framesv 1
+	direction_randomizer_x 0.000000
+	direction_randomizer_y 0.000000
+	direction_randomizer_z 0.000000
+	sizerandomizer 0.000000
+	spinstartrandom 1
+	usingtrajectory 0
+	tech "font"
+	dontfrustumprocess 0
+	objectemmitor 0
+	ps_interpolate 0.100000
+	ps_spline_track "Alpha",0.000000,0.300000,2;0.000000,0.300000,0.610000,-0.900000;1.000000,0.000000,1.390000,-0.140000;
+	ps_spline_track "Size",0.000000,2.000000,2;0.000000,0.438596,0.000000,0.000000;1.000000,2.000000,0.000000,0.000000;
+	ps_spline_track "Speed",0.000000,3.000000,1;1.000000,0.092105,0.000000,0.000000;
+	ps_spline_track "Spin",0.000000,1.000000,1;0.000000,0.166667,0.000000,0.000000;
+	ps_spline_track "Y/X Ratio",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Mass",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Force",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Red",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Green",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Blue",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+}
+
+	child particles "smoke_fr" 
+{
+	uid 165 325797840
+	coords 1.213451,-0.487565,-0.753082,0.000000,0.000000,0.000000
+	dwflags 2049
+	psdwflags 232497
+	plvl 512
+	file "resources\Cars\Lada2110\fx\smoke.dds"
+	ps_number 400
+	ps_life 4.000000
+	gravity 0.100000
+	airres 0.000000
+	ps_emissionspeed 40.000000
+	ps_emismult 1
+	ps_emittervol 0.100000,0.100000,0.100000
+	spinrand 3.000000
+	speedrand 1.000000
+	sinpr 0.000000
+	framesu 1
+	framesv 1
+	direction_randomizer_x 0.000000
+	direction_randomizer_y 0.000000
+	direction_randomizer_z 0.000000
+	sizerandomizer 0.000000
+	spinstartrandom 1
+	usingtrajectory 0
+	tech "font"
+	dontfrustumprocess 0
+	objectemmitor 0
+	ps_interpolate 0.100000
+	ps_spline_track "Alpha",0.000000,0.300000,2;0.000000,0.298684,0.410000,-0.610000;1.000000,0.000000,1.490000,-0.140000;
+	ps_spline_track "Size",0.000000,2.000000,2;0.000000,0.438596,0.000000,0.000000;1.000000,2.000000,0.000000,0.000000;
+	ps_spline_track "Speed",0.000000,3.000000,1;1.000000,0.092105,0.000000,0.000000;
+	ps_spline_track "Spin",0.000000,1.000000,1;0.000000,0.166667,0.000000,0.000000;
+	ps_spline_track "Y/X Ratio",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Mass",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Force",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Red",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Green",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Blue",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+}
+
+	child particles "smoke_rr" 
+{
+	uid 166 174295960
+	coords -1.409442,-0.487565,-0.786316,0.000000,0.000000,0.000000
+	dwflags 2049
+	psdwflags 232497
+	plvl 512
+	file "resources\Cars\Lada2110\fx\smoke.dds"
+	ps_number 400
+	ps_life 4.000000
+	gravity 0.100000
+	airres 0.000000
+	ps_emissionspeed 40.000000
+	ps_emismult 1
+	ps_emittervol 0.100000,0.100000,0.100000
+	spinrand 3.000000
+	speedrand 1.000000
+	sinpr 0.000000
+	framesu 1
+	framesv 1
+	direction_randomizer_x 0.000000
+	direction_randomizer_y 0.000000
+	direction_randomizer_z 0.000000
+	sizerandomizer 0.000000
+	spinstartrandom 1
+	usingtrajectory 0
+	tech "font"
+	dontfrustumprocess 0
+	objectemmitor 0
+	ps_interpolate 0.100000
+	ps_spline_track "Alpha",0.000000,0.300000,2;0.000000,0.300000,0.490000,-0.800000;1.000000,0.000000,1.240000,-0.090000;
+	ps_spline_track "Size",0.000000,2.000000,2;0.000000,0.438596,0.000000,0.000000;1.000000,2.000000,0.000000,0.000000;
+	ps_spline_track "Speed",0.000000,3.000000,1;1.000000,0.092105,0.000000,0.000000;
+	ps_spline_track "Spin",0.000000,1.000000,1;0.000000,0.166667,0.000000,0.000000;
+	ps_spline_track "Y/X Ratio",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Mass",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Force",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZFreq",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPos",0.000000,1.000000,1;0.000000,0.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave XPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave YPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Sin Wave ZPhase",0.000000,1.000000,1;0.000000,1.000000,0.000000,0.000000;
+	ps_spline_track "Red",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Green",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+	ps_spline_track "Blue",0.000000,127.000000,1;0.000000,127.000000,0.000000,0.000000;
+}
+
+	child gobj "light_turn_left_off" 
+{
+	uid 167 174304920
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 6 0.000000
+	coords -0.061207,0.296560,-0.000020,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_gabarit_on" 
+{
+	uid 168 174309384
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 9 0.000000
+	coords -0.061207,0.296560,-0.000020,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "light_stop_off" 
+{
+	uid 169 325959648
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\mazdamps\mazdamps.g" 13 0.000000
+	coords -0.061207,0.296560,-0.000020,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_RoughnessParams" "flt3 (0.30, 0.30, 0.30)"
+	attr "fx_diff1Color" "flt3 (-1.00, -1.00, -1.00)"
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+}

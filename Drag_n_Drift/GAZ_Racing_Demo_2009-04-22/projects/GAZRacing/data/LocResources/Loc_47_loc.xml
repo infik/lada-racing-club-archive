@@ -1,0 +1,15 @@
+<Location Name="" ResGroup="/LocResources/Loc_47_group.bin">
+	<Visibility Center="7016.78, 128.039, 8997.24"/>
+	<Lods>
+		<Lod ResPackage="/LocResources/Loc_47_lod0.pak" Scene="/Location/Loc_47_lod1.graph.bin" MaxDist="70"/>
+		<Lod ResPackage="/LocResources/Loc_47_lod1.pak" Scene="/Location/Loc_47_lod2.graph.bin" MaxDist="130"/>
+		<Lod ResPackage="/LocResources/Loc_47_lod2.pak" Scene="/Location/Loc_47_lod3.graph.bin" MaxDist="250"/>
+		<Lod ResPackage="/LocResources/Loc_47_lod3.pak" Scene="/Location/Loc_47_lod4.graph.bin" MaxDist="700"/>
+	</Lods>
+	<Mips>
+		<Mip ResPackage="/LocResources/Loc_47_mip0.pak" MaxDist="100"/>
+		<Mip ResPackage="/LocResources/Loc_47_mip1.pak" MaxDist="200"/>
+		<Mip ResPackage="/LocResources/Loc_47_mip2.pak" MaxDist="400"/>
+		<Mip ResPackage="/LocResources/Loc_47_mip3.pak" MaxDist="800"/>
+	</Mips>
+</Location>

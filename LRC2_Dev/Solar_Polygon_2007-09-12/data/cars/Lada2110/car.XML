@@ -1,0 +1,311 @@
+<Node Name="Scene Root" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="0">
+    <Childs>
+        <Node Name="Car" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.0222464, -2.92063e-006, -0.0880058" Activated="1">
+            <Childs>
+                <Node Name="Body" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.60398e-006, -0.0234956, -0.029407" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Body.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:BodyPaint">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="body11" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="7.87154e-006, 0.00195605, 2.23567" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/body11.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:Simple">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Chrome" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.60398e-006, -0.0234956, -0.029407" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Chrome.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Chrome">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Dno" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.00193343, -0.24725, 0.0177732" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Dno.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:Simple">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Fari_place" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.60398e-006, -0.0234956, -0.029407" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Fari_place.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:Simple">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Glass" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.60398e-006, -0.0234956, -0.029407" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Glass.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:Glass">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="lights" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.60398e-006, -0.0234956, -0.029407" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/lights.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:Glass">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Mirror" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.60398e-006, -0.0234956, -0.029407" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Mirror.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Chrome">
+                            <ObjMaterial>
+                                <Parameters>
+                                    <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                </Parameters>
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Wheel_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.843966, -0.416715, 1.46779" Activated="0">
+                    <Childs>
+                        <Node Name="Tyre_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.00671554, 0, 0" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:Tyre">
+                                    <ObjMaterial>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Brake_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="1.68326, -0.00183105, -0.000244141" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.00291991, -0.00183105, -2.82874" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Chrome">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.842203, -0.416715, 1.46777" Activated="1">
+                    <Childs>
+                        <Node Name="Tyre_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.69288, 5.96046e-008, 1.57356e-005" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:Tyre">
+                                    <ObjMaterial>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Brake_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.00291264, -0.001831, -0.000228643" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.68325, -0.001831, -2.82872" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Chrome">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.843956, -0.416715, -1.36069" Activated="1">
+                    <Childs>
+                        <Node Name="Tyre_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.00672603, 0, 2.82848" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:Tyre">
+                                    <ObjMaterial>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Brake_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="1.68325, -0.00183105, 2.82823" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.00290954, -0.00183105, -0.000256062" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Chrome">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.842193, -0.416715, -1.36071" Activated="1">
+                    <Childs>
+                        <Node Name="Tyre_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.69287, 5.96046e-008, 2.8285" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:Tyre">
+                                    <ObjMaterial>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Brake_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.00290227, -0.001831, 2.82825" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Rim_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-1.68324, -0.001831, -0.000239134" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Rim_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Chrome">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <!--Node Name="Windows" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.60398e-006, -0.0234956, -0.029407" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Windows.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters>
+                                    <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                </Parameters>
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node-->
+                <Node Name="Brake_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.844246, -0.416997, 1.46754" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters>
+                                    <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                </Parameters>
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.841754, -0.416997, 1.46754" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters>
+                                    <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                </Parameters>
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.844246, -0.416997, -1.36099" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters>
+                                    <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                </Parameters>
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.841754, -0.416997, -1.36099" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                            <ObjMaterial>
+                                <Parameters>
+                                    <Texture Name="DiffuseMap" Value="textures/2110_texture.dds" />
+                                </Parameters>
+                            </ObjMaterial>
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Steering_Wheel" X_Axis="0.1, 0, 0" Y_Axis="0, 0.1, 0" Z_Axis="0, 0, 0.1" Position="-0.0525663, 0.0436779, 0.450711" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Steering_Wheel.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:SteeringWheel">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="2110_Panel" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.0525663, 0.0436779, 0.450711" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/2110_Panel.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:SalonTorpedo">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="2110_Salon" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.0525663, 0.0436779, 0.450711" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/2110_Salon.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:SalonFacing">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <!--Surface Geometry="geometry/2110_Salon.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/2110_Salon.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/2110_Salon.mesh" SubmeshID="3" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/2110_Salon.mesh" SubmeshID="4" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface>
+                        <Surface Geometry="geometry/2110_Salon.mesh" SubmeshID="5" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:SteeringWheel">
+                            <ObjMaterial>
+                                <Parameters />
+                            </ObjMaterial>
+                        </Surface-->
+                    </SceneObjects>
+                </Node>
+                <Node Name="2110_Speed_Tablo" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.0525663, 0.0436779, 0.450711" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/2110_Speed_Tablo.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:SalonPanel">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Shiftarm" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.0525663, 0.0436779, 0.450711" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Shiftarm.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2110:SalonKPP">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+            </Childs>
+        </Node>
+        <Node ref="/characters/masha/auto_masha.xml"/>
+    </Childs>
+</Node>

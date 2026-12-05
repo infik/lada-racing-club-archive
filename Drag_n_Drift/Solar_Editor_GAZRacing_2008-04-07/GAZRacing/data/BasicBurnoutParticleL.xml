@@ -1,0 +1,7 @@
+<Node Name='CustomParticleSystem' X_Axis='1, 0, 0' Y_Axis='0, 0, 1' Z_Axis='0, 1, 0' Position='0, 0, 0' Activated='1'>
+	<SceneObjects>
+		<CustomParticleSystem SystemType="2" Geometry="/geometry/ParticleSystem.geometry" Material="BurnoutParticle">
+			<Burnout Radius="0.37" Speed="0.2" SpeedFade="0.05" Size="0.1" ScaleSpeed="0.2" AlphaFade="0.5" WheelDirection="0.0, 0.0, -1.0" UpDirection="0.0, -1.0, 0.0" LifeTime="5.0" RndLifeTime="0.3" ThrowDeltaTime="0.01" OuterDirection="-1.0, 0.0, 0.0" AngularSpeed="3.141" StopSmokingTime="2.0"/>
+		</CustomParticleSystem>
+	</SceneObjects>
+</Node>

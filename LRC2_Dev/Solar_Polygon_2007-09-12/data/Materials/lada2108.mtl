@@ -1,0 +1,43 @@
+<MaterialLibrary>
+   <!--Material Name="Lada2108:SalonFacing" Extends="Car:SalonPlastic">
+      <Parameters>
+		<Texture Name="NormalMap" Value="/textures/salon_NM.dds"/>
+		<Texture Name="DiffuseMap" Value="/textures/salon_DIF.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2108:SalonPanel" Extends="Car:SalonPanel">
+      <Parameters>
+		<Texture Name="DiffuseMap" Value="/textures/2110_11_12_panel_stock.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2108:SalonTorpedo" Extends="Car:SalonPlastic">
+      <Parameters>
+		<Texture Name="NormalMap" Value="/textures/2110_panel_NM.dds"/>
+		<Texture Name="DiffuseMap" Value="/textures/2110_panel_DIF.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2108:SalonKPP" Extends="Car:SalonPlastic">
+      <Parameters>
+		<Texture Name="NormalMap" Value="/textures/Shiftarm_NM.dds"/>
+		<Texture Name="DiffuseMap" Value="/textures/Shiftarm_DIF.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2108:SteeringWheel" Extends="Car:SalonPlastic">
+      <Parameters>
+		<Texture Name="NormalMap" Value="/textures/Steering_Wheel_NM.dds"/>
+		<Texture Name="DiffuseMap" Value="/textures/Steering_Wheel_DIF.dds"/>
+      </Parameters>
+   </Material-->
+   <Material Name="Lada2108:BodyPaint" Extends="Car:BodyPaint">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/VAZ2108/textures/body2108.dds"/>
+         <Float3 Name="diff1Color" Value="1, 0.2, 0.2"/>
+         <Float3 Name="diff2Color" Value="1, 0, 0"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2108:Tyre" Effect="/shaders/diffuse.fx">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/textures/tyre.dds"/>
+      </Parameters>
+   </Material>
+</MaterialLibrary>

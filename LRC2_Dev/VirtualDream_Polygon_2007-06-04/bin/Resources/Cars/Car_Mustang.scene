@@ -1,0 +1,170 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 90000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 9.312354,1.099049,-4.894840,1.882139,-0.048057,-0.228223,1.882139,-0.048057,-0.228223,9.312354,1.099049,-4.894840,0.130000,-1.010000,0.000000,8.848800;
+}
+
+group "Scene Root" 
+{
+	uid 25 26073924
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -0.100000,-0.100000,-0.100000,0.100000,0.100000,0.100000
+	dwflags 1
+	plvl 512
+	child group "Car" 
+{
+	uid 51 86766132
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -1.925240,-1.923222,-1.802153,7.492439,0.679836,1.800766
+	dwflags 0
+	plvl 500
+	attr "name" "Car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "306591632"
+	attr "dwParent" "74259664"
+	attr "group" "1"
+	child gobj "Windows" 
+{
+	uid 40 87041476
+	dwflags 5185
+	tech "daoLayer"
+	mesh_lods 1
+	"resources\cars\car_mustang.g" 0 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Shadow_Caster" 
+{
+	uid 41 87043868
+	dwflags 1054272
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_mustang.g" 1 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FL" 
+{
+	uid 42 87046260
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_mustang.g" 2 0.000000
+	coords 1.072631,-0.385737,0.798429,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Stoplight_0" 
+{
+	uid 43 87048652
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_mustang.g" 3 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Stoplight_1" 
+{
+	uid 44 26742948
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_mustang.g" 4 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FR" 
+{
+	uid 45 26745340
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_mustang.g" 5 0.000000
+	coords 1.072631,-0.385737,-0.798429,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RL" 
+{
+	uid 46 26747732
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_mustang.g" 6 0.000000
+	coords -1.053886,-0.385737,0.798429,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RR" 
+{
+	uid 47 26750124
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_mustang.g" 7 0.000000
+	coords -1.053886,-0.385737,-0.798429,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Car" 
+{
+	uid 48 26752516
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_mustang.g" 8 0.000000
+	coords 0.000000,0.000000,-0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light" 
+{
+	uid 49 26754908
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_mustang.g" 9 0.000000
+	coords 0.000000,0.000000,-0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light_Conus" 
+{
+	uid 50 26757300
+	dwflags 5185
+	tech "Q_Car_Light_ABlend"
+	mesh_lods 1
+	"resources\cars\car_mustang.g" 10 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+}
+
+}
+

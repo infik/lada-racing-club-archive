@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BaseCar Name="MazdaRX8" MaxSteerAngle="0.78539816">
+  <Config File="/cars/RX8/rx8.carx.xml" />
+  <Scene File="/cars/RX8/rx8.scene.xml" />
+  <Design File="/cars/RX8/rx8.design.xml" />
+</BaseCar>

@@ -1,0 +1,98 @@
+<MaterialLibrary>
+	<Material Name='Houses:DoubleSided/Loc_00:LOD1:Ostojenka_38_alpha' Extends='Houses:DoubleSided'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_38_alpha_LOD1.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:DoubleSided/Loc_00:LOD1:Ostojenka_37_alpha' Extends='Houses:DoubleSided'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_37_alpha_LOD1.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:DoubleSided/Loc_00:LOD1:ostojenka_41_alpha' Extends='Houses:DoubleSided'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/ostojenka_41_alpha_LOD1.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc_00:LOD1:LM0:Ostojenka_38' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_38_LOD1.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc00_LOD1_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc00_LOD1_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc_00:LOD1:LM0:Ostojenka_37' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_37_LOD1.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc00_LOD1_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc00_LOD1_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc_00:LOD1:LM0:ostojenka_41' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/ostojenka_41_LOD1.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc00_LOD1_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc00_LOD1_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_00:LOD1:LM0:Road_Mrks_2' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Mrks_2.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc00_LOD1_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc00_LOD1_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_00:LOD1:LM0:Grass_tile' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Grass_tile.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc00_LOD1_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc00_LOD1_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_00:LOD1:LM0:Road_Asphalt' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Asphalt.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc00_LOD1_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc00_LOD1_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_00:LOD1:LM0:Road_Mrks_1' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_Mrks_1.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc00_LOD1_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc00_LOD1_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Roads:LightMap/Loc_00:LOD1:LM0:Road_BWzebra' Extends='Roads:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/common/textures/Road_BWzebra.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc00_LOD1_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc00_LOD1_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_00:LOD1:Ostojenka_38' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_38_LOD1.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_00:LOD1:Ostojenka_37' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_37_LOD1.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_00:LOD1:ostojenka_41' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/ostojenka_41_LOD1.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc_00:LOD1:Object_Stolb' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Object_Stolb_LOD1.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:VertexLight/Loc00:LOD2:Sign_All_alpha' Extends='Houses:VertexLight'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Sign_All_alpha_LOD1.dds'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

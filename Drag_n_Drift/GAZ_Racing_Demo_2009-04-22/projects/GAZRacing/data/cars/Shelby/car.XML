@@ -1,0 +1,148 @@
+<Node Name="Scene Root" MaterialGroup="car.materials.xml" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="0">
+    <Childs>
+        <Node Name="Car" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000137269, 0, 0" Activated="1">
+            <Childs>
+                <Node Name="Body" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0.108317, 0" Activated="1">
+                    <Childs>
+                        <Node Name="Bodywork" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.11997e-009, -0.0569541, 1.51856" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Body.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Varnish" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Chrome" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.11997e-009, -0.0569541, 1.51856" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Chrome.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Metal" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Dno" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.11997e-009, -0.0569541, 1.51856" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Dno.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Simple" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Fari" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.11997e-009, -0.0569541, 1.51856" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Fari.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Lights" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Interior" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.11997e-009, -0.0569541, 1.51856" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Interior.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Interior" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Mirror" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.11997e-009, -0.0569541, 1.51856" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Mirror.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Mirror" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Taillight" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.11997e-009, -0.0569541, 1.51856" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Taillight.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Lights" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Windows" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-8.11997e-009, -0.0569541, 1.51856" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Windows.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Windows" />
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Brake_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.701137, -0.336816, 1.5021" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Simple" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.700851, -0.336816, 1.5021" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Simple" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.712137, -0.336816, -1.373" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Simple" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.712863, -0.336816, -1.373" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Simple" />
+                    </SceneObjects>
+                </Node>
+                <Node Name="Wheel_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.700851, -0.336816, 1.5021" Activated="1">
+                    <Childs>
+                        <Node Name="Disk_Brake_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="1.4017, -2.98023e-008, 0" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Disk_Brake_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:BrakeDisk" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Rim_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="1.4017, -2.98023e-008, 0" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Rim" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="1.4017, -2.98023e-008, 0" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Simple" />
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.700851, -0.336816, 1.5021" Activated="1">
+                    <Childs>
+                        <Node Name="Disk_Brake_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 2.98023e-008, 2.38419e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Disk_Brake_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:BrakeDisk" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Rim_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 2.98023e-008, 2.38419e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Rim" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 2.98023e-008, 2.38419e-007" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Simple" />
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.712629, -0.336816, -1.37322" Activated="1">
+                    <Childs>
+                        <Node Name="Disk_Brake_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="1.41348, -2.08616e-007, 2.87533" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Disk_Brake_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:BrakeDisk" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Rim_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="1.41348, -2.08616e-007, 2.87533" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Rim" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="1.41348, -2.08616e-007, 2.87533" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Simple" />
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.712629, -0.336816, -1.37322" Activated="1">
+                    <Childs>
+                        <Node Name="Disk_Brake_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.0117785, -1.49012e-007, 2.87533" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Disk_Brake_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:BrakeDisk" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Rim_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.0117785, -1.49012e-007, 2.87533" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Rim" />
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.0117785, -1.49012e-007, 2.87533" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Shelby:Simple" />
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+            </Childs>
+        </Node>
+    </Childs>
+</Node>

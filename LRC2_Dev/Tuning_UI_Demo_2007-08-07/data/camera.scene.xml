@@ -1,0 +1,9 @@
+<AnimatedObject Name="cam1" AnimSystem="/garage/cam1_anim/controller.xml" LinkAllChildsToBones="1">
+    <Childs>
+	<Node Name="Camera" X_Axis="0.999994, 1.09799e-007, -0.00360506" Y_Axis="-9.35676e-005, 0.999663, -0.0259881" Z_Axis="0.00360309, 0.025988, 0.999656" Position="-19.5286, 340.94, -2998.39" Activated="1" >
+	   <SceneObjects>
+	      <Camera TargetViewport="Primary" Sector="0" FOV="30" ZNear="0.3" ZFar="10000" />
+	   </SceneObjects>
+	</Node>
+    </Childs>
+</AnimatedObject>

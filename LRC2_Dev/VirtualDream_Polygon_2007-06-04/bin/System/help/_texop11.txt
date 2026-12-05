@@ -1,0 +1,1 @@
+Add the first and second arguments; then subtract their product from the sum. S = Arg1 + Arg2 - Arg1*Arg2 = Arg1 + Arg2(1-Arg1)

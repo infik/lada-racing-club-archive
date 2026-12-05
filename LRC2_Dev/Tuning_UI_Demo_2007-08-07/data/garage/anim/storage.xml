@@ -1,0 +1,15 @@
+<Storage default_blend="0.3">
+  <Animations>
+    <getinside looped="false"/>
+    <focus looped="false"/>
+    <blow looped="false"/>
+    <workcycle looped="true"/>
+    <idle looped="false"/>
+  </Animations>
+  <Aliases>
+		<focusonengine>
+			<Animation name="focus"/>
+			<Animation name="workcycle"/>
+		</focusonengine>
+  </Aliases>
+</Storage>

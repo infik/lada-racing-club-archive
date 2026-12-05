@@ -1,0 +1,11 @@
+<Node Name="MGU" Activated="1">
+  <Childs>
+    <!--Node ref="/env/Test_env.graph.xml"/-->
+    <Node ref="/Location/Loc_MGU_lod1.graph.bin"/>
+    <Node Name="Forest" X_Axis="1.0, 0, 0" Y_Axis="0, 1.0, 0" Z_Axis="0, 0, 1.0" Position="0, 0, 0" Activated="1">
+      <SceneObjects>
+        <Forest STF="/forest_drug/mgu_trees.stf" Wind="/forest_drug/SpeedWind.ini" />
+      </SceneObjects>
+    </Node>
+  </Childs>
+</Node>

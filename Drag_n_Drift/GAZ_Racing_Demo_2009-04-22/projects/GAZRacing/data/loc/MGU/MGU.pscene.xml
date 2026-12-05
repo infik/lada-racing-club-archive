@@ -1,0 +1,48 @@
+<Settings Gravity="-9.81">
+   <Groups Default="Static">
+      <Group name="Player"/>
+      <Group name="Static"/>
+      <Group name="Dynamic"/>
+      <Group name="Trigger"/>
+      <Group name="Enemy"/>
+      <Group name="EnemyTrigger"/>
+   </Groups>
+   <Exclusions>
+      <Exclusion Group1="Player" Group2="Dynamic"/>
+      <Exclusion Group1="Enemy" Group2="Dynamic"/>
+   </Exclusions>
+   <Materials Default="Default">
+      <Material Name="Ground" DynamicFriction="0.5" StaticFriction="0.5" Restitution="0.5">
+          <CX Type="Asphalt" FrictionMultiplier="1.0" WheelRollFriction="0.01"/>
+      </Material>
+
+      <Material Name="Default" DynamicFriction="0.5" StaticFriction="0.5" Restitution="0.5"/>
+      <Material Name="Brick" DynamicFriction="0.5" StaticFriction="0.5" Restitution="0"/>
+      <Material Name="Spring" DynamicFriction="0.5" StaticFriction="0.5" Restitution="0"/>
+   </Materials>
+   <DefaultTriggerObject Name="GlobalTriggers" Group="Static">
+      <Geometry>
+         <Box Collision="0"/>
+      </Geometry>
+   </DefaultTriggerObject>
+   <Objects>
+      <Static Name="Ground" Group="Static" Transform="1 0 0 0 1 0 0 0 1 0 0 0" >
+         <Geometry>
+            <TriMesh Geometry="collision.mesh" SubmeshID="0" Cookie="collision.pmesh" Material="Ground"/>
+         </Geometry>
+         <Triggers>
+            <Trigger Name="Somepart" Events="Enter Leave">
+               <Geometry>
+                  <Box transform="1 0 0 0 1 0 0 0 1 0 0 0" size="4 1 4"/>
+               </Geometry>
+            </Trigger>
+         </Triggers>
+      </Static>
+	<Trigger Name='Box01' AxisAngle='0.0 0.0 1.0 -1.3328e-007' Position='-113.619 905.667 9.93291e-006'>
+		<Geometry>
+		</Geometry>
+		<Triggers>
+		</Triggers>
+	</Trigger>
+   </Objects>
+</Settings>

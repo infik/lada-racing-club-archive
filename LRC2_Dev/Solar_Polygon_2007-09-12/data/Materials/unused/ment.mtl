@@ -1,0 +1,7 @@
+<MaterialLibrary>
+  <Material Name="Ment" Effect="shaders/skin.fx">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/characters/ment/textures/ment.dds"/>
+    </Parameters>
+  </Material>
+</MaterialLibrary>

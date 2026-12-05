@@ -1,0 +1,173 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 90000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 6.278555,2.398169,3.877945,1.168046,-0.888891,-0.656996,1.168046,-0.888891,-0.656996,6.278555,2.398169,3.877945,-3.590000,0.845000,0.000000,7.582068;
+}
+
+group "Scene Root" 
+{
+	uid 145 26079844
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -1.956474,-1.549644,-1.802153,7.492439,1.104956,1.800766
+	dwflags 1
+	plvl 512
+	child group "Car" 
+{
+	uid 146 26217900
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -1.956474,-1.549644,-1.802153,7.492439,1.104956,1.800766
+	dwflags 0
+	plvl 500
+	attr "name" "Car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "375008432"
+	attr "dwParent" "74259664"
+	attr "group" "1"
+	child gobj "Car" 
+{
+	uid 147 91987996
+	dwflags 5697
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_eclipce.g" 0 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "pointlight3"
+	xshader_attr "technique" "techDefault"
+}
+
+	child gobj "Windows" 
+{
+	uid 153 26822308
+	dwflags 5185
+	tech "Q_Car_Windows_ABlend"
+	mesh_lods 1
+	"resources\cars\car_eclipce.g" 1 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Stoplight_0" 
+{
+	uid 154 26824700
+	dwflags 5185
+	tech "Q_noLM"
+	mesh_lods 1
+	"resources\cars\car_eclipce.g" 2 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RL" 
+{
+	uid 155 26827092
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_eclipce.g" 3 0.000000
+	coords -1.062408,-0.000018,0.856323,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FR" 
+{
+	uid 156 26829484
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_eclipce.g" 4 0.000000
+	coords 0.841385,-0.020049,-0.865692,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Stoplight_1" 
+{
+	uid 157 92016644
+	dwflags 5185
+	tech "Q_noLM"
+	mesh_lods 1
+	"resources\cars\car_eclipce.g" 5 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RR" 
+{
+	uid 158 92019036
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_eclipce.g" 6 0.000000
+	coords -1.062408,-0.000018,-0.856323,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FL" 
+{
+	uid 159 92021428
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_eclipce.g" 7 0.000000
+	coords 0.841385,-0.020049,0.865692,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Shadow_Caster" 
+{
+	uid 160 92023820
+	dwflags 1053760
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_eclipce.g" 8 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light" 
+{
+	uid 161 92026212
+	dwflags 5185
+	tech "Q_noLM"
+	mesh_lods 1
+	"resources\cars\car_eclipce.g" 9 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light_Conus" 
+{
+	uid 162 92028604
+	dwflags 5185
+	tech "Q_Car_Light_ABlend"
+	mesh_lods 1
+	"resources\cars\car_eclipce.g" 10 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+}
+
+}
+

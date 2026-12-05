@@ -1,0 +1,48 @@
+<?xml version="1.0" ?><MaterialLibrary>
+	<Material DrawMaterial="Asphalt" Name="Roads:Asphalt">
+		<Parameters>
+			<Texture Name="L0_DiffuseMap" Value="/textures/loc_all/road_asphalt.dds"/>
+			<Texture Name="L0_NormalMap" Value="/textures/loc_all/road_asphalt_normal.dds"/>
+			<Texture Name="L2_DirtMap" Value="/textures/loc_all/road_dirt.dds"/>
+			<Texture Name="L3_WetnessMap" Value="/textures/loc_all/road_wet.dds"/>
+		<Float2 Name="L0_NormalMapSize" Value="1024, 1024"/></Parameters>
+	</Material>
+	<Material DrawMaterial="AsphaltMarks" Name="Roads:AsphaltMarks">
+		<Parameters>
+			<Texture Name="L0_DiffuseMap" Value="/textures/loc_all/road_asphalt.dds"/>
+			<Texture Name="L0_NormalMap" Value="/textures/loc_all/road_asphalt_normal.dds"/>
+			<Texture Name="L2_DirtMap" Value="/textures/loc_all/road_dirt.dds"/>
+			<Texture Name="L3_WetnessMap" Value="/textures/loc_all/road_wet.dds"/>
+		<Float2 Name="L0_NormalMapSize" Value="1024, 1024"/></Parameters>
+	</Material>
+	<Material DrawMaterial="AsphaltMinor" Name="Roads:AsphaltMinor">
+		<Parameters>
+			<Texture Name="L0_DiffuseMap" Value="/textures/loc_all/road_asphalt_pedestrian.dds"/>
+			<Texture Name="L0_NormalMap" Value="/textures/loc_all/road_asphalt_pedestrian_normal.dds"/>
+			<!--Texture Name="L2_DirtMap"    Value="/artwork/Locations/Moscow/Loc_All/Road_Dirt.tga"/-->
+		<Float2 Name="L0_NormalMapSize" Value="1024, 1024"/></Parameters>
+	</Material>
+	<Material DrawMaterial="Lightmap" Name="Roads:Border">
+		<Parameters>
+		</Parameters>
+	</Material>
+	<Material DrawMaterial="Lightmap" Name="Roads:Brick">
+		<Parameters>
+		</Parameters>
+	</Material>
+	<Material DrawMaterial="DiffuseMask" Name="Roads:Decal">
+		<Parameters>
+		</Parameters>
+		<LightParams>
+			<Bool Name="Ignore" Value="True"/>
+		</LightParams>
+	</Material>
+	<Material DrawMaterial="Lightmap" Name="Roads:Ground">
+		<Parameters>
+		</Parameters>
+	</Material>
+	<Material DrawMaterial="Lightmap" Name="Roads:Grass">
+		<Parameters>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

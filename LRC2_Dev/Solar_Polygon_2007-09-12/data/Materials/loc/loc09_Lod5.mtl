@@ -1,0 +1,16 @@
+<MaterialLibrary>
+	<Material Name='Houses:LightMap/Loc09:LOD5:LM0:SoymonovskyProezd_5d2' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/SoymonovskyProezd_5d2_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc09_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc09_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc09:LOD5:LM0:SoymonovskyProezd_7' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/SoymonovskyProezd_7_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc09_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc09_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

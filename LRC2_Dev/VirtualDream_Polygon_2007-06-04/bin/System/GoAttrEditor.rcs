@@ -1,0 +1,100 @@
+// Geometry Objects Group Properties Window Resource Script
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Attribute Editor";
+	font	"default";
+	pos 	100,100,308,330;
+	color	120,120,120;
+	image	"DefaultBackground.t"
+	closeicon;
+	caption;
+	border;
+	movelock;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"edit";
+	title	"Object Name";
+	pos 	0,2,302,20;
+	id		RID_GOATTREDITOR_OBJECTNAME;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Set Attribute";
+	pos		1,24,150,22;
+	border;
+//	flip;
+	id RID_GOATTREDITOR_NEWATTR;
+}
+
+window
+{
+	class	"button";
+	title	"Delete Attribute";
+	offsetbysize 1,0;
+	border;
+	id RID_GOATTREDITOR_DELATTR;
+}
+
+window
+{
+	class	"button";
+	title	"Copy";
+	offsetbysize -1,1;
+	offset 0,1;
+	border;
+	flip;
+	id RID_GOATTREDITOR_COPY;
+}
+
+window
+{
+	class	"button";
+	title	"Clear";
+	offsetbysize 1,0;
+	border;
+	id RID_GOATTREDITOR_CLEAR;
+}
+
+window
+{
+	class	"list";
+	border;
+	invborder;
+	offsetbysize -1,1;
+	offset 0,2;
+	winsize	300,189;
+	id RID_GOATTREDITOR_LIST;
+}
+
+window
+{
+	class	"edit";
+	title	"New Attribute";
+	offsetbysize 0,1;
+	offset 0,2;
+	winsize 302,20;
+	id		RID_GOATTREDITOR_ATTRNAME;
+	border;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 0,1;
+	offset 0,2;
+	id		RID_GOATTREDITOR_ATTRVALUE;
+	border;
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Race Name="RaceWetPlace" Physics="/loc/wetplace/WetPlace_GAZ.pscene.xml" Scene="/loc/wetplace/WetPlace_GAZ.scene.xml" Activated="1">
+  <SubRace Type="Freeride" Path="">
+    <Player Name="Player" UseSteeringHelper="1" Control="Freeride" Type="User" Car="/cars/Shelby_Restored.car.xml" Lane="0" StartPos="0.0" FinishPos="1.0" />
+    <PlayerStart Pos="0, 1.5, 10" Rot="0, 0, 0" />
+  </SubRace>
+</Race>

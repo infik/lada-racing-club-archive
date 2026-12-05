@@ -1,0 +1,6 @@
+<Storage default_blend="0.3">
+	<Animations>
+		<Cam1/>
+		<Cam2 looped="false"/>
+	</Animations>
+</Storage>

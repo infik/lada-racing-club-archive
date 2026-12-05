@@ -1,0 +1,40 @@
+// System Info Window Resource Script
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	title 	"System Information";
+	font	"default";
+	pos 	0,0,200,200;
+	color	120,120,120;
+	image	"DefaultBackground.t"
+	closeicon;
+	caption;
+	border;
+	movelock;
+}
+
+// Childs
+
+button
+{
+	title 	"Close";
+	font 	"default";	
+	pos	0,0,200,20;
+	border;
+	id	RID_SYSTEMINFO_CLOSE;
+}
+
+text
+{
+	title 	"fps";
+	pos	0,0,40,20;
+}
+
+text
+{
+	title	"0";
+	pos 	0,20,40,20;
+	id	RID_SYSTEMINFO_FPS;
+}

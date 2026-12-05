@@ -1,0 +1,70 @@
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Bones Properties";
+	font	"default";
+	pos 	100,100,308,260;
+	color	120,120,120;
+	image	"DefaultBackground.t"
+	closeicon;
+	caption;
+	border;
+	movelock;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"button";
+	title	"AC File";
+	pos 	0,2,302,20;
+	id		RID_BP_ACFILE;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Default State";
+	pos		1,24,150,20;
+	border;
+	id RID_BP_DEFSTATE;
+}
+
+window
+{
+	class	"button";
+	title	"Link to Object";
+	offsetbysize 1,0;
+	//pos		0,22,302,60;
+	border;
+	id RID_BP_LINK;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Render";
+	offsetbysize 0,1;
+	offset 0,2;
+	xpos 2;
+	//pos		0,22,302,60;
+	//border;
+	id RID_BP_RENDER;
+}
+
+
+/*window
+{
+	class	"list";
+	border;
+	invborder;
+	pos		1,45,300,189;
+	id RID_GGROUPPROPERTIES_LIST;
+}*/
+

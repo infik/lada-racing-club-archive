@@ -1,0 +1,26 @@
+<?xml version="1.0" ?><MaterialLibrary>
+	<Material DrawMaterial="Diffuse" Name="Default">
+		<Parameters>
+		</Parameters>
+	</Material>
+	<Material DrawMaterial="Wires" Name="Wires">
+		<Parameters>
+			<Float Name="WireWorldRadius" Value="0.01"/>
+		</Parameters>
+	</Material>
+	<Material DrawMaterial="Trace" Name="Trace">
+		<Parameters>
+			<Texture Name="DiffuseMap" Value="/textures/tire.dds"/>
+		</Parameters>
+	</Material>
+	<Material DrawMaterial="Trace" Name="TraceProtect">
+		<Parameters>
+			<Texture Name="DiffuseMap" Value="/textures/tyre_protect.dds"/>
+		</Parameters>
+	</Material>
+	<Material DrawMaterial="Water" Name="Water">
+		<Parameters>
+			<Texture Name="WavesMap" Value="/textures/waves2.dds"/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

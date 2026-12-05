@@ -1,0 +1,2 @@
+Linearly blend this texture stage, using the alpha from this stage's texture. S = Arg1*(Alpha)+Arg2*(1-Alpha)
+

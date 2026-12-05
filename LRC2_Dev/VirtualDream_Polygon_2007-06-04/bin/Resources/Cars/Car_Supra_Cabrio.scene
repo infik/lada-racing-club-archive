@@ -1,0 +1,170 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 90000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 6.166285,1.014030,-2.644538,0.206393,-0.215642,0.540497,0.206393,-0.215642,0.540497,6.166285,1.014030,-2.644538,0.180000,-1.080000,0.000000,6.868541;
+}
+
+group "Scene Root" 
+{
+	uid 141 26073924
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -0.100000,-0.100000,-0.100000,0.100000,0.100000,0.100000
+	dwflags 1
+	plvl 512
+	child group "Car" 
+{
+	uid 158 86873476
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -1.980708,-1.923222,-1.802153,7.492439,0.702563,1.800766
+	dwflags 0
+	plvl 500
+	attr "name" "Car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "306097200"
+	attr "dwParent" "74259664"
+	attr "group" "1"
+	child gobj "Shadow_Caster" 
+{
+	uid 147 26478276
+	dwflags 1054272
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra_cabrio.g" 0 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "stoplight_0" 
+{
+	uid 148 26498132
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_supra_cabrio.g" 1 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RL" 
+{
+	uid 149 86822940
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra_cabrio.g" 2 0.000000
+	coords -1.154541,-0.390030,0.774727,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RR" 
+{
+	uid 150 86871084
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra_cabrio.g" 3 0.000000
+	coords -1.154541,-0.390030,-0.752876,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FR" 
+{
+	uid 151 26568404
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra_cabrio.g" 4 0.000000
+	coords 1.029785,-0.390026,-0.752876,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light" 
+{
+	uid 152 26570796
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_supra_cabrio.g" 5 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "stoplight_1" 
+{
+	uid 153 26573188
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_supra_cabrio.g" 6 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FL" 
+{
+	uid 154 26575580
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra_cabrio.g" 7 0.000000
+	coords 1.029785,-0.390026,0.774727,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Car" 
+{
+	uid 155 26577972
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra_cabrio.g" 8 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Windows" 
+{
+	uid 156 26580364
+	dwflags 5185
+	tech "daoLayer"
+	mesh_lods 1
+	"resources\cars\car_supra_cabrio.g" 9 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light_Conus" 
+{
+	uid 157 26582756
+	dwflags 5185
+	tech "Q_Car_Light_ABlend"
+	mesh_lods 1
+	"resources\cars\car_supra_cabrio.g" 10 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+}
+
+}
+

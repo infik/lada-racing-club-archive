@@ -1,0 +1,5 @@
+<!-- available camera modes: Inside Rear Auto -->
+<RaceCamera Name="RaceCam" Default="Rear">
+    <InsideCam InsidePoint="-0.4, 0.5, -0.3" XRotLimit="2.5" YRotLimit="0.4"/>
+    <RearCam InsidePoint="0.0, 1.2, -4.3" LookEnabled="0" YRot="0.2"/>
+</RaceCamera>

@@ -1,0 +1,12 @@
+<Race Name="Race00" Physics="/loc/wetPlace/WetPlace.pscene.xml" Scene="/loc/wetPlace/WetPlace.scene.xml" Activated="1">
+	<SubRace Type="Freeride" Path="">
+		<Player Name="Player" UseSteeringHelper="1" Control="Freeride" Type="User" Car="/cars/Grom.car.xml" Lane="0" StartPos="0.0" FinishPos="1.0"/>
+		<PlayerStart Pos="0, 1.98, 10" Rot="-3.09, -1.13, 3.1"/>
+	</SubRace>
+	<HUD>
+		<Tachometer Path="interface.swf"/>
+		<FalseStart Path="falsestart.swf"/>
+	</HUD>
+	<Splash Path="splash.swf"/>
+
+</Race>

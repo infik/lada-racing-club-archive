@@ -1,0 +1,9 @@
+<Node Name="Scene Root" MaterialGroup="DriftLines.materials.xml" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="0">
+    <Childs>
+        <Node Name="Drift_line" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-68.1052, 1.3148, 85.7192" Activated="1">
+            <SceneObjects>
+                <Surface Geometry="geometry/Drift_line.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="DriftLinesDefault" />
+            </SceneObjects>
+        </Node>
+    </Childs>
+</Node>

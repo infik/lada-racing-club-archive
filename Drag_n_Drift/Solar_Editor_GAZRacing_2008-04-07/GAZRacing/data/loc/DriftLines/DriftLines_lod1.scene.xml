@@ -1,0 +1,20 @@
+<Node Name="Scene Root" MaterialGroup="DriftLines_lod1.materials.xml" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+	<Childs>
+		<Node Name="Drift_line" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-68.1052, 1.3148, 85.7192" Activated="1">
+		    <SceneObjects>
+		        <Surface Geometry="geometry/Drift_line.mesh" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0">
+		            <Submesh SubmeshID="0" Material="Houses:LightMap/DriftLines:LOD1:LM1:Road_Mrks_2" />
+		            <Submesh SubmeshID="1" Material="Houses:LightMap/DriftLines:LOD1:LM1:Road_Asphalt" />
+		            <Submesh SubmeshID="2" Material="Houses:LightMap/DriftLines:LOD1:LM1:Wall" />
+		            <Submesh SubmeshID="3" Material="Houses:LightMap/DriftLines:LOD1:LM1:Road_GRzebra" />
+		            <Submesh SubmeshID="4" Material="Houses:LightMap/DriftLines:LOD1:LM1:Road_Hatchedlines" />
+		        </Surface>
+		    </SceneObjects>
+		</Node>
+		<!--Node Name="Collision" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+	        <Surface Geometry="geometry/Collision.mesh" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0">
+	            <Submesh SubmeshID="0" Material="Default" />
+			</Surface>
+		</Node-->
+	</Childs>
+</Node>

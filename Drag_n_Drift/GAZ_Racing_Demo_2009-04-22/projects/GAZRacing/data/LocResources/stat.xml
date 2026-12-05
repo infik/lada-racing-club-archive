@@ -1,0 +1,437 @@
+<?xml version="1.0" ?>
+<Stats>
+	<Stat Name="Sys">
+		<ResourceCache Tag="IB  ">
+			<Levels Tag="lod0">
+				<Level Count="16" Params="2, 32768, 0, 0" Size="32768"/>
+				<Level Count="16" Params="2, 131072, 0, 0" Size="131072"/>
+				<Level Count="16" Params="2, 262144, 0, 0" Size="262144"/>
+				<Level Count="16" Params="2, 524288, 0, 0" Size="524288"/>
+				<Level Count="16" Params="2, 1048576, 0, 0" Size="1048576"/>
+			</Levels>
+			<Levels Tag="lod1">
+				<Level Count="32" Params="2, 32768, 0, 0" Size="32768"/>
+				<Level Count="32" Params="2, 65536, 0, 0" Size="65536"/>
+				<Level Count="32" Params="2, 131072, 0, 0" Size="131072"/>
+				<Level Count="32" Params="2, 262144, 0, 0" Size="262144"/>
+				<Level Count="32" Params="2, 524288, 0, 0" Size="524288"/>
+				<Level Count="32" Params="2, 1048576, 0, 0" Size="1048576"/>
+			</Levels>
+			<Levels Tag="lod2">
+				<Level Count="64" Params="2, 8192, 0, 0" Size="8192"/>
+				<Level Count="64" Params="2, 32768, 0, 0" Size="32768"/>
+				<Level Count="64" Params="2, 65536, 0, 0" Size="65536"/>
+				<Level Count="64" Params="2, 131072, 0, 0" Size="131072"/>
+				<Level Count="64" Params="2, 262144, 0, 0" Size="262144"/>
+				<Level Count="64" Params="2, 524288, 0, 0" Size="524288"/>
+			</Levels>
+			<Levels Tag="lod3">
+				<Level Count="4" Params="2, 8192, 0, 0" Size="8192"/>
+				<Level Count="12" Params="2, 16384, 0, 0" Size="16384"/>
+				<Level Count="52" Params="2, 32768, 0, 0" Size="32768"/>
+				<Level Count="76" Params="2, 65536, 0, 0" Size="65536"/>
+				<Level Count="100" Params="2, 131072, 0, 0" Size="131072"/>
+				<Level Count="4" Params="2, 262144, 0, 0" Size="262144"/>
+			</Levels>
+		</ResourceCache>
+		<ResourceCache Tag="TMIP">
+			<Levels Tag="lod0">
+				<Level Count="8" Params="21, 1024, 1024, 1" Size="4194304"/>
+				<Level Count="8" Params="81, 1024, 1024, 1" Size="2097152"/>
+			</Levels>
+			<Levels Tag="lod1">
+				<Level Count="16" Params="21, 512, 512, 1" Size="1048576"/>
+				<Level Count="16" Params="81, 512, 512, 1" Size="524288"/>
+			</Levels>
+			<Levels Tag="lod2">
+				<Level Count="32" Params="21, 256, 256, 1" Size="262144"/>
+				<Level Count="32" Params="81, 256, 256, 1" Size="131072"/>
+			</Levels>
+			<Levels Tag="lod3">
+				<Level Count="121" Params="21, 128, 128, 1" Size="65536"/>
+				<Level Count="121" Params="81, 128, 128, 1" Size="32768"/>
+			</Levels>
+			<Levels Tag="mip0">
+				<Level Count="24" Params="827611204, 128, 128, 4" Size="8192"/>
+				<Level Count="16" Params="827611204, 256, 256, 4" Size="32768"/>
+				<Level Count="8" Params="827611204, 256, 512, 4" Size="65536"/>
+				<Level Count="4" Params="827611204, 256, 1024, 4" Size="131072"/>
+				<Level Count="24" Params="827611204, 512, 512, 4" Size="131072"/>
+				<Level Count="4" Params="827611204, 512, 1024, 4" Size="262144"/>
+				<Level Count="8" Params="827611204, 1024, 512, 4" Size="262144"/>
+				<Level Count="16" Params="827611204, 1024, 1024, 4" Size="524288"/>
+				<Level Count="4" Params="827611204, 2048, 1024, 4" Size="1048576"/>
+				<Level Count="20" Params="827611204, 2048, 2048, 4" Size="2097152"/>
+				<Level Count="8" Params="827611204, 4096, 2048, 4" Size="4194304"/>
+				<Level Count="4" Params="894720068, 32, 32, 4" Size="1024"/>
+				<Level Count="4" Params="894720068, 32, 64, 4" Size="2048"/>
+				<Level Count="8" Params="894720068, 64, 64, 4" Size="4096"/>
+				<Level Count="4" Params="894720068, 64, 128, 4" Size="8192"/>
+				<Level Count="4" Params="894720068, 64, 256, 4" Size="16384"/>
+				<Level Count="4" Params="894720068, 128, 64, 4" Size="8192"/>
+				<Level Count="8" Params="894720068, 128, 128, 4" Size="16384"/>
+				<Level Count="4" Params="894720068, 128, 256, 4" Size="32768"/>
+				<Level Count="4" Params="894720068, 256, 128, 4" Size="32768"/>
+				<Level Count="8" Params="894720068, 256, 256, 4" Size="65536"/>
+				<Level Count="4" Params="894720068, 256, 512, 4" Size="131072"/>
+				<Level Count="4" Params="894720068, 512, 128, 4" Size="65536"/>
+				<Level Count="16" Params="894720068, 512, 256, 4" Size="131072"/>
+				<Level Count="16" Params="894720068, 512, 512, 4" Size="262144"/>
+				<Level Count="8" Params="894720068, 512, 1024, 4" Size="524288"/>
+				<Level Count="8" Params="894720068, 1024, 512, 4" Size="524288"/>
+				<Level Count="8" Params="894720068, 1024, 1024, 4" Size="1048576"/>
+				<Level Count="8" Params="894720068, 2048, 1024, 4" Size="2097152"/>
+				<Level Count="4" Params="894720068, 2048, 2048, 4" Size="4194304"/>
+			</Levels>
+			<Levels Tag="mip1">
+				<Level Count="48" Params="827611204, 64, 64, 3" Size="2048"/>
+				<Level Count="32" Params="827611204, 128, 128, 3" Size="8192"/>
+				<Level Count="16" Params="827611204, 128, 256, 3" Size="16384"/>
+				<Level Count="8" Params="827611204, 128, 512, 3" Size="32768"/>
+				<Level Count="48" Params="827611204, 256, 256, 3" Size="32768"/>
+				<Level Count="8" Params="827611204, 256, 512, 3" Size="65536"/>
+				<Level Count="16" Params="827611204, 512, 256, 3" Size="65536"/>
+				<Level Count="32" Params="827611204, 512, 512, 3" Size="131072"/>
+				<Level Count="8" Params="827611204, 1024, 512, 3" Size="262144"/>
+				<Level Count="40" Params="827611204, 1024, 1024, 3" Size="524288"/>
+				<Level Count="16" Params="827611204, 2048, 1024, 3" Size="1048576"/>
+				<Level Count="8" Params="894720068, 16, 16, 3" Size="256"/>
+				<Level Count="8" Params="894720068, 16, 32, 3" Size="512"/>
+				<Level Count="16" Params="894720068, 32, 32, 3" Size="1024"/>
+				<Level Count="8" Params="894720068, 32, 64, 3" Size="2048"/>
+				<Level Count="8" Params="894720068, 32, 128, 3" Size="4096"/>
+				<Level Count="8" Params="894720068, 64, 32, 3" Size="2048"/>
+				<Level Count="16" Params="894720068, 64, 64, 3" Size="4096"/>
+				<Level Count="8" Params="894720068, 64, 128, 3" Size="8192"/>
+				<Level Count="8" Params="894720068, 128, 64, 3" Size="8192"/>
+				<Level Count="16" Params="894720068, 128, 128, 3" Size="16384"/>
+				<Level Count="8" Params="894720068, 128, 256, 3" Size="32768"/>
+				<Level Count="8" Params="894720068, 256, 64, 3" Size="16384"/>
+				<Level Count="32" Params="894720068, 256, 128, 3" Size="32768"/>
+				<Level Count="32" Params="894720068, 256, 256, 3" Size="65536"/>
+				<Level Count="16" Params="894720068, 256, 512, 3" Size="131072"/>
+				<Level Count="16" Params="894720068, 512, 256, 3" Size="131072"/>
+				<Level Count="16" Params="894720068, 512, 512, 3" Size="262144"/>
+				<Level Count="16" Params="894720068, 1024, 512, 3" Size="524288"/>
+				<Level Count="8" Params="894720068, 1024, 1024, 3" Size="1048576"/>
+			</Levels>
+			<Levels Tag="mip2">
+				<Level Count="96" Params="827611204, 32, 32, 2" Size="512"/>
+				<Level Count="64" Params="827611204, 64, 64, 2" Size="2048"/>
+				<Level Count="32" Params="827611204, 64, 128, 2" Size="4096"/>
+				<Level Count="16" Params="827611204, 64, 256, 2" Size="8192"/>
+				<Level Count="96" Params="827611204, 128, 128, 2" Size="8192"/>
+				<Level Count="16" Params="827611204, 128, 256, 2" Size="16384"/>
+				<Level Count="32" Params="827611204, 256, 128, 2" Size="16384"/>
+				<Level Count="64" Params="827611204, 256, 256, 2" Size="32768"/>
+				<Level Count="16" Params="827611204, 512, 256, 2" Size="65536"/>
+				<Level Count="80" Params="827611204, 512, 512, 2" Size="131072"/>
+				<Level Count="32" Params="827611204, 1024, 512, 2" Size="262144"/>
+				<Level Count="16" Params="894720068, 8, 8, 2" Size="64"/>
+				<Level Count="16" Params="894720068, 8, 16, 2" Size="128"/>
+				<Level Count="32" Params="894720068, 16, 16, 2" Size="256"/>
+				<Level Count="16" Params="894720068, 16, 32, 2" Size="512"/>
+				<Level Count="16" Params="894720068, 16, 64, 2" Size="1024"/>
+				<Level Count="16" Params="894720068, 32, 16, 2" Size="512"/>
+				<Level Count="32" Params="894720068, 32, 32, 2" Size="1024"/>
+				<Level Count="16" Params="894720068, 32, 64, 2" Size="2048"/>
+				<Level Count="16" Params="894720068, 64, 32, 2" Size="2048"/>
+				<Level Count="32" Params="894720068, 64, 64, 2" Size="4096"/>
+				<Level Count="16" Params="894720068, 64, 128, 2" Size="8192"/>
+				<Level Count="16" Params="894720068, 128, 32, 2" Size="4096"/>
+				<Level Count="64" Params="894720068, 128, 64, 2" Size="8192"/>
+				<Level Count="64" Params="894720068, 128, 128, 2" Size="16384"/>
+				<Level Count="32" Params="894720068, 128, 256, 2" Size="32768"/>
+				<Level Count="32" Params="894720068, 256, 128, 2" Size="32768"/>
+				<Level Count="32" Params="894720068, 256, 256, 2" Size="65536"/>
+				<Level Count="32" Params="894720068, 512, 256, 2" Size="131072"/>
+				<Level Count="16" Params="894720068, 512, 512, 2" Size="262144"/>
+			</Levels>
+			<Levels Tag="mip3">
+				<Level Count="24" Params="827611204, 16, 16, 1" Size="128"/>
+				<Level Count="23" Params="827611204, 32, 32, 1" Size="512"/>
+				<Level Count="3" Params="827611204, 32, 64, 1" Size="1024"/>
+				<Level Count="2" Params="827611204, 32, 128, 1" Size="2048"/>
+				<Level Count="38" Params="827611204, 64, 64, 1" Size="2048"/>
+				<Level Count="4" Params="827611204, 64, 128, 1" Size="4096"/>
+				<Level Count="5" Params="827611204, 128, 64, 1" Size="4096"/>
+				<Level Count="17" Params="827611204, 128, 128, 1" Size="8192"/>
+				<Level Count="5" Params="827611204, 256, 128, 1" Size="16384"/>
+				<Level Count="114" Params="827611204, 256, 256, 1" Size="32768"/>
+				<Level Count="20" Params="827611204, 512, 256, 1" Size="65536"/>
+				<Level Count="1" Params="894720068, 4, 4, 1" Size="16"/>
+				<Level Count="1" Params="894720068, 4, 8, 1" Size="32"/>
+				<Level Count="3" Params="894720068, 8, 8, 1" Size="64"/>
+				<Level Count="1" Params="894720068, 8, 16, 1" Size="128"/>
+				<Level Count="2" Params="894720068, 8, 32, 1" Size="256"/>
+				<Level Count="3" Params="894720068, 16, 8, 1" Size="128"/>
+				<Level Count="10" Params="894720068, 16, 16, 1" Size="256"/>
+				<Level Count="2" Params="894720068, 16, 32, 1" Size="512"/>
+				<Level Count="4" Params="894720068, 32, 16, 1" Size="512"/>
+				<Level Count="9" Params="894720068, 32, 32, 1" Size="1024"/>
+				<Level Count="3" Params="894720068, 32, 64, 1" Size="2048"/>
+				<Level Count="2" Params="894720068, 64, 16, 1" Size="1024"/>
+				<Level Count="22" Params="894720068, 64, 32, 1" Size="2048"/>
+				<Level Count="69" Params="894720068, 64, 64, 1" Size="4096"/>
+				<Level Count="5" Params="894720068, 64, 128, 1" Size="8192"/>
+				<Level Count="12" Params="894720068, 128, 64, 1" Size="8192"/>
+				<Level Count="8" Params="894720068, 128, 128, 1" Size="16384"/>
+				<Level Count="2" Params="894720068, 256, 128, 1" Size="32768"/>
+				<Level Count="1" Params="894720068, 256, 256, 1" Size="65536"/>
+			</Levels>
+		</ResourceCache>
+		<ResourceCache Tag="VB  ">
+			<Levels Tag="lod0">
+				<Level Count="4" Params="0, 131072, 0, 0" Size="131072"/>
+				<Level Count="4" Params="0, 262144, 0, 0" Size="262144"/>
+				<Level Count="4" Params="0, 524288, 0, 0" Size="524288"/>
+				<Level Count="4" Params="0, 1048576, 0, 0" Size="1048576"/>
+				<Level Count="4" Params="0, 2097152, 0, 0" Size="2097152"/>
+				<Level Count="4" Params="0, 4194304, 0, 0" Size="4194304"/>
+				<Level Count="4" Params="0, 8388608, 0, 0" Size="8388608"/>
+			</Levels>
+			<Levels Tag="lod1">
+				<Level Count="8" Params="0, 131072, 0, 0" Size="131072"/>
+				<Level Count="8" Params="0, 262144, 0, 0" Size="262144"/>
+				<Level Count="8" Params="0, 524288, 0, 0" Size="524288"/>
+				<Level Count="8" Params="0, 1048576, 0, 0" Size="1048576"/>
+				<Level Count="8" Params="0, 2097152, 0, 0" Size="2097152"/>
+				<Level Count="8" Params="0, 4194304, 0, 0" Size="4194304"/>
+			</Levels>
+			<Levels Tag="lod2">
+				<Level Count="16" Params="0, 32768, 0, 0" Size="32768"/>
+				<Level Count="16" Params="0, 131072, 0, 0" Size="131072"/>
+				<Level Count="16" Params="0, 262144, 0, 0" Size="262144"/>
+				<Level Count="16" Params="0, 524288, 0, 0" Size="524288"/>
+				<Level Count="16" Params="0, 1048576, 0, 0" Size="1048576"/>
+				<Level Count="16" Params="0, 2097152, 0, 0" Size="2097152"/>
+				<Level Count="16" Params="0, 4194304, 0, 0" Size="4194304"/>
+			</Levels>
+			<Levels Tag="lod3">
+				<Level Count="1" Params="0, 32768, 0, 0" Size="32768"/>
+				<Level Count="1" Params="0, 65536, 0, 0" Size="65536"/>
+				<Level Count="8" Params="0, 131072, 0, 0" Size="131072"/>
+				<Level Count="13" Params="0, 262144, 0, 0" Size="262144"/>
+				<Level Count="24" Params="0, 524288, 0, 0" Size="524288"/>
+				<Level Count="15" Params="0, 1048576, 0, 0" Size="1048576"/>
+			</Levels>
+		</ResourceCache>
+	</Stat>
+	<Stat Name="Gpu">
+		<ResourceCache Tag="IB  ">
+			<Levels Tag="lod0">
+				<Level Count="8" Params="2, 32768, 0, 0" Size="32768"/>
+				<Level Count="8" Params="2, 131072, 0, 0" Size="131072"/>
+				<Level Count="8" Params="2, 262144, 0, 0" Size="262144"/>
+				<Level Count="8" Params="2, 524288, 0, 0" Size="524288"/>
+				<Level Count="8" Params="2, 1048576, 0, 0" Size="1048576"/>
+			</Levels>
+			<Levels Tag="lod1">
+				<Level Count="16" Params="2, 32768, 0, 0" Size="32768"/>
+				<Level Count="16" Params="2, 65536, 0, 0" Size="65536"/>
+				<Level Count="16" Params="2, 131072, 0, 0" Size="131072"/>
+				<Level Count="16" Params="2, 262144, 0, 0" Size="262144"/>
+				<Level Count="16" Params="2, 524288, 0, 0" Size="524288"/>
+				<Level Count="16" Params="2, 1048576, 0, 0" Size="1048576"/>
+			</Levels>
+			<Levels Tag="lod2">
+				<Level Count="32" Params="2, 8192, 0, 0" Size="8192"/>
+				<Level Count="32" Params="2, 32768, 0, 0" Size="32768"/>
+				<Level Count="32" Params="2, 65536, 0, 0" Size="65536"/>
+				<Level Count="32" Params="2, 131072, 0, 0" Size="131072"/>
+				<Level Count="32" Params="2, 262144, 0, 0" Size="262144"/>
+				<Level Count="32" Params="2, 524288, 0, 0" Size="524288"/>
+			</Levels>
+			<Levels Tag="lod3">
+				<Level Count="4" Params="2, 8192, 0, 0" Size="8192"/>
+				<Level Count="12" Params="2, 16384, 0, 0" Size="16384"/>
+				<Level Count="52" Params="2, 32768, 0, 0" Size="32768"/>
+				<Level Count="76" Params="2, 65536, 0, 0" Size="65536"/>
+				<Level Count="100" Params="2, 131072, 0, 0" Size="131072"/>
+				<Level Count="4" Params="2, 262144, 0, 0" Size="262144"/>
+			</Levels>
+		</ResourceCache>
+		<ResourceCache Tag="TMIP">
+			<Levels Tag="lod0">
+				<Level Count="4" Params="21, 1024, 1024, 1" Size="4194304"/>
+				<Level Count="4" Params="81, 1024, 1024, 1" Size="2097152"/>
+			</Levels>
+			<Levels Tag="lod1">
+				<Level Count="8" Params="21, 512, 512, 1" Size="1048576"/>
+				<Level Count="8" Params="81, 512, 512, 1" Size="524288"/>
+			</Levels>
+			<Levels Tag="lod2">
+				<Level Count="16" Params="21, 256, 256, 1" Size="262144"/>
+				<Level Count="16" Params="81, 256, 256, 1" Size="131072"/>
+			</Levels>
+			<Levels Tag="lod3">
+				<Level Count="121" Params="21, 128, 128, 1" Size="65536"/>
+				<Level Count="121" Params="81, 128, 128, 1" Size="32768"/>
+			</Levels>
+			<Levels Tag="mip0">
+				<Level Count="12" Params="827611204, 128, 128, 4" Size="8192"/>
+				<Level Count="8" Params="827611204, 256, 256, 4" Size="32768"/>
+				<Level Count="4" Params="827611204, 256, 512, 4" Size="65536"/>
+				<Level Count="2" Params="827611204, 256, 1024, 4" Size="131072"/>
+				<Level Count="12" Params="827611204, 512, 512, 4" Size="131072"/>
+				<Level Count="2" Params="827611204, 512, 1024, 4" Size="262144"/>
+				<Level Count="4" Params="827611204, 1024, 512, 4" Size="262144"/>
+				<Level Count="8" Params="827611204, 1024, 1024, 4" Size="524288"/>
+				<Level Count="2" Params="827611204, 2048, 1024, 4" Size="1048576"/>
+				<Level Count="10" Params="827611204, 2048, 2048, 4" Size="2097152"/>
+				<Level Count="4" Params="827611204, 4096, 2048, 4" Size="4194304"/>
+				<Level Count="2" Params="894720068, 32, 32, 4" Size="1024"/>
+				<Level Count="2" Params="894720068, 32, 64, 4" Size="2048"/>
+				<Level Count="4" Params="894720068, 64, 64, 4" Size="4096"/>
+				<Level Count="2" Params="894720068, 64, 128, 4" Size="8192"/>
+				<Level Count="2" Params="894720068, 64, 256, 4" Size="16384"/>
+				<Level Count="2" Params="894720068, 128, 64, 4" Size="8192"/>
+				<Level Count="4" Params="894720068, 128, 128, 4" Size="16384"/>
+				<Level Count="2" Params="894720068, 128, 256, 4" Size="32768"/>
+				<Level Count="2" Params="894720068, 256, 128, 4" Size="32768"/>
+				<Level Count="4" Params="894720068, 256, 256, 4" Size="65536"/>
+				<Level Count="2" Params="894720068, 256, 512, 4" Size="131072"/>
+				<Level Count="2" Params="894720068, 512, 128, 4" Size="65536"/>
+				<Level Count="8" Params="894720068, 512, 256, 4" Size="131072"/>
+				<Level Count="8" Params="894720068, 512, 512, 4" Size="262144"/>
+				<Level Count="4" Params="894720068, 512, 1024, 4" Size="524288"/>
+				<Level Count="4" Params="894720068, 1024, 512, 4" Size="524288"/>
+				<Level Count="4" Params="894720068, 1024, 1024, 4" Size="1048576"/>
+				<Level Count="4" Params="894720068, 2048, 1024, 4" Size="2097152"/>
+				<Level Count="2" Params="894720068, 2048, 2048, 4" Size="4194304"/>
+			</Levels>
+			<Levels Tag="mip1">
+				<Level Count="24" Params="827611204, 64, 64, 3" Size="2048"/>
+				<Level Count="16" Params="827611204, 128, 128, 3" Size="8192"/>
+				<Level Count="8" Params="827611204, 128, 256, 3" Size="16384"/>
+				<Level Count="4" Params="827611204, 128, 512, 3" Size="32768"/>
+				<Level Count="24" Params="827611204, 256, 256, 3" Size="32768"/>
+				<Level Count="4" Params="827611204, 256, 512, 3" Size="65536"/>
+				<Level Count="8" Params="827611204, 512, 256, 3" Size="65536"/>
+				<Level Count="16" Params="827611204, 512, 512, 3" Size="131072"/>
+				<Level Count="4" Params="827611204, 1024, 512, 3" Size="262144"/>
+				<Level Count="20" Params="827611204, 1024, 1024, 3" Size="524288"/>
+				<Level Count="8" Params="827611204, 2048, 1024, 3" Size="1048576"/>
+				<Level Count="4" Params="894720068, 16, 16, 3" Size="256"/>
+				<Level Count="4" Params="894720068, 16, 32, 3" Size="512"/>
+				<Level Count="8" Params="894720068, 32, 32, 3" Size="1024"/>
+				<Level Count="4" Params="894720068, 32, 64, 3" Size="2048"/>
+				<Level Count="4" Params="894720068, 32, 128, 3" Size="4096"/>
+				<Level Count="4" Params="894720068, 64, 32, 3" Size="2048"/>
+				<Level Count="8" Params="894720068, 64, 64, 3" Size="4096"/>
+				<Level Count="4" Params="894720068, 64, 128, 3" Size="8192"/>
+				<Level Count="4" Params="894720068, 128, 64, 3" Size="8192"/>
+				<Level Count="8" Params="894720068, 128, 128, 3" Size="16384"/>
+				<Level Count="4" Params="894720068, 128, 256, 3" Size="32768"/>
+				<Level Count="4" Params="894720068, 256, 64, 3" Size="16384"/>
+				<Level Count="16" Params="894720068, 256, 128, 3" Size="32768"/>
+				<Level Count="16" Params="894720068, 256, 256, 3" Size="65536"/>
+				<Level Count="8" Params="894720068, 256, 512, 3" Size="131072"/>
+				<Level Count="8" Params="894720068, 512, 256, 3" Size="131072"/>
+				<Level Count="8" Params="894720068, 512, 512, 3" Size="262144"/>
+				<Level Count="8" Params="894720068, 1024, 512, 3" Size="524288"/>
+				<Level Count="4" Params="894720068, 1024, 1024, 3" Size="1048576"/>
+			</Levels>
+			<Levels Tag="mip2">
+				<Level Count="48" Params="827611204, 32, 32, 2" Size="512"/>
+				<Level Count="32" Params="827611204, 64, 64, 2" Size="2048"/>
+				<Level Count="16" Params="827611204, 64, 128, 2" Size="4096"/>
+				<Level Count="8" Params="827611204, 64, 256, 2" Size="8192"/>
+				<Level Count="48" Params="827611204, 128, 128, 2" Size="8192"/>
+				<Level Count="8" Params="827611204, 128, 256, 2" Size="16384"/>
+				<Level Count="16" Params="827611204, 256, 128, 2" Size="16384"/>
+				<Level Count="32" Params="827611204, 256, 256, 2" Size="32768"/>
+				<Level Count="8" Params="827611204, 512, 256, 2" Size="65536"/>
+				<Level Count="40" Params="827611204, 512, 512, 2" Size="131072"/>
+				<Level Count="16" Params="827611204, 1024, 512, 2" Size="262144"/>
+				<Level Count="8" Params="894720068, 8, 8, 2" Size="64"/>
+				<Level Count="8" Params="894720068, 8, 16, 2" Size="128"/>
+				<Level Count="16" Params="894720068, 16, 16, 2" Size="256"/>
+				<Level Count="8" Params="894720068, 16, 32, 2" Size="512"/>
+				<Level Count="8" Params="894720068, 16, 64, 2" Size="1024"/>
+				<Level Count="8" Params="894720068, 32, 16, 2" Size="512"/>
+				<Level Count="16" Params="894720068, 32, 32, 2" Size="1024"/>
+				<Level Count="8" Params="894720068, 32, 64, 2" Size="2048"/>
+				<Level Count="8" Params="894720068, 64, 32, 2" Size="2048"/>
+				<Level Count="16" Params="894720068, 64, 64, 2" Size="4096"/>
+				<Level Count="8" Params="894720068, 64, 128, 2" Size="8192"/>
+				<Level Count="8" Params="894720068, 128, 32, 2" Size="4096"/>
+				<Level Count="32" Params="894720068, 128, 64, 2" Size="8192"/>
+				<Level Count="32" Params="894720068, 128, 128, 2" Size="16384"/>
+				<Level Count="16" Params="894720068, 128, 256, 2" Size="32768"/>
+				<Level Count="16" Params="894720068, 256, 128, 2" Size="32768"/>
+				<Level Count="16" Params="894720068, 256, 256, 2" Size="65536"/>
+				<Level Count="16" Params="894720068, 512, 256, 2" Size="131072"/>
+				<Level Count="8" Params="894720068, 512, 512, 2" Size="262144"/>
+			</Levels>
+			<Levels Tag="mip3">
+				<Level Count="24" Params="827611204, 16, 16, 1" Size="128"/>
+				<Level Count="23" Params="827611204, 32, 32, 1" Size="512"/>
+				<Level Count="3" Params="827611204, 32, 64, 1" Size="1024"/>
+				<Level Count="2" Params="827611204, 32, 128, 1" Size="2048"/>
+				<Level Count="38" Params="827611204, 64, 64, 1" Size="2048"/>
+				<Level Count="4" Params="827611204, 64, 128, 1" Size="4096"/>
+				<Level Count="5" Params="827611204, 128, 64, 1" Size="4096"/>
+				<Level Count="17" Params="827611204, 128, 128, 1" Size="8192"/>
+				<Level Count="5" Params="827611204, 256, 128, 1" Size="16384"/>
+				<Level Count="114" Params="827611204, 256, 256, 1" Size="32768"/>
+				<Level Count="20" Params="827611204, 512, 256, 1" Size="65536"/>
+				<Level Count="1" Params="894720068, 4, 4, 1" Size="16"/>
+				<Level Count="1" Params="894720068, 4, 8, 1" Size="32"/>
+				<Level Count="3" Params="894720068, 8, 8, 1" Size="64"/>
+				<Level Count="1" Params="894720068, 8, 16, 1" Size="128"/>
+				<Level Count="2" Params="894720068, 8, 32, 1" Size="256"/>
+				<Level Count="3" Params="894720068, 16, 8, 1" Size="128"/>
+				<Level Count="10" Params="894720068, 16, 16, 1" Size="256"/>
+				<Level Count="2" Params="894720068, 16, 32, 1" Size="512"/>
+				<Level Count="4" Params="894720068, 32, 16, 1" Size="512"/>
+				<Level Count="9" Params="894720068, 32, 32, 1" Size="1024"/>
+				<Level Count="3" Params="894720068, 32, 64, 1" Size="2048"/>
+				<Level Count="2" Params="894720068, 64, 16, 1" Size="1024"/>
+				<Level Count="22" Params="894720068, 64, 32, 1" Size="2048"/>
+				<Level Count="69" Params="894720068, 64, 64, 1" Size="4096"/>
+				<Level Count="5" Params="894720068, 64, 128, 1" Size="8192"/>
+				<Level Count="12" Params="894720068, 128, 64, 1" Size="8192"/>
+				<Level Count="8" Params="894720068, 128, 128, 1" Size="16384"/>
+				<Level Count="2" Params="894720068, 256, 128, 1" Size="32768"/>
+				<Level Count="1" Params="894720068, 256, 256, 1" Size="65536"/>
+			</Levels>
+		</ResourceCache>
+		<ResourceCache Tag="VB  ">
+			<Levels Tag="lod0">
+				<Level Count="2" Params="0, 131072, 0, 0" Size="131072"/>
+				<Level Count="2" Params="0, 262144, 0, 0" Size="262144"/>
+				<Level Count="2" Params="0, 524288, 0, 0" Size="524288"/>
+				<Level Count="2" Params="0, 1048576, 0, 0" Size="1048576"/>
+				<Level Count="2" Params="0, 2097152, 0, 0" Size="2097152"/>
+				<Level Count="2" Params="0, 4194304, 0, 0" Size="4194304"/>
+				<Level Count="2" Params="0, 8388608, 0, 0" Size="8388608"/>
+			</Levels>
+			<Levels Tag="lod1">
+				<Level Count="4" Params="0, 131072, 0, 0" Size="131072"/>
+				<Level Count="4" Params="0, 262144, 0, 0" Size="262144"/>
+				<Level Count="4" Params="0, 524288, 0, 0" Size="524288"/>
+				<Level Count="4" Params="0, 1048576, 0, 0" Size="1048576"/>
+				<Level Count="4" Params="0, 2097152, 0, 0" Size="2097152"/>
+				<Level Count="4" Params="0, 4194304, 0, 0" Size="4194304"/>
+			</Levels>
+			<Levels Tag="lod2">
+				<Level Count="8" Params="0, 32768, 0, 0" Size="32768"/>
+				<Level Count="8" Params="0, 131072, 0, 0" Size="131072"/>
+				<Level Count="8" Params="0, 262144, 0, 0" Size="262144"/>
+				<Level Count="8" Params="0, 524288, 0, 0" Size="524288"/>
+				<Level Count="8" Params="0, 1048576, 0, 0" Size="1048576"/>
+				<Level Count="8" Params="0, 2097152, 0, 0" Size="2097152"/>
+				<Level Count="8" Params="0, 4194304, 0, 0" Size="4194304"/>
+			</Levels>
+			<Levels Tag="lod3">
+				<Level Count="1" Params="0, 32768, 0, 0" Size="32768"/>
+				<Level Count="1" Params="0, 65536, 0, 0" Size="65536"/>
+				<Level Count="8" Params="0, 131072, 0, 0" Size="131072"/>
+				<Level Count="13" Params="0, 262144, 0, 0" Size="262144"/>
+				<Level Count="24" Params="0, 524288, 0, 0" Size="524288"/>
+				<Level Count="15" Params="0, 1048576, 0, 0" Size="1048576"/>
+			</Levels>
+		</ResourceCache>
+	</Stat>
+</Stats>

@@ -1,0 +1,9 @@
+<Node Name="Moscow" Activated="1">
+  <Childs>
+    <!--Node ref="/env/Test_env.graph.xml"/-->
+
+    <Node ref="/Location/NaberejnayaAll_lod1.graph.bin"/>
+    <Node ref="/loc/water/water.scene.xml"/>
+    <Node ref="/loc/city.wires.xml"/>
+  </Childs>
+</Node>

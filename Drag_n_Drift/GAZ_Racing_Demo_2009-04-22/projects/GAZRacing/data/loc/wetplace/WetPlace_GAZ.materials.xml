@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MaterialLibrary>
+  <Material Name="WetPlace:Asphalt" Extends="Roads:Asphalt">
+    <Parameters>
+      <Texture Name="L3_WetnessMap" Value="/loc/wetplace/WetPlace.tga" />
+    </Parameters>
+  </Material>
+</MaterialLibrary>

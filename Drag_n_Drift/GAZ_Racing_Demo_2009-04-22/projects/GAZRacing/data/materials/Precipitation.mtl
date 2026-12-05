@@ -1,0 +1,11 @@
+<?xml version="1.0" ?><MaterialLibrary>
+	<Material DrawMaterial="PrecipitationRot" Name="LivsPrecipitation">
+		<Parameters>
+			<Texture Name="DiffuseMap" Value="/textures/particle_leaves.dds"/>
+			<float Name="TexFrameWidth" Value="0.125"/>
+			<float Name="DepthSoftBound" Value="1.0"/>
+			<float Name="Turbulence" Value="3.0"/>
+			<float Name="TurbulenceSpeed" Value="0.1"/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

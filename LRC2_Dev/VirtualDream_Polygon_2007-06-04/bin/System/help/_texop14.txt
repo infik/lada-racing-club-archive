@@ -1,0 +1,1 @@
+Linearly blend this texture stage, using a scalar alpha set with the D3DRS_TEXTUREFACTOR render state. S = Arg1*(Alpha)+Arg2*(1-Alpha)

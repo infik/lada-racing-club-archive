@@ -1,0 +1,1 @@
+Performs a multiply-accumulate operation. It takes the last two arguments, multiplies them together, and adds them to the remaining inputsource argument, and places that into the result. S = Arg1 + Arg2*Arg3

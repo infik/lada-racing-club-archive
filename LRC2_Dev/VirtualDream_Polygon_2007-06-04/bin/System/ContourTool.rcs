@@ -1,0 +1,137 @@
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Level Contour Tool";
+	font	"default";
+	pos 	100,100,308,260;
+	color	120,120,120;
+	image	"DefaultBackground.t"
+	closeicon;
+	caption;
+	border;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"text";
+	title	"none";
+	pos 	2,2,302,20;
+	id		RID_CT_FILENAME;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Save";
+	offsetbysize 0,1;
+	offset 0,2;
+	xpos 2;
+	winsize 150,20;
+	id		RID_CT_SAVE;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Load";
+	offsetbysize 1,0;
+	offset 1,0;
+	//winsize 150,20;
+	id		RID_CT_LOAD;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Assign to Level";
+	offsetbysize 0,1;
+	offset 0,2;
+	xpos 2;
+	winsize 301,20;
+	
+	id		RID_CT_ASSIGN;
+	border;
+}
+
+
+window
+{
+	class	"list";
+	title	"";
+	offsetbysize 0,1;
+	offset 0,2;
+	xpos 1;
+	winsize 301,100;
+	id		RID_CT_CONTOURSLIST;
+	invborder;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"New";
+	offsetbysize 0,1;
+	offset 0,2;
+	xpos 2;
+	winsize 59,20;
+	id		RID_CT_NEW;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Edit";
+	offsetbysize 1,0;
+	offset 1,0;
+	id		RID_CT_EDIT;
+	border;
+	flip;
+}
+
+window
+{
+	class	"button";
+	title	"Merge";
+	offsetbysize 1,0;
+	offset 1,0;
+	id		RID_CT_MERGE;
+	border;
+}
+window
+{
+	class	"button";
+	title	"Del";
+	offsetbysize 1,0;
+	offset 1,0;
+	id		RID_CT_DEL;
+	border;
+}
+window
+{
+	class	"button";
+	title	"Flip N";
+	offsetbysize 1,0;
+	offset 1,0;
+	id		RID_CT_FLIPNORMALS;
+	border;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Render";
+	offsetbysize 0,1; offset 0,2; xpos 2;
+	winsize 140,20;
+	id		RID_CT_RENDER;
+}

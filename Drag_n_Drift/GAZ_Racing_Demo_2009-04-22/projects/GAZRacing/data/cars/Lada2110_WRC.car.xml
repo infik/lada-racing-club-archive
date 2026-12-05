@@ -1,0 +1,81 @@
+<BaseCar Name="Lada2110_WRC" MaxSteerAngle="0.61086524">
+  <Config File="/cars/Lada2110/lada2110_mgu2007.carx.xml" />
+  <Design File="/cars/Lada2110/lada2110.design.xml" />
+  <Scene File="/cars/Lada2110/lada2110.scene.xml" />
+  <!--Driver File="/characters/Driver/object.xml" /-->
+	<Sounds File=""/>
+  <!-- -->
+  <!--Deformation AnimController="cars/controller.xml">
+    <PartGroup>
+      <Part Class="DeformPart" Name="Car">
+        <StateGroup>
+          <State Class="BoneDeform" />
+        </StateGroup>
+        <TriggerGroup>
+          <Trigger Name="Box_QuarterPanel_Front_06" />
+          <Trigger Name="Box_QuarterPanel_Rear_left_04" />
+          <Trigger Name="Box_Body_left_BumperRear_02" />
+          <Trigger Name="Box_door_right_forward_05" />
+          <Trigger Name="Box_door_right_forward_04" />
+          <Trigger Name="Box_door_right_forward_03" />
+          <Trigger Name="Box_door_right_forward_02" />
+          <Trigger Name="Box_door_right_forward_01" />
+          <Trigger Name="Box_door_right_back_01" />
+          <Trigger Name="Box_door_right_back_02" />
+          <Trigger Name="Box_door_right_back_03" />
+          <Trigger Name="Box_door_right_back_04" />
+          <Trigger Name="Body_QuaterPanel_Rear_right05" />
+          <Trigger Name="Body_QuaterPanel_Rear_right04" />
+          <Trigger Name="Body_QuaterPanel_Rear_right02" />
+          <Trigger Name="Body_QuaterPanel_Rear_right01" />
+          <Trigger Name="Body_QuaterPanel_Rear_right03" />
+          <Trigger Name="Body_QuaterPanel_Rear_right06" />
+          <Trigger Name="Box_Body_Trunk_03" />
+          <Trigger Name="Box_Body_Trunk_04" />
+          <Trigger Name="Box_Body_Trunk_01" />
+          <Trigger Name="Box_Body_Trunk_02" />
+          <Trigger Name="Box_Body_right_BumperRear_01" />
+          <Trigger Name="Box_Body_left_BumperRear_03" />
+          <Trigger Name="Box_Body_right_BumperRear_02" />
+          <Trigger Name="Box_kricha_04" />
+          <Trigger Name="Box_kricha_03" />
+          <Trigger Name="Box_kricha_01" />
+          <Trigger Name="Box_kricha_02" />
+          <Trigger Name="Box_QuarterPanel_Rear_left_06" />
+          <Trigger Name="Body_porog_right_01" />
+          <Trigger Name="Body_porog_right_02" />
+          <Trigger Name="Box_QuarterPanel_Rear_left_05" />
+          <Trigger Name="Box_QuarterPanel_Rear_left_03" />
+          <Trigger Name="Box_QuarterPanel_Rear_left_02" />
+          <Trigger Name="Box_QuarterPanel_Rear_left_01" />
+          <Trigger Name="Box_door_left_back_03" />
+          <Trigger Name="Box_door_left_back_04" />
+          <Trigger Name="Box_door_left_back_02" />
+          <Trigger Name="Box_door_left_back_01" />
+          <Trigger Name="Box_door_left_forward_03" />
+          <Trigger Name="Box_door_left_forward_02" />
+          <Trigger Name="Box_door_left_forward_01" />
+          <Trigger Name="Box_door_left_forward_05" />
+          <Trigger Name="Box_door_left_forward_04" />
+          <Trigger Name="Box_porog_left_01" />
+          <Trigger Name="Box_porog_left_02" />
+          <Trigger Name="Box_capot_center_up" />
+          <Trigger Name="Box_capot_center_down" />
+          <Trigger Name="Box_capot_right" />
+          <Trigger Name="box_capot_left" />
+          <Trigger Name="Body_BumperFront_03" />
+          <Trigger Name="Body_BumperFront_01" />
+          <Trigger Name="Body_BumperFront_03" />
+          <Trigger Name="Body_BumperFront_04" />
+          <Trigger Name="Box_QuarterPanel_Front_03" />
+          <Trigger Name="Box_QuarterPanel_Front_04" />
+          <Trigger Name="Box_QuarterPanel_Front_05" />
+          <Trigger Name="Box_QuarterPanel_Front_07" />
+          <Trigger Name="Box_QuarterPanel_Front_08" />
+          <Trigger Name="Box_QuarterPanel_Front_02" />
+          <Trigger Name="Box_QuarterPanel_Front_01" />
+        </TriggerGroup>
+      </Part>
+    </PartGroup>
+  </Deformation-->
+</BaseCar>

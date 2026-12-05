@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<Missions>
+  <Mission id="Race_Polygon" Title="Гонка на Полигоне" Type="CarMission" PlayerType="CarPlayerLada2110" CameraMode="FreeModeX" Comments="level 5 description" Scene="Resources\lrc_polygon\lrc_polygon.scene" Physics="resources\phys\physics_drag.xps" StartTraffic="Player0_1" StartLane="Line01" StartPos="0" Laps="9999" AutoExposition="0">
+    <Waves>
+      <Wave Name="Start" Logic="resources\Missions\polygon_start.logic.xps" />
+    </Waves>
+    <Roads>
+      <Road Name="Player0_1" Traffic="Resources\PhisicsTest\Player0_1.traffic.xps" />
+      <Road Name="Player0_2" Traffic="Resources\PhisicsTest\Player0_2.traffic.xps" />
+      <Road Name="Player0_3" Traffic="Resources\PhisicsTest\Player0_3.traffic.xps" />
+      <Road Name="Player0_4" Traffic="Resources\PhisicsTest\Player0_4.traffic.xps" />
+    </Roads>
+    <SubMissions>
+      <SubMission Type="FreeRide" PlayerRoad="Player0_1" Laps="3" />
+      <SubMission Type="Drift" PlayerRoad="Player0_2" Laps="3" />
+      <SubMission Type="FreeRide" PlayerRoad="Player0_3" Laps="0" />
+      <SubMission Type="FreeRide" PlayerRoad="Player0_4" Laps="3" />
+    </SubMissions>
+    <Opponents />
+    <ShaderGlobals>
+      <Float name="HDRScale" value="1" />
+      <Texture name="ENVMAP" value="resources/envmap.t" />
+      <Texture name="RoadDirt" value="Resources/Road/Road_Dirt.dds" />
+      <Float name="RoadDirtScale" value="0.002" />
+      <Float name="RoadReflectivity" value="0.1" />
+    </ShaderGlobals>
+  </Mission>
+</Missions>

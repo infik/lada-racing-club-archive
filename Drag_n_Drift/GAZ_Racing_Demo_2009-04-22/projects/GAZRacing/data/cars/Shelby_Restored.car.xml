@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BaseCar Name="Shelby">
+  <Config File="/cars/Shelby/shelby.carx.xml" />
+  <Scene File="/cars/Shelby/shelby.restored.scene.xml" />
+  <Design File="/cars/Shelby/shelby.restored.design.xml" />
+  <Childs>
+    <Node Name="EngineSound">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/engine" Event="Car_1" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound0">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound1">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound2">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+    <Node Name="SkidSound3">
+      <SceneObjects>
+        <SoundObject Type="Event" Sound="" EventGroup="sounds/wheel" Event="skid" />
+      </SceneObjects>
+    </Node>
+  </Childs>
+</BaseCar>

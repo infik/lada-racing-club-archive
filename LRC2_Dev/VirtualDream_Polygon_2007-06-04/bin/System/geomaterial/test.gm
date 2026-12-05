@@ -1,0 +1,8 @@
+normal = 1;
+tangentandbinormal = 0;
+bonespervertex = 4;
+fxshader = "System/dxeffect/test.fx"
+// vertex_color 0 = "Vertex_Color";
+// vertex_uv 0 = "CubicUv";
+// texture 0 = "diffuse_map";
+// vertex_uv 0 = "Texture_Projection1";

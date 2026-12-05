@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Race Name="RaceLRC2Garage" Physics="/loc/LRC2Garage/garage.pscene.xml" Scene="/loc/LRC2Garage/garage.scene.xml" Activated="1">
+  <SubRace Type="Freeride" Path="">
+    <Player Name="Player" UseSteeringHelper="1" Control="Freeride" Type="User" Car="/cars/Lada2110_WRC.car.xml" Lane="0" StartPos="0.0" FinishPos="1.0" />
+    <PlayerStart Pos="-0.5, 0.9, 0.5" Rot="0, 0, 0" />
+  </SubRace>
+</Race>

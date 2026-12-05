@@ -1,0 +1,8 @@
+normal = 1;
+tangentandbinormal = 0;
+bonespervertex = 0;
+
+vertex_uv 0 = "uv0";
+texture 0 = "tex_diffuse";
+meshtype = morph;
+fxshader = "System/dxeffect/test_morph.fx"

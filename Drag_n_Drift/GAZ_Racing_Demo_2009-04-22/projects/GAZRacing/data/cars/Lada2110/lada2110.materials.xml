@@ -1,0 +1,65 @@
+<MaterialLibrary>
+   <Material Name="Lada2110:SalonFacing" Extends="Car:SalonPlastic">
+      <Parameters>
+		<Texture Name="NormalMap" Value="/cars/Lada2110/textures/salon_NM.dds"/>
+		<Texture Name="DiffuseMap" Value="/cars/Lada2110/textures/salon_DIF.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2110:SalonPanel" Extends="Car:SalonPanel">
+      <Parameters>
+		<Texture Name="DiffuseMap" Value="/cars/Lada2110/textures/2110_11_12_panel_stock.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2110:SalonTorpedo" Extends="Car:SalonPlastic">
+      <Parameters>
+		<Texture Name="NormalMap" Value="/cars/Lada2110/textures/2110_panel_NM.dds"/>
+		<Texture Name="DiffuseMap" Value="/cars/Lada2110/textures/2110_panel_DIF.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2110:SalonKPP" Extends="Car:SalonPlastic">
+      <Parameters>
+		<Texture Name="NormalMap" Value="/cars/Lada2110/textures/Shiftarm_NM.dds"/>
+		<Texture Name="DiffuseMap" Value="/cars/Lada2110/textures/Shiftarm_DIF.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2110:SteeringWheel" Extends="Car:SalonPlastic">
+      <Parameters>
+		<Texture Name="NormalMap" Value="/cars/Lada2110/textures/Steering_Wheel_NM.dds"/>
+		<Texture Name="DiffuseMap" Value="/cars/Lada2110/textures/Steering_Wheel_DIF.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2110:BodyPaint" Extends="Car:Varnish">
+      <Parameters>
+         <Texture Name="BumpNoiseMap" Value="/cars/Lada2110/textures/bumpnoise512.dds"/>
+         <Texture Name="DiffuseMap" Value="/cars/Lada2110/textures/2110_texture.dds"/>
+         <Float3 Name="diff1Color" Value="0.866667, 0.000000, 0.000000"/>
+         <Float3 Name="diff2Color" Value="0.435294, 0.000000, 0.000000"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2110:Simple" Extends="Car:Simple">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Lada2110/textures/2110_texture.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2110:Tyre" Extends="Car:Tyre">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Lada2110/textures/tyre.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2110:Windows" Extends="Car:Glass">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Lada2110/textures/2110_texture.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2110:Chrome" Extends="Car:Chrome">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Lada2110/textures/2110_texture.dds"/>
+      </Parameters>
+   </Material>
+   <Material Name="Lada2110:SalonLeather" Extends="Car:SalonLeather">
+      <Parameters>
+         <Texture Name="DiffuseMap" Value="/cars/Lada2110/textures/salon_DIF.dds"/>
+         <Texture Name="NormalMap" Value="/cars/Lada2110/textures/salon_NM.dds"/>
+      </Parameters>
+   </Material>
+</MaterialLibrary>

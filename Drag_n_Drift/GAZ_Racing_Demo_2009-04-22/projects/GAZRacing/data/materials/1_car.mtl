@@ -1,0 +1,67 @@
+<?xml version="1.0" ?><MaterialLibrary>
+   <Material DrawMaterial="Diffuse" Name="Car:Simple">
+      <Parameters>
+      </Parameters>
+   </Material>
+   <Material DrawMaterial="DiffuseMask" Name="Car:BrakeDisk">
+      <Parameters>
+      </Parameters>
+   </Material>
+   <!--Material Name="Car:BodyPaint" DrawMaterial="Metal_Flake">
+      <Parameters>
+         <Texture Name="BumpNoiseMap" Value="/artwork/Textures/bumpnoise512.dds"/>
+         <Float3 Name="diff1Color" Value="0.5, 0.5, 0.5"/>
+         <Float3 Name="diff2Color" Value="0.2, 0.2, 0.2"/>
+         <Int Name="UseDynReflectCubeMap" Value="1"/>
+      </Parameters>
+   </Material-->
+   <Material DrawMaterial="Varnish" Name="Car:Varnish">
+      <Parameters>
+         <Texture Name="BumpNoiseMap" Value="/artwork/textures/bumpnoise512.dds"/>
+         <Int Name="UseDynReflectCubeMap" Value="1"/>
+      </Parameters>
+   </Material>
+   <Material DrawMaterial="Envmap" Name="Car:Chrome">
+      <Parameters>
+      </Parameters>
+   </Material>
+   <Material DrawMaterial="Normal" Name="Car:Tyre">
+      <Parameters>
+         <Float Name="glossiness" Value="0.2"/>
+      </Parameters>
+   </Material>
+   <Material DrawMaterial="EnvmapBlend" Name="Car:Glass">
+      <Parameters>
+         <Float Name="opacity" Value="0.0"/>
+         <Int Name="UseDynReflectCubeMap" Value="1"/>
+      </Parameters>
+   </Material>
+   <Material DrawMaterial="Diffuse" Name="Car:Salon">
+      <Parameters>
+      </Parameters>
+   </Material>
+   <Material DrawMaterial="Velvet" Name="Car:SalonVelvet">
+      <Parameters>
+      </Parameters>
+   </Material>
+   <Material DrawMaterial="Normal" Name="Car:SalonLeather">
+      <Parameters>
+      </Parameters>
+   </Material>
+   <Material DrawMaterial="Diffuse" Name="Car:SalonPanel">
+      <Parameters>
+      </Parameters>
+   </Material>
+   <Material DrawMaterial="Normal" Name="Car:SalonPlastic">
+      <Parameters>
+      </Parameters>
+   </Material>
+   <Material DrawMaterial="Normal" Name="Car:SalonFabric">
+      <Parameters>
+      </Parameters>
+   </Material>
+   <Material DrawMaterial="Diffuse" Name="Car:Lights">
+      <Parameters>
+      </Parameters>
+   </Material>
+</MaterialLibrary>

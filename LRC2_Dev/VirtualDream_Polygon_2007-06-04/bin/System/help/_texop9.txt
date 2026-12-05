@@ -1,0 +1,1 @@
+Add the components of the arguments with a –0.5 bias, and shift the products to the left 1 bit. S = (Arg1+Arg2-0.5)<<1

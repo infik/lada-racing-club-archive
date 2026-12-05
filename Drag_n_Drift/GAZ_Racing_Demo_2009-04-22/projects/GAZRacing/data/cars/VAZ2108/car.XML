@@ -1,0 +1,275 @@
+<Node Name="Scene Root" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="0">
+    <Childs>
+        <Node Name="Car" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.000715196, -0.179569, -0.071692" Activated="1">
+            <Childs>
+                <Node Name="Brake_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.724394, -0.185545, 1.23367" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.723606, -0.185545, 1.23367" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.724394, -0.185545, -1.28296" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Brake_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.723606, -0.185545, -1.28296" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/Brake_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="light_back_off" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000715166, 0.145708, -0.00254324" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/light_back_off.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="light_back_on" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000715166, 0.145708, -0.00254324" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/light_back_on.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="light_gabarit_off" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000715166, 0.145708, -0.00254324" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/light_gabarit_off.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="light_gabarit_on" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000715166, 0.145708, -0.00254324" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/light_gabarit_on.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="light_stop_off" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000715166, 0.145708, -0.00254324" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/light_stop_off.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="light_stop_on" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000715166, 0.145708, -0.00254324" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/light_stop_on.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="light_turn_left_off" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000715166, 0.145708, -0.00254324" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/light_turn_left_off.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="light_turn_left_on" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000715166, 0.145708, -0.00254324" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/light_turn_left_on.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="light_turn_right_off" X_Axis="1, 0, -1.74846e-007" Y_Axis="3.0571e-014, 1, 1.74846e-007" Z_Axis="1.74846e-007, -1.74846e-007, 1" Position="-0.000715166, 0.145708, -0.00254324" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/light_turn_right_off.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="light_turn_right_on" X_Axis="1, 0, -1.74846e-007" Y_Axis="3.0571e-014, 1, 1.74846e-007" Z_Axis="1.74846e-007, -1.74846e-007, 1" Position="-0.000715166, 0.145708, -0.00254324" Activated="1">
+                    <SceneObjects>
+                        <Surface Geometry="geometry/light_turn_right_on.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                        </Surface>
+                    </SceneObjects>
+                </Node>
+                <Node Name="Body" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000715137, 0.244479, 0.071692" Activated="1">
+                    <Childs>
+                        <Node Name="Body" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.98023e-008, -0.0987711, -0.0742315" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Body.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:BodyPaint">
+                                    <ObjMaterial>
+                                        <Parameters>
+                                            <Texture Name="DiffuseMap" Value="/cars/VAZ2108/textures/body2108.dds" />
+                                        </Parameters>
+                                    </ObjMaterial>
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Chrome" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.98023e-008, -0.0987711, -0.0742315" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Chrome.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Metal">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Dno" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.98023e-008, -0.0987711, -0.0742315" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Dno.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                                </Surface>
+                                <Surface Geometry="geometry/Dno.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Fari" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.98023e-008, -0.0987711, -0.0742315" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Fari.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Glass" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.98023e-008, -0.0987711, -0.0742315" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Glass.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Lights">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Metal" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.98023e-008, -0.0987711, -0.0742315" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Metal.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Metal">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Mirror" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.98023e-008, -0.0987711, -0.0742315" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Mirror.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Metal">
+                                </Surface>
+                                <Surface Geometry="geometry/Mirror.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Metal">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Plastic" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.98023e-008, -0.0987711, -0.0742315" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Plastic.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Salon" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.98023e-008, -0.0987711, -0.0742315" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Salon.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <!--Node Name="Windows" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.98023e-008, -0.0987711, -0.0742315" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Windows.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Windshield" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-2.98023e-008, -0.0987711, -0.0742315" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Windshield.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="diffuse">
+                                </Surface>
+                            </SceneObjects>
+                        </Node-->
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_FL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.724082, -0.185545, 1.23367" Activated="1">
+                    <Childs>
+                        <Node Name="Wheel_Brake_FL" X_Axis="-1, 0, -1.50996e-007" Y_Axis="0, 1, 0" Z_Axis="1.50996e-007, 0, -1" Position="-0.000311732, -0.000453174, -3.76701e-005" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Rim_FL" X_Axis="-1, 0, -1.50996e-007" Y_Axis="0, 1, 0" Z_Axis="1.50996e-007, 0, -1" Position="-0.000311732, -0.000453174, -3.76701e-005" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Chrome">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_FL" X_Axis="-1, 0, -1.50996e-007" Y_Axis="0, 1, 0" Z_Axis="1.50996e-007, 0, -1" Position="-0.000311732, -0.000453174, -3.76701e-005" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_FL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre_FL.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre_FL.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.724078, -0.185545, 1.23367" Activated="1">
+                    <Childs>
+                        <Node Name="Rim_FR" X_Axis="1, 0, -1.74846e-007" Y_Axis="3.0571e-014, 1, 1.74846e-007" Z_Axis="1.74846e-007, -1.74846e-007, 1" Position="-0.000472307, -0.000453115, -3.79086e-005" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Chrome">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_FR" X_Axis="1, 0, -1.74846e-007" Y_Axis="3.0571e-014, 1, 1.74846e-007" Z_Axis="1.74846e-007, -1.74846e-007, 1" Position="-0.000472307, -0.000453115, -3.79086e-005" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre_FR.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre_FR.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Brake_FR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000472307, -0.000453115, -3.79086e-005" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_FR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0.724078, -0.185545, -1.28296" Activated="1">
+                    <Childs>
+                        <Node Name="Rim_RR" X_Axis="1, 0, -1.74846e-007" Y_Axis="3.0571e-014, 1, 1.74846e-007" Z_Axis="1.74846e-007, -1.74846e-007, 1" Position="-0.000472307, -0.000453055, -0.000413656" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Chrome">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_RR" X_Axis="1, 0, -1.74846e-007" Y_Axis="3.0571e-014, 1, 1.74846e-007" Z_Axis="1.74846e-007, -1.74846e-007, 1" Position="-0.000472307, -0.000453055, -0.000413656" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre_RR.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre_RR.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Brake_RR" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000472307, -0.000453055, -0.000413656" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_RR.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+                <Node Name="Wheel_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.724082, -0.185545, -1.28296" Activated="1">
+                    <Childs>
+                        <Node Name="Rim_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000311852, -0.000453115, -0.000413179" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Rim_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Car:Chrome">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Tyre_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000311852, -0.000453115, -0.000413179" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Tyre_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre_RL.mesh" SubmeshID="1" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                                <Surface Geometry="geometry/Tyre_RL.mesh" SubmeshID="2" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Tyre">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                        <Node Name="Wheel_Brake_RL" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="-0.000311852, -0.000453115, -0.000413179" Activated="1">
+                            <SceneObjects>
+                                <Surface Geometry="geometry/Wheel_Brake_RL.mesh" SubmeshID="0" ShadowCaster="1" ShadowReciever="1" Static="0" Order="0" Material="Lada2108:Default">
+                                </Surface>
+                            </SceneObjects>
+                        </Node>
+                    </Childs>
+                </Node>
+            </Childs>
+        </Node>
+    </Childs>
+</Node>

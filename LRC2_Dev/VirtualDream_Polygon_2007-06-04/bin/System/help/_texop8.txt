@@ -1,0 +1,1 @@
+Add the components of the arguments with a –0.5 bias, making the effective range of values from –0.5 through 0.5. S = Arg1 + Arg2 -0.5

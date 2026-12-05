@@ -1,0 +1,17 @@
+<MotionX>
+	<Structure>
+		<Joint shared_ref="pose.xml"/>
+	</Structure>
+
+	<Storage shared_ref="storage.xml"/>
+
+	<CompositeController speed="1.0">
+		<SubControllers>
+			<KeyframesController speed="1">
+				<SubControllers>
+					<KeyframesThread/>
+				</SubControllers>
+			</KeyframesController>
+		</SubControllers>
+	</CompositeController>
+</MotionX>

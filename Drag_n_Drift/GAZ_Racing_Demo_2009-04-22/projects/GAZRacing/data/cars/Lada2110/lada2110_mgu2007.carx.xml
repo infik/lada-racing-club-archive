@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='ascii'?>
+<ObjectCluster Name="Lada">
+  <!-- Driving settings from Physics Demo 4 Data/maps/lada.map.
+ Gear ratios from VirtualDream Polygon Resources/Cars/lada.xps.
+ Wheel locations, radii, and collider geometry match the GAZ car model. -->
+  <VehicleCarX Name="Car" Mass="1000" MassTransform="1 0 0 0 1 0 0 0 1 0 -0.25 0.4025" MassSpaceInertia="1750 1750 420" Group="Dynamic" Transform="1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 0.0909966 0.00828505 0.53175" LocalCMass="0 -0.25 0.4025">
+    <Geometry>
+      <Box Name="Collision_Box147" Size="1.09988 1.32067 0.563028" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="0.013586 0.274737 -0.272146" />
+      <Capsule Name="Collision_Capsule01" Radius="0.0661253" Height="0.596301" AxisAngle="-0.0058308 0.0429457 0.99906 -2.70827" Position="0.611737 0.240438 -0.121266" />
+      <Capsule Name="Collision_Capsule03" Radius="0.0661253" Height="0.783455" AxisAngle="0.0763534 0.866384 -0.493506 -3.22005" Position="-0.65536 0.271384 0.741852" />
+      <Capsule Name="Collision_Capsule04" Radius="0.0661253" Height="0.783455" AxisAngle="0.0393318 0.494568 0.868249 -2.98886" Position="0.685899 0.271384 0.741852" />
+      <Capsule Name="Collision_Capsule05" Radius="0.403366" Height="2.86236" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="0.399374 -0.247042 0.145698" />
+      <Capsule Name="Collision_Capsule06" Radius="0.403366" Height="2.86236" AxisAngle="0.0 0.707107 0.707107 -3.14159" Position="-0.401376 -0.247042 0.145698" />
+      <Capsule Name="Collision_Capsule07" Radius="0.0661253" Height="0.610895" AxisAngle="-0.00321332 -0.262904 0.964817 -2.80929" Position="0.704641 0.273882 -1.09218" />
+      <Capsule Name="Collision_Capsule08" Radius="0.0661253" Height="0.610895" AxisAngle="0.165388 0.951535 0.259285 -3.13525" Position="-0.674778 0.273882 -1.09218" />
+      <Capsule Name="Collision_Capsule09" Radius="0.0661253" Height="0.596301" AxisAngle="0.214972 0.975719 -0.0419423 -3.1302" Position="-0.717609 0.240438 -0.121265" />
+    </Geometry>
+    <Transmission GearType="FWD" GearAuto="1" DiffBlockCoef="0" NumGears="6" FinalDrive="5.420" RearGear="3.900" GearBoxUpLimitRPM="7600.000" GearBoxDownLimitRPM="4000.000" Gear1="3.458" Gear2="2.314" Gear3="1.625" Gear4="1.170" Gear5="0.910" Gear6="0.650" />
+    <Engine MaxTorque="200" MaxTorqueRPM="6000" />
+    <Brakes MaxTorque="2500" FrontBalance="0.67" Abs="1" TC="0" />
+    <Wheels>
+      <Front TyreType="Sport" Radius="0.37" Width="260" Profile="60" />
+      <Rear TyreType="Sport" Radius="0.37" Width="260" Profile="60" />
+    </Wheels>
+    <Suspension Ackerman="0">
+      <Front SpringLen="0.15" SpringCoef="45000" Stabilizer="30001" AbsorbCoef="5500" BaseWidth="1.480000" BaseY="-0.300000" BaseZ="1.400000" ToeIn="0" ToeOut="1" Caster="5" />
+      <Rear SpringLen="0.16" SpringCoef="30000" Stabilizer="20001" AbsorbCoef="3000" BaseWidth="1.440000" BaseY="-0.300000" BaseZ="-1.450000" ToeIn="0.5" ToeOut="2" Caster="0.000000" />
+    </Suspension>
+    <Aero CX="0.35" SX="2.2" FrontDownForce="20" RearDownForce="50" />
+  </VehicleCarX>
+</ObjectCluster>

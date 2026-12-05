@@ -1,0 +1,42 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 60000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 59.615555,130.264862,-798.272461,59.682552,130.274841,-799.270142,0.000000,0.000000,199.173264,0.000000,0.000000,125.796478,0.000000,0.000000,0.000000,1.000000;
+}
+
+group "Scene Root" 
+{
+	uid 189 25224120
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -940.384460,-1000.000061,-2798.272461,1059.615601,1000.000000,-798.272400
+	dwflags 1
+	plvl 512
+	lodgroup 1
+	child gobj "Box01" 
+{
+	uid 190 162608696
+	dwflags 536876609
+	tech "copyf"
+	mesh_lods 1
+	"resources\skybox.g" 0 0.000000
+	coords 59.615555,0.000000,-798.272461,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "hdr_sky"
+	xshader_attr "technique" ""
+	xshader_attr "bones" "0"
+}
+
+}
+

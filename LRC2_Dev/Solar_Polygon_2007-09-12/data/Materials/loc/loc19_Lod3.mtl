@@ -1,0 +1,92 @@
+<MaterialLibrary>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:Ostojenka_53_alpha' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_53_alpha_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:MetroParkKulturyRadialnaya' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/MetroParkKulturyRadialnaya_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:MetroParkKulturyRadialnaya_alpha' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/MetroParkKulturyRadialnaya_alpha_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:Ostojenka_53k2' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_53k2_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:Ostojenka_53' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_53_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:MetroParkKulturyRadialnaya' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/MetroParkKulturyRadialnaya_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:Ostojenka_53k2' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_53k2_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:740' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:Road_Mrks_2' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Road_Mrks_2_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:Road_Asphalt' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Road_Asphalt_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:Grass_tile' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Grass_tile_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:Road_BWzebra' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Road_BWzebra_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc19:LOD3:LM0:Road_Mrks_1' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Road_Mrks_1_LOD3.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc19_LOD3_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc19_LOD3_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

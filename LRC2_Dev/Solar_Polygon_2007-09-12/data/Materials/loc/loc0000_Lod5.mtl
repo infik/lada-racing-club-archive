@@ -1,0 +1,65 @@
+<MaterialLibrary>
+	<Material Name='Houses:LightMap/Loc0000:LOD5:LM0:Ostojenka_CafeOranjereia' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_CafeOranjereia_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc0000_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc0000_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc0000:LOD5:LM0:Ostojenka_53A' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_53A_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc0000_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc0000_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc0000:LOD5:LM0:Larek_Cvety' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Larek_Cvety_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc0000_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc0000_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc0000:LOD5:LM0:Larek_KVAS' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Larek_KVAS_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc0000_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc0000_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc0000:LOD5:LM0:Larek_Vypechka' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Larek_Vypechka_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc0000_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc0000_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc0000:LOD5:LM0:Larek_AF' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Larek_AF_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc0000_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc0000_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc0000:LOD5:LM0:Ostojenka_Reklama1' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Ostojenka_Reklama1_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc0000_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc0000_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc0000:LOD5:LM0:Larek_ChudoBliny' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Larek_ChudoBliny_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc0000_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc0000_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+	<Material Name='Houses:LightMap/Loc0000:LOD5:LM0:Larek_Shaahliki' Extends='Houses:LightMap'>
+		<Parameters>
+			<Texture Name='DiffuseMap' Value='/loc/textures/Larek_Shaahliki_LOD5.dds'/>
+			<Texture Name='LightMapRGB' Value='/loc/lighting/Loc0000_LOD5_LM0_RGB.dds'/>
+			<Texture Name='LightMapL16' Value='/loc/lighting/Loc0000_LOD5_LM0_L16.dds'/>
+		</Parameters>
+	</Material>
+</MaterialLibrary>

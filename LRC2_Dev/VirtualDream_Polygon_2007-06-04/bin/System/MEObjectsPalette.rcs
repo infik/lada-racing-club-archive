@@ -1,0 +1,21 @@
+// VD Window Resource Script
+#include "VDGuiResourceStd.h"
+#include "VDGuiMapEditorResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Objects Palette";
+	pos 	0,0,150,400;
+	closeicon;
+	caption;
+	border;
+	center;
+	makewindow;
+}
+//window { class "checkbox"; title "Palette"; id RID_ME_PALETTE_TRIGGER; pos 1,1,75,20;}
+window { class "droplist"; title "None"; id RID_ME_OBJPALETTE_DROPLIST; pos 0,2,146,20; border;
+	makewindow; item "Rocks"; item "Trees"; item "Buildings";}
+
+window { class "list"; id RID_ME_OBJPALETTE_LIST; pos 0,24,146,300; border;invborder;}

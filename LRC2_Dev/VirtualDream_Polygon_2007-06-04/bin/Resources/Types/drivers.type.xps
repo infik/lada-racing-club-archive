@@ -1,0 +1,11 @@
+<Types>
+   <Type TypeName="LadaDriver" Class="AnimatedEntity" Name="Driver" AnimController="resources/Characters/Driver/animation/controller.xml" Updatable="0">
+      <Mesh ResourceBasez="resources/Characters/Driver" Scene="resources/Characters/Driver/char.scene" Anim="resources/Characters/Driver/anim.ac"/>
+   </Type>
+   <Type TypeName="Gaz31Driver" Class="AnimatedEntity" Name="Gaz31Driver" AnimController="resources/Characters/DriverGaz31/animation/controller.xml" Updatable="0">
+      <Mesh ResourceBasez="resources/Characters/DriverGaz31" Scene="resources/Characters/DriverGaz31/char.scene" Anim="resources/Characters/DriverGaz31/anim.ac"/>
+   </Type>
+   <Type TypeName="DriverSerega" Class="AnimatedEntity" Name="Serega" AnimController="resources/Characters/Serega/animation/controller.xml" Updatable="0">
+      <Mesh Scene="resources/Characters/Serega/char.scene" Anim="resources/Characters/Serega/anim.ac"/>
+   </Type>
+</Types>

@@ -1,0 +1,13 @@
+<Race Name="RaceMoscow_Lada2110_WRC" Physics="/loc/locations.pscene.xml" Scene="/loc/Moscow.scene.xml" Location="/LocResources/LocationGroup.xml" Activated="1">
+	<SubRace Type="Freeride" Path="">
+		<Player Name="Player" UseSteeringHelper="1" Control="Freeride" Type="User" Car="/cars/Lada2110_WRC.car.xml" Lane="0" StartPos="0.0" FinishPos="1.0">		
+		</Player>
+		<PlayerStart Pos="6475.00, 131.00, 8653.00" Rot="-3.09, -1.13, 3.1"/>
+	</SubRace>
+	<HUD>
+		<Tachometer Path="interface.swf"/>
+		<FalseStart Path="falsestart.swf"/>
+	</HUD>
+	<Splash Path="splash.swf"/>
+
+</Race>

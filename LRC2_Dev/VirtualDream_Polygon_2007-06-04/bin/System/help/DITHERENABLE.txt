@@ -1,0 +1,1 @@
+TRUE to enable dithering. The default value is FALSE.

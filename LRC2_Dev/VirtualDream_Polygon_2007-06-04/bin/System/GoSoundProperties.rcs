@@ -1,0 +1,275 @@
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Sound Properties";
+	font	"default";
+	pos 	100,100,308,382;
+	color	120,120,120;
+	closeicon;
+	caption;
+	border;
+	center;
+}
+
+// Childs
+
+window
+{
+	class	"edit";
+	title	"alias";
+	pos 	0,2,302,20;
+	id		RID_SP_ALIAS;
+	border;
+}
+
+window
+{
+	class	"droplist";
+	title	"";
+	offsetbysize 0,1; offset 0,2;
+	//pos 	0,2,302,20;
+	id		RID_SP_TYPE;
+	border;
+	makewindow;
+	item "Point type";
+	item "Line type";
+}
+
+window
+{
+	class	"text";
+	title	"Min Distance";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	140,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0 ; offset 4,0;
+	winsize 	152,20;
+	border;
+	id		RID_SP_MINDIST;
+}
+
+window
+{
+	class	"text";
+	title	"Max Distance";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	140,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0 ; offset 4,0;
+	winsize 	152,20;
+	border;
+	id		RID_SP_MAXDIST;
+}
+
+
+window
+{
+	class	"text";
+	title	"Volume";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	140,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0 ; offset 4,0;
+	winsize 	152,20;
+	border;
+	id		RID_SP_VOLUME;
+}
+
+
+
+window
+{
+	class	"text";
+	title	"Delta Pos";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	140,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0 ; offset 4,0;
+	winsize 	152,20;
+	border;
+	id		RID_SP_DELTAPOS;
+}
+
+
+window
+{
+	class	"text";
+	title	"Delta Velocity";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	140,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0 ; offset 4,0;
+	winsize 	152,20;
+	border;
+	id		RID_SP_DELTAVEL;
+}
+
+
+window
+{
+	class	"text";
+	title	"Delta Orientation";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	140,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0 ; offset 4,0;
+	winsize 	152,20;
+	border;
+	id		RID_SP_DELTAANG;
+}
+
+
+window
+{
+	class	"text";
+	title	"Inner Cone";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	140,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0 ; offset 4,0;
+	winsize 	152,20;
+	border;
+	id		RID_SP_CONE_INNER;
+}
+
+window
+{
+	class	"text";
+	title	"Outer Cone";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	140,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0 ; offset 4,0;
+	winsize 	152,20;
+	border;
+	id		RID_SP_CONE_OUTER;
+}
+
+
+window
+{
+	class	"text";
+	title	"Cone Outside Volume";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	140,20;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0 ; offset 4,0;
+	winsize 	152,20;
+	border;
+	id		RID_SP_CONE_OUTVOLUME;
+}
+
+
+window
+{
+	class	"checkbox";
+	title	"Loop";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	140,20;
+	id		RID_SP_LOOP;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Period Rand";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	140,20;
+	id		RID_SP_PERIOADRAND;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0 ; offset 4,0;
+	winsize 	74,20;
+	border;
+	id		RID_SP_PERIOADRANDMIN;
+}
+
+window
+{
+	class	"edit";
+	title	"";
+	offsetbysize 1,0 ; offset 4,0;
+	winsize 	74,20;
+	border;
+	id		RID_SP_PERIOADRANDMAX;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Render Max Distance";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	200,20;
+	id		RID_SP_RENDERMAXDIST;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Render Min Distance";
+	offsetbysize 0,1; offset 2,2; xpos 4;
+	winsize 	200,20;
+	id		RID_SP_RENDERMINDIST;
+}
+
+window
+{
+	class	"button";
+	title	"Reset";
+	offsetbysize 0,1; offset 2,4; xpos 2;
+	winsize 	300,20;
+	border;
+	id		RID_SP_RESET;
+}

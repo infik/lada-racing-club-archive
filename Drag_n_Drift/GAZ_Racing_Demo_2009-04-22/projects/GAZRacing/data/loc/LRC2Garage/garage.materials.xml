@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MaterialLibrary>
+  <Material Name="LRC2Garage:Texture_Garage" Extends="Default">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Garage/textures/Texture_Garage.dds" />
+    </Parameters>
+  </Material>
+  <Material Name="LRC2Garage:Texture" Extends="Default">
+    <Parameters>
+      <Texture Name="DiffuseMap" Value="/loc/LRC2Garage/textures/Texture.dds" />
+    </Parameters>
+  </Material>
+</MaterialLibrary>

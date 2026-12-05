@@ -1,0 +1,158 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 90000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 2.943874,0.487836,-1.844643,0.193640,-0.448278,0.695954,0.193640,-0.448278,0.695954,2.943874,0.487836,-1.844643,0.245000,-0.825000,0.000000,3.859369;
+}
+
+group "Scene Root" 
+{
+	uid 88 26073924
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -0.100000,-0.100000,-0.100000,0.100000,0.100000,0.100000
+	dwflags 1
+	plvl 512
+	child group "Car" 
+{
+	uid 105 26687804
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -1.980708,-1.923222,-1.802153,7.492439,0.738447,1.800766
+	dwflags 0
+	plvl 500
+	attr "name" "Car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "341027840"
+	attr "dwParent" "74259664"
+	attr "group" "1"
+	child gobj "Shadow_Caster" 
+{
+	uid 94 86754708
+	dwflags 1054272
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra.g" 0 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "stoplight_1" 
+{
+	uid 95 86646812
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_supra.g" 1 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FR" 
+{
+	uid 97 86651596
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra.g" 3 0.000000
+	coords 1.029785,-0.403191,-0.765373,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_FL" 
+{
+	uid 98 86653988
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra.g" 4 0.000000
+	coords 1.029785,-0.403191,0.762222,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RL" 
+{
+	uid 99 86656380
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra.g" 5 0.000000
+	coords -1.154541,-0.403191,0.762222,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Wheel_RR" 
+{
+	uid 100 86658772
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra.g" 6 0.000000
+	coords -1.154541,-0.403191,-0.765373,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "stoplight_0" 
+{
+	uid 101 86661164
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_supra.g" 7 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Car" 
+{
+	uid 102 86663556
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\car_supra.g" 8 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light" 
+{
+	uid 103 86665948
+	dwflags 5185
+	tech "copyf"
+	mesh_lods 1
+	"resources\cars\car_supra.g" 9 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+	child gobj "Front_Light_Conus" 
+{
+	uid 104 86668340
+	dwflags 5185
+	tech "Q_Car_Light_ABlend"
+	mesh_lods 1
+	"resources\cars\car_supra.g" 10 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	plvl 512
+}
+
+}
+
+}
+

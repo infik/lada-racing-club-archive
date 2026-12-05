@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<Missions>
+	<!--Mission id='Race_Collector' Title='Гонка в Коллекторе' Type='CarMission' PlayerType='CarPlayerMazdaRX8' CameraMode='FreeModeX' Comments='level 5 description' Scene='Resources\tmp\test-road.scene' Physics='resources\phys\physics_drag.xps'-->
+	<!--Mission id='Race_Collector' Title='Гонка в Коллекторе' Type='CarMission' PlayerType='CarPlayerMazdaRX8' CameraMode='FreeModeX' Comments='level 5 description' Scene='Resources\_Test_Road_Shader_\loc-test.scene' Physics='resources\phys\physics_drag.xps'-->
+	<Mission id='Race_Collector' Title='Гонка в Коллекторе' Type='CarMission' PlayerType='CarPlayerMazdaRX8' CameraMode='FreeModeX' Comments='level 5 description' Scene='Resources\HDR_test\17.scene' Physics='resources\phys\physics_drag.xps'>
+		<Waves>
+			<Wave Name='Start' Logic='resources\Missions\collector_start.logic.xps'/>
+		</Waves>
+		<Roads/>
+		<Opponents/>
+		<ShaderGlobals>
+			<Float name="HDRScale" value="0.1"/>
+			<Texture name="ENVMAP" value="resources/envmap.t"/>
+			<!--Texture name="ENVMAP" value="Resources\Gazel\g1_cab.t"/-->
+			<Texture name="RoadDirt" value="Resources/Road/Road_Dirt.dds"/>
+			<Float name="RoadDirtScale" value="0.002"/>
+			<Texture name="RoadReflectivity" value="0.1"/>
+		</ShaderGlobals>
+	</Mission>
+</Missions>

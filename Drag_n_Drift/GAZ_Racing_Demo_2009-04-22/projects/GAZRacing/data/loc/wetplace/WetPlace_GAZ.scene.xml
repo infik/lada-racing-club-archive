@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Node Name="geom" MaterialGroup="/loc/wetplace/WetPlace_GAZ.materials.xml" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 0, 0" Activated="1">
+  <SceneObjects>
+    <Surface Geometry="/loc/wetPlace/geometry/geom.mesh" ShadowCaster="0" ShadowReciever="0" Static="0" Order="0">
+      <Submesh SubmeshID="0" Material="WetPlace:Asphalt" />
+    </Surface>
+  </SceneObjects>
+</Node>

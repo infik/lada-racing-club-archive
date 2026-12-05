@@ -1,0 +1,39 @@
+<Node Name='ParticleSystemNode' X_Axis='1, 0, 0' Y_Axis='0, 1, 0' Z_Axis='0, 0, 1' Position='0, 0, 0' Activated='0'>
+	<SceneObjects>
+		<ParticleSystem OuterPosDir="1">
+			<Surface Geometry='/geometry/ParticleSystem.geometry' SubmeshID='0' ShadowCaster='0' ShadowReciever='0' Static='0' Order='0' Material='LivsParticle'>
+			</Surface>
+			<Source Emitter_Type='0' Emitter_Length='0.0' Emitter_Width='2.7' Emitter_Height='0.4' Particle_Amount_Limit='10000' Enable_Particles='1' Quantity_Viewport='100.0' pos='0, 0, 0' Cyclic='1' TimeLength='4.3' rot='0, 1, 0'>
+				<Actions>
+					<MaxUserControl ActionType='28' FadeInSpeed='0' FadeOutSpeed='0' StopSpeed='0.0'/>
+					<RenderParticles ActionType='22'/>
+				</Actions>
+				<Event>
+					<Actions>
+						<Birth ActionType='0' Amount='0' Emit_Start='0.0' Emit_Stop='4.3' Subframe_Sampling='1' Type='1' Distance='0' SetPossitionFlag='0'>
+							<Rate value='100.0'/>
+						</Birth>
+						<Force ActionType='2' Influence='0.01' Force_Overlapping='0' ForceType='0' Rotation='0.0, -1.0, 0.0'>
+							<strength value='0.02'/>
+						</Force>
+						<Position_Icon ActionType='8' Lock_On_Emitter='0' Inherit_Emitter_Movement='0' Multiplier='100.0' Location='3' Distinct_Points_Only='1' Total_Distinct_Points='179' Random_Seed='12345' Subframe_Sampling='0'/>
+						<speed ActionType='16' Variation='0.5' Direction='0' Reverse ='0' Random_Seed='7345'>
+							<Speed value='0.6'/>
+							<Divergence value='2'/>
+						</speed>
+						<DisplayParticles ActionType='21'/>
+						<ScaleParticles ActionType='11' Type='2' Constrain_Scale='1' X_Scale_Variation='0.0' Y_Scale_Variation='0.0' Z_Scale_Variation='0.0' Bias='0' Sync_Type='1'>
+							<X_Scale_Factor value='0.1'/>
+							<Y_Scale_Factor value='0.1'/>
+							<Z_Scale_Factor value='0.1'/>
+						</ScaleParticles>
+						<spin ActionType='19' Variation='2.0' Random_Seed='12345' Billboard='0'>
+							<SpinRate value='6.28319'/>
+						</spin>
+						<DeleteParticles ActionType='1' Type='2' Life_Span='2.3' Variation='1.0'/>
+					</Actions>
+				</Event>
+			</Source>
+		</ParticleSystem>
+	</SceneObjects>
+</Node>

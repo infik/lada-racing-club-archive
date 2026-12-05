@@ -1,0 +1,16 @@
+	<MaterialLibrary>
+		<Material Name='Houses:LightMap/Loc_17:LOD5:LM0:PrechistenskajaNaberejnaja_1' Extends='Houses:LightMap'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_1_LOD5.dds'/>
+				<Texture Name='LightMapRGB' Value='/loc/lighting/Loc17_LOD5_LM0_RGB.dds'/>
+				<Texture Name='LightMapL16' Value='/loc/lighting/Loc17_LOD5_LM0_L16.dds'/>
+			</Parameters>
+		</Material>
+		<Material Name='Houses:LightMap/Loc_17:LOD5:LM0:PrechistenskajaNaberejnaja_3' Extends='Houses:LightMap'>
+			<Parameters>
+				<Texture Name='DiffuseMap' Value='/loc/textures/PrechistenskajaNaberejnaja_3_LOD5.dds'/>
+				<Texture Name='LightMapRGB' Value='/loc/lighting/Loc17_LOD5_LM0_RGB.dds'/>
+				<Texture Name='LightMapL16' Value='/loc/lighting/Loc17_LOD5_LM0_L16.dds'/>
+			</Parameters>
+		</Material>
+	</MaterialLibrary>

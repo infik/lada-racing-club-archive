@@ -1,0 +1,53 @@
+// Windows Styles Script
+
+window_style "Page"
+{
+	tex_background "resources\Dao\style_lada_page_background2.t"
+	tex_title "resources\Dao\style_lada_title.t";
+	tex_corners "resources\Dao\style_lada_page_corners2.t";
+	tex_hborder "resources\Dao\style_lada_page_up_down2.t";
+	tex_vborder "resources\Dao\style_lada_page_left_right2.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 16;
+	title_tile 0;
+	background_tiling 0;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+}	
+
+
+window_style "Scroll"
+{
+	tex_background "resources\Dao\style_lada_scroll_background.t"
+	tex_title "resources\Dao\style_title.t";
+//	tex_corners "resources\Dao\style_lada_scroll_corners.t";
+//	tex_hborder "resources\Dao\style_lada_scroll_up_down.t";
+//	tex_vborder "resources\Dao\style_lada_scroll_left_right.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 2;
+	title_tile 0;
+	background_tiling 0;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+}	
+
+
+
+window_style "Button"
+{
+	tex_background "resources\Dao\style_lada_button_background.t"
+	tex_title "resources\Dao\style_title.t";
+	tex_corners "resources\Dao\style_lada_button_corners.t";
+	tex_hborder "resources\Dao\style_lada_button_up_down.t";
+	tex_vborder "resources\Dao\style_lada_button_left_right.t";
+	tex_close "resources\Dao\style_close.t";
+	border_width 16;
+	title_tile 0;
+	background_tiling 0;
+	font "resources\fonts\Comic Sans MS_25_bold.fd";
+	font_color 4294967295;
+	winrect_text 1;
+}	
+

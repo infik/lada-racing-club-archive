@@ -1,0 +1,93 @@
+<Node Name="Scene Root" X_Axis="1, 0, 0" Y_Axis="0, 0, 1" Z_Axis="0, 1, 0" Position="0, 0, 0" Activated="0">
+    <Childs>
+        <Node Name="LOD1" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="5.24024e-010, -0.0136334, 0.786464" Activated="0">
+            <SceneObjects>
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBody" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBackLight_Off" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBackSignals_On" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBrake" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="4" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlDisc" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="5" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_Far" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="6" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_Near" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="7" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_Off" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="8" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_On" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="9" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlInterior" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="10" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTurnSignals_Off" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="11" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTurnSignals_On" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="12" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlMirrors" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="13" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlRegNumbers" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="14" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlRim" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="15" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlStopSignals_Off" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="16" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlStopSignals_On" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="17" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTire" />
+                <Surface Geometry="geometry/LOD1.mesh" SubmeshID="18" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlWindows" />
+            </SceneObjects>
+        </Node>
+        <Node Name="LOD2" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 9.52368, 0.789903" Activated="0">
+            <SceneObjects>
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBody" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBackLight_Off" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBackSignals_On" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_Far" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="4" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_Near" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="5" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_Off" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="6" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_On" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="7" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlInterior" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="8" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTurnSignals_Off" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="9" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTurnSignals_On" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="10" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlMirrors" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="11" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlRegNumbers" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="12" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlRim" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="13" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlStopSignals_Off" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="14" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlStopSignals_On" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="15" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTire" />
+                <Surface Geometry="geometry/LOD2.mesh" SubmeshID="16" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlWindows" />
+            </SceneObjects>
+        </Node>
+        <Node Name="LOD3" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 24.2215, 0.789903" Activated="0">
+            <SceneObjects>
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBody" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBackLight_Off" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBackSignals_On" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_Far" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="4" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_Near" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="5" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_Off" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="6" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_On" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="7" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTurnSignals_Off" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="8" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTurnSignals_On" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="9" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlMirrors" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="10" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlRegNumbers" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="11" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlRim" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="12" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlStopSignals_Off" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="13" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlStopSignals_On" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="14" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTire" />
+                <Surface Geometry="geometry/LOD3.mesh" SubmeshID="15" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlWindows" />
+            </SceneObjects>
+        </Node>
+        <Node Name="LOD4" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 44.88, 0.789903" Activated="0">
+            <SceneObjects>
+                <Surface Geometry="geometry/LOD4.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBody" />
+                <Surface Geometry="geometry/LOD4.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_On" />
+                <Surface Geometry="geometry/LOD4.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTurnSignals_Off" />
+                <Surface Geometry="geometry/LOD4.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTurnSignals_On" />
+                <Surface Geometry="geometry/LOD4.mesh" SubmeshID="4" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlStopSignals_On" />
+                <Surface Geometry="geometry/LOD4.mesh" SubmeshID="5" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlMirrors" />
+                <Surface Geometry="geometry/LOD4.mesh" SubmeshID="6" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlRegNumbers" />
+                <Surface Geometry="geometry/LOD4.mesh" SubmeshID="7" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlRim" />
+                <Surface Geometry="geometry/LOD4.mesh" SubmeshID="8" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTire" />
+                <Surface Geometry="geometry/LOD4.mesh" SubmeshID="9" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlWindows" />
+            </SceneObjects>
+        </Node>
+        <Node Name="LOD5" X_Axis="1, 0, 0" Y_Axis="0, 1, 0" Z_Axis="0, 0, 1" Position="0, 78.8706, 0.789903" Activated="0">
+            <SceneObjects>
+                <Surface Geometry="geometry/LOD5.mesh" SubmeshID="0" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlBody" />
+                <Surface Geometry="geometry/LOD5.mesh" SubmeshID="1" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlHeadLights_On" />
+                <Surface Geometry="geometry/LOD5.mesh" SubmeshID="2" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlStopSignals_On" />
+                <Surface Geometry="geometry/LOD5.mesh" SubmeshID="3" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlTurnSignals_On" />
+                <Surface Geometry="geometry/LOD5.mesh" SubmeshID="4" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlMirrors" />
+                <Surface Geometry="geometry/LOD5.mesh" SubmeshID="5" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlRegNumbers" />
+                <Surface Geometry="geometry/LOD5.mesh" SubmeshID="6" ShadowCaster="0" ShadowReciever="0" Static="0" Material="mtlWindows" />
+            </SceneObjects>
+        </Node>
+    </Childs>
+</Node>

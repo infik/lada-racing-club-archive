@@ -1,0 +1,1 @@
+Multiply the components of the arguments, and shift the products to the left 2 bits (effectively multiplying them by 4) for brightening. S =(Arg1*Arg2)<<2

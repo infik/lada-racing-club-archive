@@ -1,0 +1,12 @@
+// ANIMATION CONFIGURATION file
+version 0.2
+state "Idle"
+{
+file "resources\characters\driver\idle.a";
+frame0 0;
+frame1 56;
+fps 20.000000;
+priority 256;
+flags 1;
+gaestate "BM_Damaged";
+}

@@ -1,0 +1,42 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 60000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 3.128306,-4.241135,-5.737394,0.000000,0.000000,1.267753,0.000000,0.000000,1.267753,3.128306,-4.241135,-5.737394,-0.505000,-0.420000,0.000000,2.998907;
+}
+
+group "Scene Root" 
+{
+	uid 23 23438608
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -0.100000,-0.100000,-0.100000,0.100000,0.100000,0.100000
+	dwflags 1
+	plvl 512
+	lodgroup 1
+	child gobj "TriggerBox" 
+{
+	uid 51 23951104
+	dwflags 1073747457
+	tech "model"
+	mesh_lods 1
+	"resources\editor\triggerbox.g" 0 0.000000
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "helper_blend"
+	xshader_attr "technique" "std"
+	xshader_attr "bones" "0"
+}
+
+}
+

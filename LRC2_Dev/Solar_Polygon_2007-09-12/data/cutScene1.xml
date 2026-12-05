@@ -1,0 +1,7 @@
+<Node Name="Root" Activated="1">
+  <Childs>
+    <Node ref="skyCube.xml"/>
+    <Node ref="polygon/polygon.scene.lighted.xml"/>
+    <Node ref="characters/masha/object.xml"/>
+  </Childs>
+</Node>

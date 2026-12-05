@@ -1,0 +1,1 @@
+Obsolete. For Microsoft DirectX 6.0 and later, you can achieve the same effect by setting the source and destination blend factors to D3DBLEND_SRCALPHA and D3DBLEND_INVSRCALPHA in separate calls.

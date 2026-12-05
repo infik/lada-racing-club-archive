@@ -1,0 +1,35 @@
+// VD Window Resource Script
+#include "VDGuiResourceStd.h"
+#include "VDGuiMapEditorResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Map Editor";
+	pos 	0,0,150,72;
+	closeicon;
+	caption;
+	border;
+	center;
+	makewindow;
+	menu "File"
+	{
+		mitem "New",RID_NEW;
+		mitem "Open",RID_OPEN;
+		mitem "Close",RID_CLOSE;
+		mitem_separator;
+		mitem "Save",RID_SAVE;
+		mitem "Save As",RID_SAVE_AS;
+		mitem_separator;
+		mitem "Exit",RID_EXIT;
+	}
+	menu "Edit"
+	{
+		mitem "Create",RID_ME_CREATE;
+		mitem "Insert",RID_ME_INSERT;
+	}
+}
+//window { class "checkbox"; title "Palette"; id RID_ME_PALETTE_TRIGGER; pos 1,1,75,20;}
+window { class "droplist"; title "None"; id RID_ME_PALETTE_DROPLIST; pos 0,2,140,20; border;
+	makewindow; item "None"; item "Terrain"; item "Objects";}

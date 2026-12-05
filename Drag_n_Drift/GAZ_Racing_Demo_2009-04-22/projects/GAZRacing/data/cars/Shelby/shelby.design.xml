@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<Design>
+	<Body fxColors="Chameleon_2" fxGradientAngle="257.140015" fx_diff1Color="0.000000 1.000000 1.000000" fx_diff2Color="1.000000 0.000000 0.501961" Paint="Metal">
+		<BodyDetails>
+			<Bodywork/>
+        </BodyDetails>
+        <PaintMaterials>
+			<Metal MaterialName="Lada2110:BodyPaint"/>
+			<Varnish MaterialName="Lada2110:BodyPaint"/>
+			<Chrome MaterialName="Lada2110:Chrome"/>
+			<Dull MaterialName="Lada2110:BodyPaint"/>
+		</PaintMaterials>
+	</Body>
+	<Windows fx_Opacity="0.690000">
+		<WindowsDetails>
+			<Windows/>
+		</WindowsDetails>
+	</Windows>
+	<Glass fx_Opacity="0.120000">
+		<GlassDetails>
+			<Taillight/>
+			<Fari/>
+		</GlassDetails>
+	</Glass>
+	<Chrome fx_Reflectivity="0.810000"/>
+</Design>

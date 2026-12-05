@@ -1,0 +1,97 @@
+// Multiframed texture creation dialog 
+#include "VDGuiResource.h"
+
+// First Window - Main
+window 
+{
+	class	"vdwndstd";
+	title 	"Parameters for new Multiframed Texture";
+	font	"default";
+	pos 	100,100,400,276;
+	color	120,120,120;
+	closeicon;
+	caption;
+	border;
+	center;
+}
+
+// Childs
+/*
+#define RID_MFTCREATION_NAME				1200
+#define RID_MFTCREATION_FPS					1201
+#define RID_MFTCREATION_FORMAT				1202
+#define RID_MFTCREATION_SMOOTHBLEND			1203
+#define RID_MFTCREATION_LOADMETHOD			1204
+#define RID_MFTCREATION_NOMIPS				1205
+#define RID_MFTCREATION_ANIMATEONCOMMAND	1205
+*/
+
+window
+{
+	class	"edit";
+	title	"Texture Name";
+	pos 	2,2,392,20;
+	id		RID_MFTCREATION_NAME;
+	border;
+}
+
+// light source type selector
+window
+{
+	class	"radiobutton";
+	pos		2,22,392,160;
+	id		RID_MFTCREATION_FORMAT;
+	border;
+	dimension 1,8;
+	radioitem "R5G6B5 [16 bit color]", RID_MFTCREATION_FORMAT_R5G6B5;
+	radioitem "A4R4G4B4 [12 bit color, 4 bit alpha]", RID_MFTCREATION_FORMAT_A4R4G4B4;
+	radioitem "A1R5G5B5 [15 bit color, 1 bit alpha]", RID_MFTCREATION_FORMAT_A1R5G5B5;
+	radioitem "X8R8G8B8 [24 bit color]", RID_MFTCREATION_FORMAT_X8R8G8B8;
+	radioitem "A8R8G8B8 [24 bit color, 8 bit alpha]", RID_MFTCREATION_FORMAT_A8R8G8B8;
+	radioitem "DXT1 4x compressed [16 bit color, 1 bit alpha]", RID_MFTCREATION_FORMAT_DXT1;
+	radioitem "DXT3 2x compressed [16 bit color, 4 bit alpha]", RID_MFTCREATION_FORMAT_DXT3;
+	radioitem "DXT5 2x compressed [16 bit color, 8 bit indexed alpha]", RID_MFTCREATION_FORMAT_DXT5;
+}
+
+window
+{
+	class	"checkbox";
+	title	"No Mips";
+	pos		2,184,200,20;
+	id		RID_MFTCREATION_NOMIPS;
+}
+
+window
+{
+	class	"checkbox";
+	title	"Smooth Blend";
+	offsetbysize 0,1;
+	//pos		2,206,200,20;
+	id		RID_MFTCREATION_SMOOTHBLEND;
+}
+
+window
+{
+	class	"text";
+	title	"FPS";
+	pos 	200,184,40,20;
+}
+
+window
+{
+	class	"edit";
+	title	"15.0";
+	pos 	230,184,162,20;
+	id		RID_MFTCREATION_FPS;
+	border;
+}
+
+window
+{
+	class	"button";
+	title	"Convert";
+	pos		2,230,392,20;
+	id		RID_MFTCREATION_BTN_CONVERT;
+	border;
+}
+

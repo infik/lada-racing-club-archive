@@ -1,0 +1,677 @@
+globalsettings 
+{
+	fov 1.100000;
+	farplane 60000.000000;
+	nearplane 0.100000;
+	toolsscale 0.010000;
+	ambcolor -13684945;
+	portalrm 0;
+	postprocess 0;
+	postprocess_glow 0;
+	postprocess_blur 0;
+	fogparams 1,2634320,0.660000,300.000000,5500.000000;
+	guicamera 12.673193,8.199105,2.582427,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,12.673193,8.199105,2.582427,0.565000,-8.055000,0.000000,15.313526;
+}
+
+group "Scene Root" 
+{
+	uid 49 24921096
+	coords 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+	obbdata -2.501219,-0.782441,-0.946459,2.592510,0.782438,5.857566
+	dwflags 1
+	plvl 512
+	child group "Car" 
+{
+	uid 50 25311968
+	coords -0.134814,0.000000,-0.000098,0.000000,0.000000,0.000000
+	obbdata -2.366405,-0.782441,-0.946361,2.727324,0.782438,5.857664
+	dwflags 0
+	plvl 500
+	attr "name" "Car"
+	attr "parent" "Scene Root"
+	attr "dwNode" "255457104"
+	attr "dwParent" "54033616"
+	attr "group" "1"
+	child gobj "Brake_RL" 
+{
+	uid 51 25316640
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 12 0.000000
+	coords -1.307543,-0.457618,0.713173,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Brake_RR" 
+{
+	uid 83 76079016
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 13 0.000000
+	coords -1.310499,-0.459348,-0.710752,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Light_Front" 
+{
+	uid 84 76081464
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 14 0.000000
+	coords -0.028806,0.069659,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Light_Front_Fog" 
+{
+	uid 85 76083912
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 15 0.000000
+	coords -0.028806,0.069659,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Light_Left" 
+{
+	uid 86 230399616
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 16 0.000000
+	coords -0.028806,0.069659,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Light_Right" 
+{
+	uid 87 230402064
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 17 0.000000
+	coords -0.028806,0.069659,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Light_Rear" 
+{
+	uid 88 230404512
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 18 0.000000
+	coords -0.028806,0.069659,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Light_Stop" 
+{
+	uid 89 230406960
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 19 0.000000
+	coords -0.028806,0.069659,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Brake_FR" 
+{
+	uid 90 230409408
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 20 0.000000
+	coords 1.572710,-0.460773,-0.699331,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Brake_FL" 
+{
+	uid 91 230412224
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 21 0.000000
+	coords 1.576798,-0.457546,0.706691,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child group "Wheel_RL" 
+{
+	uid 92 230415320
+	coords -1.307165,-0.456288,0.759097,0.000000,0.000000,0.000000
+	obbdata -0.326153,-0.326153,-0.118329,0.326153,0.326153,0.118329
+	dwflags 0
+	plvl 500
+	attr "name" "Wheel_RL"
+	attr "parent" "Car"
+	attr "dwNode" "255452208"
+	attr "dwParent" "255457104"
+	attr "group" "1"
+	child gobj "Rim" 
+{
+	uid 93 230418048
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 0 0.000000
+	coords -0.000377,-0.001330,-0.045923,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Tyre01" 
+{
+	uid 94 230422720
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 1 0.000000
+	coords -0.000377,-0.001330,-0.045923,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_bumpScale" "flt1 (-1.00)"
+	attr "fx_depth" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (0.50)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Bolti" 
+{
+	uid 95 230425952
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 2 0.000000
+	coords -0.000377,-0.001330,-0.045923,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "Wheel_FL" 
+{
+	uid 96 230429176
+	coords 1.576575,-0.456288,0.759096,0.000000,0.000000,0.000000
+	obbdata -0.326152,-0.326152,-0.118329,0.326153,0.326153,0.118329
+	dwflags 0
+	plvl 500
+	attr "name" "Wheel_FL"
+	attr "parent" "Car"
+	attr "dwNode" "357159728"
+	attr "dwParent" "255457104"
+	attr "group" "1"
+	child gobj "Tyre" 
+{
+	uid 97 230430320
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 3 0.000000
+	coords 0.000224,-0.001257,-0.052406,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_bumpScale" "flt1 (-1.00)"
+	attr "fx_depth" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (0.50)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Rim" 
+{
+	uid 98 230434208
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 4 0.000000
+	coords 0.000224,-0.001257,-0.052406,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Bolti" 
+{
+	uid 99 230437528
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 5 0.000000
+	coords 0.000224,-0.001257,-0.052406,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "Wheel_RR" 
+{
+	uid 100 230440632
+	coords -1.307166,-0.456288,-0.759042,0.000000,0.000000,0.000000
+	obbdata -0.326153,-0.326153,-0.118329,0.326153,0.326152,0.118329
+	dwflags 0
+	plvl 500
+	attr "name" "Wheel_RR"
+	attr "parent" "Car"
+	attr "dwNode" "148208320"
+	attr "dwParent" "255457104"
+	attr "group" "1"
+	child gobj "Rim" 
+{
+	uid 101 230442464
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 6 0.000000
+	coords -0.003333,-0.003060,0.048290,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Bolti" 
+{
+	uid 102 230445880
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 7 0.000000
+	coords -0.003333,-0.003060,0.048290,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Tyre" 
+{
+	uid 103 230449080
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 8 0.000000
+	coords -0.003333,-0.003060,0.048290,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_bumpScale" "flt1 (-1.00)"
+	attr "fx_depth" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (0.50)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "Wheel_FR" 
+{
+	uid 104 230452312
+	coords 1.576575,-0.456284,-0.759043,0.000000,0.000000,0.000000
+	obbdata -0.326153,-0.326153,-0.118328,0.326153,0.326152,0.118330
+	dwflags 0
+	plvl 500
+	attr "name" "Wheel_FR"
+	attr "parent" "Car"
+	attr "dwNode" "148244400"
+	attr "dwParent" "255457104"
+	attr "group" "1"
+	child gobj "Rim" 
+{
+	uid 105 230454272
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 9 0.000000
+	coords -0.003865,-0.004487,0.059712,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Bolti" 
+{
+	uid 106 230457568
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 10 0.000000
+	coords -0.003865,-0.004487,0.059712,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Tyre" 
+{
+	uid 107 230460896
+	dwflags 5697
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 11 0.000000
+	coords -0.003865,-0.004487,0.059712,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_bumpScale" "flt1 (-1.00)"
+	attr "fx_depth" "flt1 (1.00)"
+	attr "fx_glossiness" "flt1 (0.50)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child group "Body" 
+{
+	uid 108 230464256
+	coords 0.000000,0.093679,0.000000,0.000000,0.000000,0.000000
+	obbdata -2.415923,-0.688758,-0.946459,2.415922,0.688759,0.946459
+	dwflags 0
+	plvl 500
+	attr "name" "Body"
+	attr "parent" "Car"
+	attr "dwNode" "191129552"
+	attr "dwParent" "255457104"
+	attr "group" "1"
+	child gobj "Body" 
+{
+	uid 109 230466344
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 22 0.000000
+	coords -0.028806,-0.024019,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Chrome" 
+{
+	uid 110 230469768
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 23 0.000000
+	coords -0.028806,-0.024019,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Dno" 
+{
+	uid 111 230473224
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 24 0.000000
+	coords -0.028806,-0.024019,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Metal" 
+{
+	uid 112 230476712
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 25 0.000000
+	coords -0.028806,-0.024019,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ps2"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Mirror" 
+{
+	uid 113 230480232
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 26 0.000000
+	coords -0.028806,-0.024019,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (1.00)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap"
+	xshader_attr "technique" "envmap_ffp"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Plastic" 
+{
+	uid 114 230483784
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 27 0.000000
+	coords -0.028806,-0.024019,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Salon" 
+{
+	uid 115 230487368
+	dwflags 5185
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 28 0.000000
+	coords -0.028806,-0.024019,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 512
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "model"
+	xshader_attr "technique" "MainTech"
+	xshader_attr "bones" "0"
+}
+
+	child gobj "Windows" 
+{
+	uid 116 230490984
+	dwflags 1073747009
+	tech "model"
+	mesh_lods 1
+	"resources\cars\grom\grom.g" 29 0.000000
+	coords -0.028806,-0.024019,0.000000,0.000000,0.000000,0.000000
+	fragmentshader "system\fragment\default.fr"
+	lights_num 4
+	plvl 1024
+	attr "fx_reflectivity" "flt1 (0.20)"
+	attr "fx_shininess" "flt1 (16.00)"
+	attr "fx_glossiness" "flt1 (0.95)"
+	attr "fx_opacity" "flt1 (0.75)"
+	xshader "xshader_dxeffect"
+	xshader_attr "effect" "envmap_alpha"
+	xshader_attr "technique" "envmap_alpha_ps2"
+	xshader_attr "bones" "0"
+}
+
+}
+
+	child locator "Camera_1" 
+{
+	uid 117 230486232
+	coords 0.370000,-0.198834,1.443840,0.005000,1.533187,0.000000
+	dwflags 0
+	plvl 512
+}
+
+	child locator "Camera_2" 
+{
+	uid 118 230489816
+	coords -0.167260,-0.216106,5.847011,6.250165,3.108191,0.000000
+	dwflags 0
+	plvl 512
+}
+
+	child locator "Camera_3" 
+{
+	uid 119 230493432
+	coords 2.717190,-0.091815,0.061797,0.003222,1.580942,0.009467
+	dwflags 0
+	plvl 512
+}
+
+}
+
+}
+
