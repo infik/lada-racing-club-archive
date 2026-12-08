@@ -4,6 +4,8 @@
 | --- | --- |
 | ![Красная «Лада» на Фрунзенской набережной в ранней сборке Lada Racing Club](media/images/lrc1-frunzenskaya-embankment.jpg) | ![Чёрный Grom на московской улице в демо GAZ Racing](media/images/gaz-racing-moscow.jpg) |
 
+> **Запуск GAZ Racing.** Демке нужна поддержка **PhysX SDK 2.8.1**. Если при запуске появляется ошибка `NxCreatePhysicsSDK`, установите пакет PhysX и запустите демку снова. [Скачать NVIDIA PhysX System Software 9.23.1019](https://www.nvidia.com/en-us/drivers/physx/physx-9-23-1019-driver/)
+
 ## Первые сборки Lada Racing Club
 
 В 2005 году Geleos Media и ArtyShock работали над гонками по Москве. От этого этапа в архиве сохранились две дорелизные сборки первой **Lada Racing Club**. В одной можно проехать по Фрунзенской набережной, в другой — покататься на парковке MEGA.  Они показывают, как выглядела и ощущалась игра на движке ArtyShock до того, как Geleos сменила технологию. 
